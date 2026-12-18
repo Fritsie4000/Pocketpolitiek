@@ -22,13 +22,49 @@ def haal_op(soort):
         return json.load(r)["value"]
 
 
+# De 18 departementen die sinds juni 2026 onderwerpen hebben ingediend.
+# Ze staan altijd in de filter, ook als er op dit moment niets voor ligt.
+MINISTERIES = [
+    "Algemene Zaken",
+    "Asiel en Migratie",
+    "Binnenlandse Zaken en Koninkrijksrelaties",
+    "Buitenlandse Handel en Ontwikkelingssamenwerking",
+    "Buitenlandse Zaken",
+    "Defensie",
+    "Economische Zaken en Klimaat",
+    "Financiën",
+    "Infrastructuur en Waterstaat",
+    "Justitie en Veiligheid",
+    "Klimaat en Groene Groei",
+    "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "Langdurige Zorg, Jeugd en Sport",
+    "Onderwijs, Cultuur en Wetenschap",
+    "Sociale Zaken en Werkgelegenheid",
+    "Volksgezondheid, Welzijn en Sport",
+    "Volkshuisvesting en Ruimtelijke Ordening",
+    "Werk en Participatie",
+]
+GEEN_MINISTERIE = "Geen ministerie gekoppeld"
+
+
 def ministerie(z):
     for a in z.get("ZaakActor") or []:
         functie = (a.get("Functie") or "").strip()
-        if a.get("Relatie") == "Indiener" and re.match(r"^(minister|staatssecretaris)\s+van\s+", functie):
-            naam = re.sub(r"^(minister|staatssecretaris)\s+van\s+", "", functie)
-            return naam[:1].upper() + naam[1:]
-    return "Kamerleden en overig"
+        if a.get("Relatie") != "Indiener":
+            continue
+        if functie == "minister-president":
+            return "Algemene Zaken"
+        m = re.match(r"^(minister|staatssecretaris)\s+van\s+(.+)$", functie)
+        if m:
+            return m.group(2)
+    return GEEN_MINISTERIE
+
+
+def commissie_naar_ministerie(naam):
+    naam = (naam or "").strip()
+    if naam.startswith("vaste commissie voor "):
+        naam = naam[len("vaste commissie voor "):]
+    return naam if naam in MINISTERIES else "Overig"
 
 
 def item(z):
@@ -67,6 +103,7 @@ def haal_debatten():
             "kamer": "TK",
             "nummer": nummer,
             "titel": ((z.get("Onderwerp") or "").strip() or z.get("Soort") or "")[:200],
+            "ministerie": commissie_naar_ministerie(z.get("Voortouwnaam")),
             "uitleg": f"{z.get('Soort') or 'Debat'}. Op de agenda van {z.get('Voortouwnaam') or 'de Kamer'}.",
             "datum": (z.get("Datum") or "")[:10],
             "status_tekst": "Status: " + (z.get("Status") or ""),
@@ -82,6 +119,9 @@ def main():
     }
     for sleutel, soort in SETS.items():
         out[sleutel] = [item(z) for z in haal_op(soort)]
+    for m in out["moties"]:
+        m["ministerie"] = GEEN_MINISTERIE
+    out["ministeries"] = MINISTERIES + [GEEN_MINISTERIE]
     out["debatten"] = haal_debatten()
     with open("data/kamer.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
