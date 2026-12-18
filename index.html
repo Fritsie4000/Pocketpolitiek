@@ -50,13 +50,14 @@ footer a{color:var(--muted)}
     <button aria-pressed="false" data-k="TK">Tweede Kamer</button>
     <button aria-pressed="false" data-k="EK">Eerste Kamer</button>
   </div>
+  <div class="filters" id="ministeries"></div>
   <div id="lijst"></div>
 </main>
 
 <footer>Pocket Politiek is een onafhankelijk hulpmiddel. Officiële informatie: <a href="https://www.tweedekamer.nl" target="_blank" rel="noopener">tweedekamer.nl</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">eerstekamer.nl</a>. Bron van de gegevens: Open Data Portaal Tweede Kamer (CC0).</footer>
 
 <script>
-let data=null, tab="wetten", kamer="alle";
+let data=null, tab="wetten", kamer="alle", ministerie="alle";
 
 function kaart(item){
   const kamerNaam=item.kamer==="EK"?"Eerste Kamer":"Tweede Kamer";
@@ -70,14 +71,28 @@ function kaart(item){
     '<p><a href="'+link+'" target="_blank" rel="noopener">Bekijk op de officiële website</a></p>'+
     '</article>';
 }
+function bouwMinisteries(){
+  const wrap=document.getElementById("ministeries");
+  const namen=[...new Set((data[tab]||[]).map(i=>i.ministerie).filter(Boolean))].sort();
+  if(!namen.length){wrap.innerHTML="";ministerie="alle";return;}
+  if(ministerie!=="alle"&&!namen.includes(ministerie))ministerie="alle";
+  wrap.innerHTML='<button aria-pressed="'+(ministerie==="alle")+'" data-m="alle">Alle ministeries</button>'+
+    namen.map(n=>'<button aria-pressed="'+(ministerie===n)+'" data-m="'+n.replace(/"/g,"&quot;")+'">'+n+'</button>').join("");
+  wrap.querySelectorAll("[data-m]").forEach(b=>b.addEventListener("click",()=>{
+    ministerie=b.dataset.m;
+    wrap.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+    render();
+  }));
+}
 function render(){
   const lijst=document.getElementById("lijst");
   if(!data){lijst.innerHTML='<p class="empty">Gegevens laden…</p>';return;}
-  const items=(data[tab]||[]).filter(i=>kamer==="alle"||i.kamer===kamer);
+  bouwMinisteries();
+  const items=(data[tab]||[]).filter(i=>(kamer==="alle"||i.kamer===kamer)&&(ministerie==="alle"||i.ministerie===ministerie));
   lijst.innerHTML=items.length?items.map(kaart).join(""):'<p class="empty">Nog geen items voor dit onderdeel.</p>';
 }
 document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{
-  tab=b.dataset.tab;
+  tab=b.dataset.tab;ministerie="alle";
   document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
   render();
 }));
