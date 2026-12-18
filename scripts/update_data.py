@@ -2,6 +2,7 @@
 (OData API, licentie CC0) en schrijft ze naar data/kamer.json."""
 import datetime
 import json
+import re
 import urllib.parse
 import urllib.request
 
@@ -14,10 +15,20 @@ def haal_op(soort):
         "$filter": f"Soort eq '{soort}' and Verwijderd eq false",
         "$orderby": "GestartOp desc",
         "$top": "12",
+        "$expand": "ZaakActor($select=ActorNaam,Functie,Relatie)",
     }
     url = BASE + "?" + urllib.parse.urlencode(params)
     with urllib.request.urlopen(url, timeout=60) as r:
         return json.load(r)["value"]
+
+
+def ministerie(z):
+    for a in z.get("ZaakActor") or []:
+        functie = (a.get("Functie") or "").strip()
+        if a.get("Relatie") == "Indiener" and re.match(r"^(minister|staatssecretaris)\s+van\s+", functie):
+            naam = re.sub(r"^(minister|staatssecretaris)\s+van\s+", "", functie)
+            return naam[:1].upper() + naam[1:]
+    return "Kamerleden en overig"
 
 
 def item(z):
@@ -30,6 +41,7 @@ def item(z):
         "titel": titel[:200],
         "uitleg": onderwerp,
         "datum": (z.get("GestartOp") or "")[:10],
+        "ministerie": ministerie(z),
         "status_tekst": "Vrijgegeven door de Kamer",
         "link": "https://www.tweedekamer.nl/zoeken?qry=" + nummer,
     }
