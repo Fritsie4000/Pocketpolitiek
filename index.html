@@ -73,11 +73,13 @@ function kaart(item){
 }
 function bouwMinisteries(){
   const wrap=document.getElementById("ministeries");
-  const namen=[...new Set((data[tab]||[]).map(i=>i.ministerie).filter(Boolean))].sort();
-  if(!namen.length){wrap.innerHTML="";ministerie="alle";return;}
+  const items=data[tab]||[];
+  const namen=(data.ministeries||[]).slice();
+  items.forEach(i=>{if(i.ministerie&&!namen.includes(i.ministerie))namen.push(i.ministerie);});
+  const telling=n=>items.filter(i=>i.ministerie===n&&(kamer==="alle"||i.kamer===kamer)).length;
   if(ministerie!=="alle"&&!namen.includes(ministerie))ministerie="alle";
-  wrap.innerHTML='<button aria-pressed="'+(ministerie==="alle")+'" data-m="alle">Alle ministeries</button>'+
-    namen.map(n=>'<button aria-pressed="'+(ministerie===n)+'" data-m="'+n.replace(/"/g,"&quot;")+'">'+n+'</button>').join("");
+  wrap.innerHTML='<button aria-pressed="'+(ministerie==="alle")+'" data-m="alle">Alle ministeries ('+items.length+')</button>'+
+    namen.map(n=>{const c=telling(n);return '<button aria-pressed="'+(ministerie===n)+'" data-m="'+n.replace(/"/g,"&quot;")+'"'+(c?'':' style="opacity:.55"')+'>'+n+' ('+c+')</button>';}).join("");
   wrap.querySelectorAll("[data-m]").forEach(b=>b.addEventListener("click",()=>{
     ministerie=b.dataset.m;
     wrap.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
@@ -89,7 +91,7 @@ function render(){
   if(!data){lijst.innerHTML='<p class="empty">Gegevens laden…</p>';return;}
   bouwMinisteries();
   const items=(data[tab]||[]).filter(i=>(kamer==="alle"||i.kamer===kamer)&&(ministerie==="alle"||i.ministerie===ministerie));
-  lijst.innerHTML=items.length?items.map(kaart).join(""):'<p class="empty">Nog geen items voor dit onderdeel.</p>';
+  lijst.innerHTML=items.length?items.map(kaart).join(""):'<p class="empty">Geen items voor dit ministerie op dit moment.</p>';
 }
 document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{
   tab=b.dataset.tab;ministerie="alle";
