@@ -35,14 +35,42 @@ def item(z):
     }
 
 
+ACTIVITEIT = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Activiteit"
+
+
+def haal_debatten():
+    vandaag = datetime.date.today().isoformat() + "T00:00:00Z"
+    params = {
+        "$filter": f"contains(Soort,'debat') and Verwijderd eq false and Datum ge {vandaag}",
+        "$orderby": "Datum asc",
+        "$top": "12",
+    }
+    url = ACTIVITEIT + "?" + urllib.parse.urlencode(params)
+    with urllib.request.urlopen(url, timeout=60) as r:
+        rijen = json.load(r)["value"]
+    out = []
+    for z in rijen:
+        nummer = z.get("Nummer") or ""
+        out.append({
+            "kamer": "TK",
+            "nummer": nummer,
+            "titel": ((z.get("Onderwerp") or "").strip() or z.get("Soort") or "")[:200],
+            "uitleg": f"{z.get('Soort') or 'Debat'}. Op de agenda van {z.get('Voortouwnaam') or 'de Kamer'}.",
+            "datum": (z.get("Datum") or "")[:10],
+            "status_tekst": "Status: " + (z.get("Status") or ""),
+            "link": "https://www.tweedekamer.nl/zoeken?qry=" + nummer,
+        })
+    return out
+
+
 def main():
     out = {
         "bron": "live",
         "bijgewerkt": datetime.date.today().isoformat(),
-        "debatten": [],
     }
     for sleutel, soort in SETS.items():
         out[sleutel] = [item(z) for z in haal_op(soort)]
+    out["debatten"] = haal_debatten()
     with open("data/kamer.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
