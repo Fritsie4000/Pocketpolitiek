@@ -3,11 +3,28 @@
 import datetime
 import json
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
 BASE = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Zaak"
 SETS = {"wetten": "Wetgeving", "brieven": "Brief regering", "moties": "Motie"}
+
+
+def lees_json(url, pogingen=4):
+    """Haalt JSON op; probeert het opnieuw bij tijdelijke serverfouten (5xx)."""
+    for i in range(pogingen):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or i == pogingen - 1:
+                raise
+        except urllib.error.URLError:
+            if i == pogingen - 1:
+                raise
+        time.sleep(10 * (i + 1))
 
 
 def haal_op(soort):
@@ -18,8 +35,7 @@ def haal_op(soort):
         "$expand": "ZaakActor($select=ActorNaam,Functie,Relatie)",
     }
     url = BASE + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=60) as r:
-        return json.load(r)["value"]
+    return lees_json(url)["value"]
 
 
 # De 18 departementen die sinds juni 2026 onderwerpen hebben ingediend.
@@ -89,13 +105,13 @@ ACTIVITEIT = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Activiteit"
 def haal_debatten():
     vandaag = datetime.date.today().isoformat() + "T00:00:00Z"
     params = {
+        # Plenaire debatten én commissiedebatten.
         "$filter": f"contains(Soort,'debat') and Verwijderd eq false and Datum ge {vandaag}",
         "$orderby": "Datum asc",
         "$top": "12",
     }
     url = ACTIVITEIT + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=60) as r:
-        rijen = json.load(r)["value"]
+    rijen = lees_json(url)["value"]
     out = []
     for z in rijen:
         nummer = z.get("Nummer") or ""
