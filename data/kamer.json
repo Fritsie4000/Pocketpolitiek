@@ -126,6 +126,46 @@
  "brieven": [
   {
    "kamer": "TK",
+   "nummer": "2026Z29262",
+   "titel": "Voortgangsbrief Einstein Telescope",
+   "uitleg": "Voortgangsbrief Einstein Telescope",
+   "datum": "2026-12-21",
+   "ministerie": "Onderwijs, Cultuur en Wetenschap",
+   "status_tekst": "Vrijgegeven door de Kamer",
+   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29262"
+  },
+  {
+   "kamer": "TK",
+   "nummer": "2026Z29248",
+   "titel": "Landelijk Convenant Sociale Veiligheid in het OV",
+   "uitleg": "Landelijk Convenant Sociale Veiligheid in het OV",
+   "datum": "2026-12-21",
+   "ministerie": "Infrastructuur en Waterstaat",
+   "status_tekst": "Vrijgegeven door de Kamer",
+   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29248"
+  },
+  {
+   "kamer": "TK",
+   "nummer": "2026Z29249",
+   "titel": "Verslag van de formele Raad Werkgelegenheid en Sociaal Beleid van 7 december 2026",
+   "uitleg": "Verslag van de formele Raad Werkgelegenheid en Sociaal Beleid van 7 december 2026",
+   "datum": "2026-12-21",
+   "ministerie": "Sociale Zaken en Werkgelegenheid",
+   "status_tekst": "Vrijgegeven door de Kamer",
+   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29249"
+  },
+  {
+   "kamer": "TK",
+   "nummer": "2026Z29247",
+   "titel": "Ontwerpprogramma's onder de omgevingswet NWP, SGBP, ORBP en BOG",
+   "uitleg": "Ontwerpprogramma's onder de omgevingswet NWP, SGBP, ORBP en BOG",
+   "datum": "2026-12-21",
+   "ministerie": "Infrastructuur en Waterstaat",
+   "status_tekst": "Vrijgegeven door de Kamer",
+   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29247"
+  },
+  {
+   "kamer": "TK",
    "nummer": "2026Z29161",
    "titel": "Voortgang Nationaal Programma Berging Vliegtuigwrakken",
    "uitleg": "Voortgang Nationaal Programma Berging Vliegtuigwrakken",
@@ -203,46 +243,6 @@
    "ministerie": "Justitie en Veiligheid",
    "status_tekst": "Vrijgegeven door de Kamer",
    "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29179"
-  },
-  {
-   "kamer": "TK",
-   "nummer": "2026Z29183",
-   "titel": "Verslag COP31 2026",
-   "uitleg": "Verslag COP31 2026",
-   "datum": "2026-12-18",
-   "ministerie": "Klimaat en Groene Groei",
-   "status_tekst": "Vrijgegeven door de Kamer",
-   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29183"
-  },
-  {
-   "kamer": "TK",
-   "nummer": "2026Z29195",
-   "titel": "Verslag eerste internetconsultatie suikerbelastingen",
-   "uitleg": "Verslag eerste internetconsultatie suikerbelastingen",
-   "datum": "2026-12-18",
-   "ministerie": "Financiën",
-   "status_tekst": "Vrijgegeven door de Kamer",
-   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29195"
-  },
-  {
-   "kamer": "TK",
-   "nummer": "2026Z29216",
-   "titel": "Beleidsreactie WODC-rapporten selectiviteit in de strafrechtketen",
-   "uitleg": "Beleidsreactie WODC-rapporten selectiviteit in de strafrechtketen",
-   "datum": "2026-12-18",
-   "ministerie": "Justitie en Veiligheid",
-   "status_tekst": "Vrijgegeven door de Kamer",
-   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29216"
-  },
-  {
-   "kamer": "TK",
-   "nummer": "2026Z29194",
-   "titel": "Reactie op verzoek commissie over een burgerbrief over teruggeleiding kinderen naar Spanje",
-   "uitleg": "Reactie op verzoek commissie over een burgerbrief over teruggeleiding kinderen naar Spanje",
-   "datum": "2026-12-18",
-   "ministerie": "Justitie en Veiligheid",
-   "status_tekst": "Vrijgegeven door de Kamer",
-   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29194"
   }
  ],
  "moties": [
