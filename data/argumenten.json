@@ -1,0 +1,491 @@
+{
+ "uitleg": "Argumenten voor (v) en tegen (t) per dossier: partij en samenvatting. Door AI samengevat uit de officiële verslagen van de debatten in de Tweede Kamer. d = laatste debatdag, a = nummer van dat debat, c = commissie. Altijd evenveel argumenten aan beide kanten.",
+ "bijgewerkt": "2026-12-22",
+ "wetten": {
+  "37052": {
+   "v": [
+    [
+     "D66",
+     "Een doel voor de uitstoot zorgt dat de natuur echt herstelt. Dan houden vergunningen stand bij de rechter en kan er weer worden gebouwd."
+    ],
+    [
+     "CDA",
+     "Wie alleen kijkt naar wat er in de natuur neerkomt, houdt boeren in onzekerheid. Vaste doelen voor de uitstoot geven houvast."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Er is geen stikstofprobleem. De wet heeft wel grote gevolgen voor boeren, voedsel en dorpen."
+    ],
+    [
+     "PvdD",
+     "De wet zwakt de bescherming van de natuur af. De grens voor wat de natuur aankan, moet juist in de wet blijven."
+    ]
+   ],
+   "d": "2026-12-17",
+   "a": "2026A09593",
+   "c": 0
+  },
+  "36976": {
+   "v": [
+    [
+     "D66",
+     "Wie er al jaren zit, mag geen vast voordeel hebben. Tanken, laden en de winkel apart verdelen geeft nieuwe bedrijven een kans."
+    ],
+    [
+     "VVD",
+     "Vanaf 2028 lopen veel vergunningen af. Een open veiling is dan een goed nieuw systeem, als kwaliteit ook meetelt."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "De overheid gaat te veel bepalen wie wat waar mag doen. Het tekort aan veilige plekken voor chauffeurs blijft bestaan."
+    ],
+    [
+     "FVD",
+     "Familiebedrijven kunnen hun laadstation verliezen aan een groot buitenlands bedrijf."
+    ]
+   ],
+   "d": "2026-12-15",
+   "a": "2026A07702",
+   "c": 0
+  },
+  "36972": {
+   "v": [
+    [
+     "PRO",
+     "De toets is niet uit te voeren. Hij kost tijd en mensen bij instanties die al genoeg te doen hebben."
+    ],
+    [
+     "VVD",
+     "De toets kost instanties veel werk, terwijl maar zo'n 300 mensen per jaar met deze kaart komen."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Een werkgever moet eerst laten zien dat er in Nederland of Europa niemand te vinden is."
+    ],
+    [
+     "JA21",
+     "Zonder toets houdt Nederland minder grip op migratie, met onzekere gevolgen."
+    ]
+   ],
+   "d": "2026-12-14",
+   "a": "2026A08599",
+   "c": 1
+  },
+  "36713": {
+   "v": [
+    [
+     "VVD",
+     "Een eigen bijdrage maakt mensen bewust van wat zorg kost. Zo blijft de hulp ook in de toekomst te betalen."
+    ],
+    [
+     "CDA",
+     "Gemeenten vragen hier al jaren om. Er moet hulp overblijven voor mensen die het echt nodig hebben."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Dit is gewoon een bezuiniging. Mensen betalen veel meer voor precies dezelfde hulp."
+    ],
+    [
+     "SP",
+     "De bijdrage komt boven op alle andere zorgkosten. Ook mensen met een laag inkomen gaan meer betalen."
+    ]
+   ],
+   "d": "2026-12-10",
+   "a": "2026A05563",
+   "c": 0
+  },
+  "36984": {
+   "v": [
+    [
+     "VVD",
+     "De dreiging van terreur is hoog. Dan moet de regering alle middelen houden om in te grijpen."
+    ],
+    [
+     "D66",
+     "Dit middel helpt om uitgereisde terroristen buiten Nederland te houden."
+    ]
+   ],
+   "t": [
+    [
+     "PRO",
+     "De minister kan dit doen zonder dat er een strafzaak is. Beter is het om deze mensen hier zwaar te straffen."
+    ],
+    [
+     "ChristenUnie",
+     "Terroristen mogen hun straf niet ontlopen. Wie zijn paspoort verliest, wordt misschien nooit berecht."
+    ]
+   ],
+   "d": "2026-11-26",
+   "a": "2026A08664",
+   "c": 1
+  },
+  "37053": {
+   "v": [
+    [
+     "VVD",
+     "Dit is de snelste weg naar belasting over winst die je echt hebt gemaakt."
+    ],
+    [
+     "CDA",
+     "De Eerste Kamer twijfelde aan het vorige plan. Dit is een manier om er toch samen uit te komen."
+    ]
+   ],
+   "t": [
+    [
+     "PRO",
+     "De wet is met te veel haast gemaakt. En wie zelf kiest wanneer hij winst neemt, kiest ook wanneer hij belasting betaalt."
+    ],
+    [
+     "ChristenUnie",
+     "Het plan is niet goed betaald. De Raad van State raadde het af, onder meer omdat het veel extra mensen kost."
+    ]
+   ],
+   "d": "2026-11-10",
+   "a": "2026A08330",
+   "c": 0
+  },
+  "37022": {
+   "v": [
+    [
+     "PRO",
+     "Ook de allerrijksten moeten eerlijk bijdragen, zodat werken meer loont. Daarvoor wijzigde de Tweede Kamer het plan."
+    ]
+   ],
+   "t": [
+    [
+     "VVD",
+     "De wijziging van PRO is slecht voor ondernemers en de economie, en gaat in tegen de afspraken van het kabinet."
+    ]
+   ],
+   "d": "2026-11-12",
+   "a": "2026A08376",
+   "c": 0
+  },
+  "37024": {
+   "v": [
+    [
+     "VVD",
+     "Jonge bedrijven kunnen personeel zo aantrekkelijker belonen met aandelen. Dat helpt ze groeien."
+    ]
+   ],
+   "t": [
+    [
+     "PRO",
+     "De regeling is moeilijk uit te voeren. De Raad van State waarschuwde voor ongelijke behandeling en verboden staatssteun."
+    ]
+   ],
+   "d": "2026-11-12",
+   "a": "2026A08376",
+   "c": 0
+  },
+  "36918": {
+   "v": [
+    [
+     "VVD",
+     "De kans op een aanslag is reëel. Houd daarom alle middelen beschikbaar om Nederland veilig te houden."
+    ],
+    [
+     "D66",
+     "De wet is een vangnet. Dat hij weinig is gebruikt, betekent niet dat hij overbodig is."
+    ]
+   ],
+   "t": [
+    [
+     "PRO",
+     "Onderzoekers vonden de tijdelijke wet geen noodzakelijk middel tegen terrorisme."
+    ],
+    [
+     "DENK",
+     "De wet beperkt rechten en vrijheden van burgers zonder goede reden."
+    ]
+   ],
+   "d": "2026-10-05",
+   "a": "2026A07060",
+   "c": 1
+  },
+  "36634": {
+   "v": [
+    [
+     "VVD",
+     "Goede vliegverbindingen versterken de economie en Schiphol, zolang de concurrentie eerlijk is."
+    ],
+    [
+     "D66",
+     "Internationale afspraken over luchtvaart zijn nodig, al moet Nederland kunnen bijsturen."
+    ]
+   ],
+   "t": [
+    [
+     "BBB",
+     "Verbindingen zijn belangrijk, maar de voorwaarden om onze markt te openen moeten kloppen. Daar zijn zorgen over."
+    ],
+    [
+     "PvdD",
+     "Het verdrag leidt tot oneerlijke concurrentie. De kosten voor de samenleving zijn niet bekend."
+    ]
+   ],
+   "d": "2026-05-28",
+   "a": "2026A02120",
+   "c": 0
+  },
+  "36700": {
+   "v": [
+    [
+     "VVD",
+     "Nederland leeft van handel en heeft sterke verbindingen nodig, met eerlijke concurrentie."
+    ],
+    [
+     "D66",
+     "Internationale afspraken over luchtvaart zijn nodig, al moet Nederland kunnen bijsturen."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Het verdrag leidt tot oneerlijke concurrentie. De gevolgen moeten eerst worden onderzocht."
+    ],
+    [
+     "PvdD",
+     "Luchtvaartverdragen kunnen nadelen hebben voor Nederlanders. De kosten voor de samenleving zijn niet bekend."
+    ]
+   ],
+   "d": "2026-05-28",
+   "a": "2026A02120",
+   "c": 0
+  },
+  "36876": {
+   "v": [
+    [
+     "VVD",
+     "Wie met opzet het milieu vervuilt, moet hard worden aangepakt en de schade betalen."
+    ],
+    [
+     "D66",
+     "De wet geeft een zetje aan zwaardere straffen en een grotere kans om gepakt te worden."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "De regels zijn te vaag. Bedrijven weten niet waar ze aan toe zijn."
+    ],
+    [
+     "BBB",
+     "Een boer die zich aan zijn vergunning houdt, mag niet worden gestraft voor fouten van de overheid."
+    ]
+   ],
+   "d": "2026-10-12",
+   "a": "2026A04255",
+   "c": 1
+  },
+  "36947": {
+   "v": [
+    [
+     "VVD",
+     "Groen gas uit eigen land maakt ons minder afhankelijk van gas uit het buitenland."
+    ],
+    [
+     "D66",
+     "Er moet meer groen gas uit Nederland en Europa komen. Daarom moet de wet snel ingaan."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Huishoudens betalen al veel voor energie en gaan nu nog meer betalen."
+    ],
+    [
+     "JA21",
+     "Groen gas is prima, maar 2027 is te vroeg. Het is niet zeker dat er hier ook meer van wordt gemaakt."
+    ]
+   ],
+   "d": "2026-09-21",
+   "a": "2026A06379",
+   "c": 1
+  },
+  "36922": {
+   "v": [
+    [
+     "D66",
+     "Deze studenten misten de basisbeurs. Het is goed om dat te erkennen met een extra bedrag."
+    ],
+    [
+     "VVD",
+     "Studenten van toen vonden de terugkeer van de basisbeurs oneerlijk. Dit zet er een punt achter."
+    ]
+   ],
+   "t": [
+    [
+     "JA21",
+     "Sommige oud-studenten verdienen nu goed. Het geld is hard nodig voor andere dingen."
+    ],
+    [
+     "Groep Markuszower",
+     "De basisbeurs is bedoeld voor tijdens de studie. Een goede reden om nu nog te betalen, ontbreekt."
+    ]
+   ],
+   "d": "2026-09-23",
+   "a": "2026A05125",
+   "c": 0
+  },
+  "36702": {
+   "v": [
+    [
+     "D66",
+     "Medische gegevens zijn beter beschermd. Je kunt ook beter nagaan wie je dossier heeft bekeken."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Er zijn zorgen over de kosten en de uitvoering, bijvoorbeeld voor invallers en zzp'ers in de zorg."
+    ]
+   ],
+   "d": "2026-09-24",
+   "a": "2026A03919",
+   "c": 0
+  },
+  "36655": {
+   "v": [
+    [
+     "PRO",
+     "Schiphol heeft alleen toekomst als de zorgen van omwonenden serieus worden genomen."
+    ],
+    [
+     "D66",
+     "De luchtvaart weet de weg naar Den Haag al te vinden. Omwonenden hebben een eigen stem nodig."
+    ]
+   ],
+   "t": [
+    [
+     "VVD",
+     "Het is niet zeker dat de raad alle omwonenden vertegenwoordigt. Ook wie bij Schiphol werkt, woont soms in de buurt."
+    ],
+    [
+     "BBB",
+     "Vooral mensen uit actiegroepen doen mee. De omgeving bestaat uit meer dan tegenstanders van Schiphol."
+    ]
+   ],
+   "d": "2026-09-23",
+   "a": "2026A06363",
+   "c": 0
+  },
+  "36799": {
+   "v": [
+    [
+     "CDA",
+     "Er leven mensen in armoede terwijl er geld voor hen klaarligt. Dat moet anders."
+    ],
+    [
+     "D66",
+     "Sommige mensen durven geen hulp meer te vragen. Dan moet de overheid zelf de eerste stap zetten."
+    ]
+   ],
+   "t": [
+    [
+     "JA21",
+     "De regeling is vaag en heeft geen duidelijk einde. De gevolgen zijn niet goed te overzien."
+    ],
+    [
+     "SGP",
+     "De rekening mag niet bij gezinnen terechtkomen. Het kabinet wilde daarvoor het kindgebonden budget verlagen."
+    ]
+   ],
+   "d": "2026-09-07",
+   "a": "2026A05279",
+   "c": 1
+  },
+  "36899": {
+   "v": [
+    [
+     "VVD",
+     "Wie bewust en vaak de regels overtreedt, moet stevig worden aangepakt."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Nederland geeft hiermee opnieuw macht weg aan Brussel."
+    ]
+   ],
+   "d": "2026-09-09",
+   "a": "2026A05270",
+   "c": 0
+  },
+  "36892": {
+   "v": [
+    [
+     "VVD",
+     "Een vaste manier van werken is goed voor het vertrouwen in het bestuur en ook voor de kandidaat zelf."
+    ],
+    [
+     "CDA",
+     "Een gesprek vooraf legt mogelijke problemen op tafel voordat het echte problemen worden."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Partijen en kandidaten zijn hier zelf verantwoordelijk voor. De burgemeester krijgt een rol die niet bij hem past."
+    ],
+    [
+     "Groep Markuszower",
+     "Gemeenten doen dit al jaren. Een nieuwe wet is daarvoor niet nodig."
+    ]
+   ],
+   "d": "2026-09-02",
+   "a": "2026A03347",
+   "c": 0
+  },
+  "36879": {
+   "v": [
+    [
+     "D66",
+     "Vieze lucht maakt mensen ziek en kost de samenleving miljarden per jaar."
+    ],
+    [
+     "VVD",
+     "De regels moeten worden ingevoerd, zolang Nederland niet verder gaat dan Europa vraagt."
+    ]
+   ],
+   "t": [
+    [
+     "PVV",
+     "Brussel bepaalt en Nederland tekent. Boeren kunnen hierdoor hun vergunning kwijtraken."
+    ],
+    [
+     "FVD",
+     "De strengere normen kunnen grote gevolgen hebben voor woningbouw, industrie en landbouw."
+    ]
+   ],
+   "d": "2026-09-09",
+   "a": "2026A04100",
+   "c": 0
+  },
+  "36774": {
+   "v": [
+    [
+     "PRO",
+     "Soms koopt één partij steeds meer kleine bedrijven op. Klanten betalen dan te veel, dus moet de toezichthouder kunnen ingrijpen."
+    ]
+   ],
+   "t": [
+    [
+     "JA21",
+     "Het geeft onzekerheid. Investeerders in jonge bedrijven weten niet of een overname later wordt onderzocht."
+    ]
+   ],
+   "d": "2026-09-03",
+   "a": "2026A05877",
+   "c": 0
+  }
+ }
+}

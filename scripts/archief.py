@@ -8,7 +8,7 @@ data/stemmen.json  per wet welke fracties voor en tegen stemden
 Elk stuk krijgt een ministerie en een of meer onderwerpen. Dat gebeurt met vaste regels, zonder AI.
 Aan het eind volgt een controle: het aantal stukken moet kloppen met wat de Tweede Kamer zelf telt.
 """
-import collections, datetime, json, re, sys, time, urllib.parse, urllib.request
+import collections, datetime, difflib, json, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
@@ -131,6 +131,35 @@ def uitslag(besluiten):
     return ""
 
 
+def kernwoorden(s):
+    s = unicodedata.normalize("NFD", re.sub(r"\([^)]*\d+/\d+[^)]*\)", "", s or "")).encode("ascii", "ignore").decode().lower()
+    return set(re.findall(r"[a-z0-9]+", s)) - {"tweeminutendebat", "minutendebat", "commissiedebat", "debat", "de", "het", "een", "en", "van", "in", "voor", "over", "d", "raad", "inclusief"}
+
+
+def koppel_tweeminuten(acts, cds):
+    """Een tweeminutendebat rondt een commissiedebat af. De Tweede Kamer zet de datum daarvan in de titel, zoals (CD 24/9).
+    We zoeken op die dag het commissiedebat met dezelfde naam. Is dat niet duidelijk, dan koppelen we niet."""
+    uit, over = {}, []
+    for a in acts:
+        t = schoon(a["Onderwerp"])
+        m = re.search(r"\bC(?:D|ommissiedebat)\.?\s*(?:d\.d\.\s*)?(\d{1,2})[/-](\d{1,2})", t)
+        if "tweeminutendebat" not in a["Soort"].lower() or not m:
+            continue
+        dag, maand, eigen = int(m[1]), int(m[2]), (a["Datum"] or "")[:10]
+        jaar = int(eigen[:4]) - (f"{maand:02}-{dag:02}" > eigen[5:])
+        w, l = kernwoorden(t), []
+        for c in cds:
+            if (c["Datum"] or "")[:10] == f"{jaar}-{maand:02}-{dag:02}" and c["Status"] not in ("Geannuleerd", "Verplaatst"):
+                v = kernwoorden(c["Onderwerp"])
+                l.append((len(w & v) / max(1, min(len(w), len(v))), c["Nummer"], c))
+        l.sort(key=lambda x: x[:2], reverse=True)
+        if l and l[0][0] >= .5 and (len(l) == 1 or l[0][0] - l[1][0] >= .19):
+            uit[a["Nummer"]] = l[0][2]
+        else:
+            over.append(t)
+    return uit, over
+
+
 def dossier_van(z):
     d = (z["Kamerstukdossier"] or [None])[0]
     return d or {}
@@ -139,7 +168,7 @@ def dossier_van(z):
 def main():
     zaakf = "Verwijderd eq false and Soort eq '{}' and GestartOp ge " + SINDS
     rest = ("$select=Id,Nummer,Soort,Titel,Citeertitel,Onderwerp,GestartOp,Kabinetsappreciatie&$expand=ZaakActor($select=ActorNaam,ActorFractie,Functie,Relatie),"
-            "Kamerstukdossier($select=Nummer,Toevoeging,Titel),Besluit($select=BesluitSoort),Agendapunt($select=Id;$expand=Activiteit($select=Nummer,Soort,Datum,Voortouwnaam))")
+            "Kamerstukdossier($select=Nummer,Toevoeging,Titel),Besluit($select=BesluitSoort),Agendapunt($select=Id,Onderwerp;$expand=Activiteit($select=Nummer,Soort,Datum,Voortouwnaam))")
     zaken, controle = {}, {}
     for soort in ("Wetgeving", "Initiatiefwetgeving", "Begroting", "Verdrag", "Initiatiefnota", "Brief regering", "Motie"):
         zaken[soort] = haal("Zaak", zaakf.format(soort), rest)
@@ -147,6 +176,11 @@ def main():
     debatf = f"Verwijderd eq false and Datum ge {SINDS} and (startswith(Soort,'Plenair debat') or Soort eq 'Commissiedebat' or Soort eq 'Wetgevingsoverleg' or Soort eq 'Notaoverleg')"
     acts = haal("Activiteit", debatf, "$select=Nummer,Soort,Onderwerp,Datum,Status,Besloten,Voortouwnaam&$expand=ActiviteitActor($select=Functie,Relatie)")
     controle["Debatten"] = [len({a["Nummer"] for a in acts}), tel("Activiteit", debatf)]
+
+    vroeger = haal("Activiteit", f"Verwijderd eq false and Datum ge 2025-09-01T00:00:00Z and Datum lt {SINDS} and (Soort eq 'Commissiedebat' or Soort eq 'Wetgevingsoverleg' or Soort eq 'Notaoverleg')", "$select=Nummer,Soort,Onderwerp,Datum,Status")
+    voorganger, los = koppel_tweeminuten(acts, [a for a in acts if not a["Soort"].startswith("Plenair")] + vroeger)
+    vervolg = {c["Nummer"]: n for n, c in voorganger.items()}
+    print("Tweeminutendebatten gekoppeld:", len(voorganger), "| niet gevonden:", los)
 
     # 1. Ministerie per brief en wet staat vast; per dossier onthouden we welk ministerie erover schrijft.
     per_dossier = collections.defaultdict(collections.Counter)
@@ -221,6 +255,9 @@ def main():
             archief.append(x)
     motie_op = collections.Counter()
     moties = []
+    bekend = {a["Nummer"] for a in acts if a["Status"] not in ("Geannuleerd", "Verplaatst") and not a["Besloten"]}
+    # Moties die samen op de stemlijst staan ("Moties ingediend bij ...") horen bij hetzelfde debat.
+    lijst_debat, lijst_van = collections.defaultdict(set), collections.defaultdict(list)
     for z in zaken["Motie"]:
         x, d = basis(z, "Motie")
         x["u"] = uitslag(z["Besluit"])
@@ -231,11 +268,56 @@ def main():
             x["f"] = ind[0]["ActorFractie"]
         for ap in z["Agendapunt"]:
             act = ap.get("Activiteit") or {}
-            if act.get("Soort") != "Stemmingen" and act.get("Nummer"):
+            if act.get("Soort") != "Stemmingen" and act.get("Nummer") in bekend and "a" not in x:
                 x["a"] = act["Nummer"]
                 motie_op[act["Nummer"]] += 1
-                break
+        for ap in z["Agendapunt"]:
+            if (ap.get("Activiteit") or {}).get("Soort") == "Stemmingen":
+                lijst_van[x["n"]].append((ap["Id"], schoon(ap.get("Onderwerp"))))
+                if "a" in x:
+                    lijst_debat[ap["Id"]].add(x["a"])
         moties.append(x)
+    telling = collections.Counter()
+
+    def bij(naam):
+        m = re.search(r"ingediend (?:bij|tijdens) (.+)$", naam, re.I)
+        return m.group(1).strip(" .") if m else ""
+
+    def kern_motie(t):
+        return re.sub(r"\s*\(t\.v\.v\..*$", "", re.sub(r"^.*? over ", "", t, count=1)).lower()
+
+    naam_debat = collections.defaultdict(set)
+    for x in moties:
+        if "a" in x:
+            for ap, naam in lijst_van[x["n"]]:
+                if bij(naam) and len(lijst_debat[ap]) == 1:
+                    naam_debat[bij(naam).lower()].add(x["a"])
+    for x in moties:
+        if "a" in x:
+            telling["direct"] += 1
+            continue
+        for ap, naam in lijst_van[x["n"]]:
+            if len(lijst_debat[ap]) == 1 and re.search(r"ingediend bij", naam, re.I):
+                x["a"] = next(iter(lijst_debat[ap]))
+                telling["via stemlijst"] += 1
+                break
+        else:
+            m = [y for y in (bij(naam) for _, naam in lijst_van[x["n"]]) if y]
+            # Een gewijzigde motie vervangt een eerdere: dezelfde tekst in hetzelfde dossier, of dezelfde naam op een eerdere stemlijst.
+            eerder = [y for y in moties if y is not x and y.get("k") == x.get("k") and "a" in y and y["d"] <= x["d"]] if "wijzig" in x["t"][:20].lower() or "gewijz" in x["t"][:20].lower() else []
+            best = max(((difflib.SequenceMatcher(None, kern_motie(x["t"]), kern_motie(y["t"])).ratio(), y["a"]) for y in eerder), default=(0, ""))
+            zelfde = naam_debat.get(m[0].lower(), set()) if m else set()
+            if best[0] >= .8:
+                x["a"] = best[1]
+                telling["via eerdere versie"] += 1
+            elif len(zelfde) == 1:
+                x["a"] = next(iter(zelfde))
+                telling["via naam"] += 1
+            else:
+                if m:
+                    x["b"] = m[0]
+                telling["alleen naam" if m else "onbekend"] += 1
+    print("Moties bij een debat:", dict(telling))
     brieven = [basis(z, "Brief regering")[0] for z in zaken["Brief regering"]]
     weg = collections.Counter()
     for a in acts:
@@ -255,6 +337,11 @@ def main():
             x["k"] = nr.group(1)
             if waarom.get(x["k"], {}).get("k"):
                 x["o"] = waarom[x["k"]]["k"]
+        if a["Nummer"] in voorganger:
+            c = voorganger[a["Nummer"]]
+            x["na"] = {"n": c["Nummer"], "t": schoon(c["Onderwerp"]), "d": c["Datum"][:10]}
+        if a["Nummer"] in vervolg:
+            x["ve"] = vervolg[a["Nummer"]]
         if motie_op[a["Nummer"]]:
             x["c"] = motie_op[a["Nummer"]]
         archief.append(x)

@@ -6,6 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Pocketpolitiek</title>
+<meta name="description" content="Zie wat de Tweede en Eerste Kamer voor het land doen, in gewone taal. Zonder account.">
+<meta property="og:title" content="Pocketpolitiek: Den Haag in je broekzak">
+<meta property="og:description" content="Zie wat de Tweede en Eerste Kamer voor het land doen, in gewone taal.">
+<meta property="og:type" content="website"><meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="https://pocketpolitiek.nl/deel.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' width='36' height='36' aria-hidden='true'%3E%3Crect width='40' height='40' rx='9' fill='%2312291f'/%3E%3Cg transform='translate(5 4.500) scale(.75)'%3E%3Cg style='fill:%23ffb59a'%3E%3Ccircle cx='4.8' cy='20.0' r='2.7'/%3E%3Ccircle cx='6.8' cy='12.4' r='2.7'/%3E%3Ccircle cx='12.4' cy='6.8' r='2.7'/%3E%3Ccircle cx='20.0' cy='4.8' r='2.7'/%3E%3Ccircle cx='12.4' cy='20.0' r='2.7'/%3E%3Ccircle cx='16.2' cy='13.4' r='2.7'/%3E%3C/g%3E%3Cg style='fill:%237fa38d'%3E%3Ccircle cx='27.6' cy='6.8' r='2.7'/%3E%3Ccircle cx='33.2' cy='12.4' r='2.7'/%3E%3Ccircle cx='35.2' cy='20.0' r='2.7'/%3E%3Ccircle cx='23.8' cy='13.4' r='2.7'/%3E%3Ccircle cx='27.6' cy='20.0' r='2.7'/%3E%3C/g%3E%3Cpath d='M4.6 24.6H35.4Q36.6 24.6 36.6 25.8V33.2Q36.6 34.7 35.2 35.1L21 39.3Q20 39.6 19 39.3L4.8 35.1Q3.4 34.7 3.4 33.2V25.8Q3.4 24.6 4.6 24.6Z' fill='%23fbf3df'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--bg:#12291f;--soft:#1d3a2d;--line:#345645;--txt:#fbf3df;--muted:#a9c2b0;--zacht:#dbe3cf;--accent:#ffb59a;--knop:#ffb59a;--opknop:#3a1508;--dim:#50735f;--hr:10px;--kr:16px;--wet:#ffb59a;--motie:#d7e58a;--brief:#f3cf7a;--debat:#b7d3ff}
@@ -65,15 +70,6 @@ main{flex:1;min-width:0}
 .paneel{padding:24px;max-width:760px}
 .paneel h2{font-weight:600;font-size:22px;letter-spacing:-.01em;margin:0 0 6px}
 .paneel p{line-height:1.6;color:var(--zacht)}
-#detail{position:fixed;top:0;right:0;bottom:0;width:380px;background:var(--bg);box-shadow:-2px 0 12px rgba(0,0,0,.15);padding:24px;transform:translateX(105%);transition:transform .2s;overflow:auto;z-index:20}
-#detail.open{transform:none}
-#detail .sluit{float:right;border:0;background:none;font-size:22px;color:var(--muted)}
-#detail .soort{font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
-#detail h3{font-weight:400;font-size:20px;margin:8px 0 14px;line-height:1.3}
-#detail dl{margin:0;font-size:13px}
-#detail dt{color:var(--muted);margin-top:10px}
-#detail dd{margin:2px 0 0}
-#detail a{color:var(--accent)}
 .leeg{color:var(--muted);padding:24px}
 @media (max-width:800px){
   aside{display:none}
@@ -91,8 +87,6 @@ main{flex:1;min-width:0}
   .tabs{position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1px solid var(--line);justify-content:space-around;padding:6px 0;z-index:10}
   .tabs button{flex:1;padding:8px 4px}
   body{padding-bottom:64px}
-  #detail{top:auto;left:0;right:0;width:auto;max-height:70vh;border-radius:16px 16px 0 0;transform:translateY(105%)}
-  #detail.open{transform:none}
   .paneel{padding:16px}
 }
 @media (max-width:800px){
@@ -250,7 +244,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   .schuif{display:none}
   .raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
   .topic-kop .hoes{width:72px;flex-basis:72px}.topic-kop h2{font-size:25px}
-  #detail{width:100%}
 }
 .zetels{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;margin:28px 0 64px}
 .paneel h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
@@ -274,7 +267,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .z-partij summary i{width:14px;height:14px;border-radius:50%;flex:none}
 .z-partij summary small{font-size:14px;font-weight:400;color:var(--muted)}
 .z-namen{list-style:none;margin:0;padding:0 0 22px 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:9px 24px}
-.z-namen li{line-height:1.35}.z-namen a{color:var(--txt);text-decoration:none;display:inline-block;padding:5px 0}.z-namen a::after{content:"\2197";color:var(--accent);margin-left:6px;font-size:13px}.z-namen a:hover{text-decoration:underline;text-underline-offset:3px}.z-namen small{display:block;color:var(--muted);font-size:12px}
+.z-namen li{line-height:1.35}.z-namen a{color:var(--txt);text-decoration:none;display:inline-block;padding:5px 0}.z-namen a:hover{text-decoration:underline;text-underline-offset:3px}.z-namen small{display:block;color:var(--muted);font-size:12px}
 .z-stand-kop{margin-top:72px!important}
 @media (max-width:800px){.z-midden{margin-top:-61px}.z-midden strong{font-size:54px}.z-midden span{margin-top:14px}}
 @media (max-width:900px){.zetels{grid-template-columns:minmax(0,1fr);gap:36px;margin:20px 0 48px}.z-wie .z-zoek{display:block!important;order:0}.z-namen{grid-template-columns:repeat(2,minmax(0,1fr));padding-left:0}.z-partij summary{flex-wrap:nowrap}}
@@ -394,9 +387,6 @@ a.kijk::before{content:"";border-left:9px solid currentColor;border-top:6px soli
 .alles{white-space:nowrap;border:0;background:none;color:var(--accent);font-weight:600;font-size:14px;padding:8px}
 .rij.uit .baan{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 22px;overflow:visible}
 .rij.uit .baan .plaat{width:auto}.rij.uit .schuif{display:none}
-#detail{border-radius:0;box-shadow:-1px 0 0 var(--line),-24px 0 60px rgba(0,0,0,.5)}
-#detail h3{font-weight:700;font-size:26px;letter-spacing:-.03em;line-height:1.15}
-#detail .sluit{position:sticky;top:0;border:1px solid var(--line);background:var(--bg);border-radius:999px;font-size:14px;font-weight:600;color:var(--txt);padding:8px 14px}
 @media (max-width:1100px){.held{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media (max-width:800px){
   .paneel{padding:24px 16px 40px}
@@ -407,12 +397,10 @@ a.kijk::before{content:"";border-left:9px solid currentColor;border-top:6px soli
   .rij.uit .baan .plaat.rond{width:auto}
   .tellers{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px}
   .terug{padding:7px 12px}
-  #detail{z-index:30}
 }
 @media (min-width:801px){.home .topics-rij{display:none}}
-@media (prefers-reduced-motion:reduce){.hoes svg,#detail{transition:none}}
+@media (prefers-reduced-motion:reduce){.hoes svg{transition:none}}
 .dag.vandaag .dag-kop b,.mcel.vandaag span,.cel.vandaag .nr{background:var(--knop)}
-#detail:not(.open){box-shadow:none;visibility:hidden}
 .regel .echo,.snel .echo{display:none}
 .knop.on{color:var(--opknop);border-color:var(--knop);background:var(--knop)}
 .zoek{color:var(--txt)}.zoek::placeholder{color:var(--muted)}
@@ -440,7 +428,7 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
 .weg a,.meer-lezen a{display:inline-block;padding:8px 0}
 .acties a{display:inline-block;padding:8px 2px}
 .o-kaart>a,.o-motie>a{display:inline-block;padding:5px 0}
-.o-kaart>a:not(.kijk)::after,.o-motie>a::after{content:"\2197";color:var(--accent);margin-left:6px;font-size:.85em}
+
 .zk{margin:32px 0 12px!important}.zoek-namen{padding-left:0!important}.zoekmuur{max-width:760px;margin-top:20px}
 .waarom-strook{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;text-align:left;border:0;background:var(--soft);border-radius:14px;padding:26px 32px;margin-top:12px}
 .waarom-strook b{display:block;font-size:22px;letter-spacing:-.025em}.waarom-strook small{display:block;font-size:15px;color:var(--zacht);margin-top:4px}.waarom-strook i{font-style:normal;font-size:30px;color:var(--accent)}.waarom-strook:hover b{text-decoration:underline;text-underline-offset:4px}
@@ -492,8 +480,6 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
 .meerbalk{display:flex;gap:26px;margin-top:8px}.meerbalk .tekstknop{min-height:44px}
 .meer-dag{display:block;border:0;background:none;color:var(--accent);font-weight:600;font-size:13px;padding:10px 12px;min-height:40px}.meer-lijst{margin:0 16px;min-height:44px}
 /* paneel */
-#detail .d-kern{font-size:17px;line-height:1.5;color:var(--txt);margin:0 0 20px}
-#detail h4{font-size:15px;font-weight:700;margin:0 0 7px;letter-spacing:-.01em}
 .d-waarom:not(:empty){background:var(--soft);border-radius:10px;padding:18px;margin:0 0 22px}.d-waarom p{margin:0;font-size:15px;line-height:1.55;color:var(--zacht)}.d-waarom small{display:block;color:var(--muted);font-size:13px;line-height:1.45;margin-top:10px}
 .stem{margin:0!important;display:grid;gap:12px}.stem dt{font-size:14px;margin:0 0 5px!important;color:var(--zacht)!important}.stem dt b{font-size:22px;letter-spacing:-.03em;color:var(--txt)}.stem dd{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:14px;margin:0!important;color:var(--zacht)}.stem i{font-style:normal;color:var(--muted)}#d-stem .stand{margin:4px 0 14px}
 #d-stem:not(:empty){margin:0 0 24px}
@@ -537,6 +523,50 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
 .route,#onderwerpen .route{display:inline-flex;background:none;padding:0;gap:18px;margin:0 0 20px}.route button{flex:none;min-height:36px;padding:0;font-size:14px;font-weight:600;border-radius:0;color:var(--muted);border-bottom:2px solid transparent}.route button[aria-pressed=true]{background:none;color:var(--txt);border-bottom-color:var(--accent)}
 #contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 56px;padding:56px;margin:0}#contact h2{font-size:clamp(28px,3.2vw,40px);line-height:1.08;letter-spacing:-.035em;margin:0}#contact p{font-size:18px;margin:0 0 18px}#contact p:last-child{margin:0}#contact .groot{display:inline-block;text-decoration:none;font-weight:600}
 @media (max-width:900px){#contact{grid-template-columns:minmax(0,1fr);padding:36px 4px;gap:14px}#contact p{font-size:17px}}
+
+/* venster met details: ligt boven de pagina, de pagina zelf beweegt niet mee */
+#detail{--vlak:#1a3528;position:fixed;inset:0 0 0 auto;width:min(500px,100vw);height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--vlak);color:var(--txt);overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);transition:transform .26s cubic-bezier(.2,.8,.2,1);box-shadow:-24px 0 60px rgba(0,0,0,.35)}
+#detail.open{transform:none}
+#detail::backdrop{background:rgba(6,16,11,.62);opacity:0;transition:opacity .22s ease;overflow:hidden;overscroll-behavior:contain}
+#detail.open::backdrop{opacity:1}
+.d-balk{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;min-height:68px;padding:10px 28px;background:var(--vlak);border-bottom:1px solid transparent}
+#detail.gerold .d-balk{border-bottom-color:var(--line)}
+.d-balk .knop{min-height:44px;font-size:14px;font-weight:600;background:none}.d-balk .soort{flex:1;min-width:0;font-size:14px;font-weight:600;line-height:1.25}
+.d-in{padding:8px 28px 48px}
+#detail h3{font-weight:700;font-size:28px;letter-spacing:-.03em;line-height:1.12;margin:0 0 18px;text-wrap:balance;overflow-wrap:break-word}#detail h3:focus{outline:none}
+#detail h4{font-size:16px;font-weight:700;margin:0 0 8px;letter-spacing:-.01em}
+#detail .d-kern{font-size:17px;line-height:1.5;color:var(--txt);margin:0 0 24px}
+#detail section:not(:empty){margin:0 0 28px}#detail a{color:var(--accent)}#detail a.kijk{color:var(--opknop)}
+.d-meta{margin:28px 0 20px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}.d-meta dt{color:var(--muted);margin-top:12px}.d-meta dt:first-child{margin-top:0}.d-meta dd{margin:2px 0 0;line-height:1.45;overflow-wrap:break-word}
+#d-wat:not(:empty)+.d-meta{border-top:0;margin-top:0;padding-top:0}#d-kanten h4{margin-bottom:14px}.d-uit{display:flex;flex-wrap:wrap;gap:12px}.d-uit a{margin:0!important}
+.d-kop2{margin:0 0 4px}.verband{display:flex;align-items:center;gap:14px;width:100%;border:0;background:var(--soft);border-radius:12px;padding:12px 14px;text-align:left;color:var(--txt);text-decoration:none!important;min-height:44px}.verband+.verband{margin-top:8px}.verband .hoes{width:52px;flex:0 0 52px}.verband b{display:block;font-size:16px;line-height:1.3;letter-spacing:-.01em}.verband small{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.kanten{display:grid;gap:18px}.kant h5{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:15px;font-weight:700}.kant h5::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--accent)}.kant.tegen h5::before{background:#6d9a80}
+.kant ul{list-style:none;margin:0;padding:0}.kant li{padding:10px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5;color:var(--zacht)}.kant li b{color:var(--txt)}
+.klein{display:block;color:var(--muted);font-size:13px;line-height:1.5;margin-top:10px}
+.wat{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 24px}.wat summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;font-size:15px;font-weight:600;cursor:pointer}.wat p{margin:0 0 16px;font-size:15px;line-height:1.55;color:var(--zacht)}
+#melding{position:fixed;left:50%;bottom:96px;transform:translate(-50%,12px);background:var(--txt);color:#12291f;font-weight:600;font-size:15px;padding:12px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:60;border:0;margin:0;inset:auto auto 40px 50%}#melding.aan{opacity:1;transform:translate(-50%,0)}
+/* elke link naar een andere site is herkenbaar */
+a[target=_blank]:not(.kijk):not(.ek-knop)::after,a.kijk::after{content:"\2197";margin-left:5px;font-size:.85em;text-decoration:none;display:inline-block;color:var(--accent)}a.kijk::after{color:inherit;margin-left:0}
+/* hover alleen met een muis; op een telefoon blijft de streep anders hangen */
+@media (hover:none){.feit:hover b,.week-top:hover>span>b,.stuk:hover b,.wetknop:hover b,.regel:hover b,.licht>button:hover b,.ministeries button:hover b,.waarom-strook:hover b,.kop-knop:hover{text-decoration:none!important}.plaat:hover .hoes svg,.muur button:hover svg{transform:none}}
+button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.feit:active,.week-top:active,.stuk:active,.wetknop:active,.regel:active,.plaat:active,.verband:active,.ministeries button:active{opacity:.72}
+/* stem mee */
+.mee{margin:0 0 72px;background:var(--soft);border-radius:14px;padding:36px}.mee-kop{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin:0 0 6px}.mee-kop h2{font-size:clamp(28px,3vw,38px);line-height:1.05;letter-spacing:-.035em;margin:0}.mee-kop span{font-size:14px;color:var(--muted);white-space:nowrap}
+.mee>p{margin:0 0 26px;font-size:17px;max-width:640px;color:var(--zacht)}.mee-wet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px 52px;align-items:start}.mee-wet .hoes{display:block;width:84px;margin-bottom:18px}.mee-wet h3{font-size:clamp(22px,2.2vw,28px);line-height:1.14;letter-spacing:-.03em;margin:0 0 10px;text-wrap:balance}.mee-wet h3:focus{outline:none}.mee-wet p{margin:0;font-size:16px;line-height:1.5;color:var(--zacht)}
+.mee .kanten{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px}.mee-knoppen{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.mee-knoppen .knop{min-height:48px;padding:0 22px;font-weight:600;font-size:16px;background:none;border-color:var(--dim)}.mee-knoppen .knop{white-space:nowrap}.mee>p,.sinds,.d-kern,.klein{text-wrap:pretty}.mee-knoppen .knop.on{background:var(--knop);border-color:var(--knop)}
+.mee-uit{font-size:17px!important;color:var(--txt)!important;margin:0 0 14px!important}.mee .stand{margin:0 0 8px}.mee .klein{margin-top:22px}
+@media (max-width:900px){.mee{padding:24px 18px;margin-bottom:52px}.mee-wet{grid-template-columns:minmax(0,1fr)}.mee-wet .hoes{width:64px;margin-bottom:14px}}
+@media (max-width:560px){.mee .kanten{grid-template-columns:minmax(0,1fr)}.mee-kop{flex-wrap:wrap;gap:4px 16px}.mee-knoppen .knop{flex:1 1 40%}}
+.sinds{margin:0 0 22px;font-size:16px;color:var(--zacht)}.sinds b{color:var(--txt)}
+#woorden{margin-top:96px;scroll-margin-top:88px}#woorden h2{font-size:clamp(28px,3.2vw,40px);line-height:1.08;letter-spacing:-.035em;margin:0 0 12px}.woordlijst{max-width:820px;margin-top:20px}.woordlijst .wat{margin:0;border-top:0}.woordlijst .wat:first-child{border-top:1px solid var(--line)}
+.linkknop{border:0;background:none;padding:0;font:inherit;font-size:16px;font-weight:600;color:var(--txt);text-align:left;cursor:pointer}.linkknop:hover{text-decoration:underline;text-underline-offset:3px}
+.laden{padding:12vh 0;font-size:18px;color:var(--muted)}
+@media (max-width:800px){
+  #detail{inset:auto 0 0 0;width:100%;height:auto;min-height:60dvh;max-height:90dvh;border-radius:20px 20px 0 0;transform:translateY(100%);box-shadow:none}
+  .d-balk{padding:18px 18px 8px;min-height:70px}.d-balk::before{content:"";position:absolute;top:8px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:9px;background:var(--dim)}
+  .d-in{padding:6px 18px calc(36px + env(safe-area-inset-bottom))}#detail h3{font-size:25px}#woorden{margin-top:64px}}
+@media (prefers-reduced-motion:reduce){#detail,#detail::backdrop,#melding{transition:none}}
 </style>
 <meta name="theme-color" content="#12291f">
 </head>
@@ -591,7 +621,7 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
 <div id="resultaten" class="paneel" style="display:none">
   <h1>Het parlement</h1>
   <p class="p-intro">Het parlement maakt wetten en controleert de regering. Het heeft twee delen. De Tweede Kamer bedenkt, verandert en stemt als eerste. De Eerste Kamer kijkt daarna of een wet goed in elkaar zit.</p>
-  <nav class="v-nav" aria-label="Op deze pagina"><button class="knop" data-naar="wie">Wie zitten er?</button><button class="knop" data-naar="hoe">Van plan naar wet</button><button class="knop" data-naar="stemmen">Zo wordt er gestemd</button><button class="knop" data-naar="besluiten">Wat is er besloten?</button><button class="knop" data-naar="waarom">Hoe gaat het met onze democratie?</button></nav>
+  <nav class="v-nav" aria-label="Op deze pagina"><button class="knop" data-naar="wie">Wie zitten er?</button><button class="knop" data-naar="hoe">Van plan naar wet</button><button class="knop" data-naar="stemmen">Zo wordt er gestemd</button><button class="knop" data-naar="besluiten">Wat is er besloten?</button><button class="knop" data-naar="woorden">Moeilijke woorden</button><button class="knop" data-naar="waarom">Hoe gaat het met onze democratie?</button></nav>
   <div class="kamerkeuze" id="wie" role="group" aria-label="Kies een Kamer"><button class="knop on" data-kamer="tk" aria-pressed="true">Tweede Kamer</button><button class="knop" data-kamer="ek" aria-pressed="false">Eerste Kamer</button></div>
   <p class="sub" id="z-sub"></p>
   <div class="zetels">
@@ -636,7 +666,8 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
   <details class="vouw"><summary>Verworpen</summary>
   <div id="r-verworpen"></div></details>
   <p class="toelichting">Een voorstel telt als verworpen alleen als het als geheel is afgewezen. Een verworpen amendement of motie binnen een voorstel dat wel is aangenomen, telt daar niet voor mee. Op basis van de Besluit-gegevens van de Tweede Kamer.</p>
-  <article id="waarom">
+  <section id="woorden"><h2>Moeilijke woorden</h2><p class="p-intro" style="margin:0">Den Haag heeft een eigen taal. Dit betekenen de woorden die je het vaakst tegenkomt.</p><div class="woordlijst" id="woordlijst"></div></section>
+<article id="waarom">
     <header class="v-kop"><h2>Hoe gaat het met onze democratie?</h2>
     <p>Nederlanders geven om de democratie. Toch hebben weinig mensen vertrouwen in de Tweede Kamer, en denkt bijna de helft geen invloed te hebben. Dit schrijven onderzoekers en adviesraden daarover.</p></header>
     <section class="v-deel"><h2>De basis is sterk</h2>
@@ -666,7 +697,7 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
 </div>
 
 <div id="onderwerpen" class="paneel">
-  <div id="o-inhoud"></div>
+  <div id="o-inhoud"><p class="laden" role="status">Even laden…</p></div>
   <p class="toelichting" id="o-toel"></p>
 </div>
 
@@ -695,24 +726,29 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
   <div class="k-balk"><button class="alles" id="k-over"></button><button class="knop on groot" id="k-klaar"></button></div>
 </div>
 
-<div id="detail" role="dialog" aria-labelledby="d-titel" inert>
-  <button class="sluit" id="sluit" >Sluiten</button>
-  <div class="soort" id="d-soort"></div>
-  <h3 id="d-titel"></h3>
-  <p id="d-uitleg" class="d-kern"></p>
-  <section id="d-waarom" class="d-waarom"></section>
-  <section id="d-stem"></section>
-  <div id="d-weg"></div>
-  <button class="tekstknop" id="d-hoe" data-hoe hidden>Hoe wordt een plan een wet?</button>
-  <dl>
-    <dt>Datum</dt><dd id="d-datum"></dd>
-    <dt>Ministerie</dt><dd id="d-min"></dd>
-    <dt>Status</dt><dd id="d-status"></dd>
-    <dt>Officiële titel</dt><dd id="d-officieel"></dd>
-  </dl>
-  <p><a id="d-kijk" class="kijk" href="#" target="_blank" rel="noopener" hidden>Debat terugkijken</a></p>
-  <p><a id="d-link" href="#" target="_blank" rel="noopener">Bekijk op tweedekamer.nl</a></p>
-</div>
+<dialog id="detail" aria-labelledby="d-titel">
+  <div class="d-balk"><button class="knop" id="d-terug" hidden><span aria-hidden="true">&#8592;</span> Terug</button><div class="soort" id="d-soort"></div><button class="knop" id="d-deel">Deel</button><button class="knop" id="sluit">Sluiten</button></div>
+  <div class="d-in">
+    <h3 id="d-titel" tabindex="-1"></h3>
+    <p id="d-uitleg" class="d-kern"></p>
+    <section id="d-video"></section>
+    <section id="d-verband"></section>
+    <section id="d-waarom" class="d-waarom"></section>
+    <section id="d-kanten"></section>
+    <section id="d-stem"></section>
+    <section id="d-weg"></section>
+    <section id="d-moties"></section>
+    <div id="d-wat"></div>
+    <dl class="d-meta">
+      <dt>Datum</dt><dd id="d-datum"></dd>
+      <dt>Ministerie</dt><dd id="d-min"></dd>
+      <dt>Status</dt><dd id="d-status"></dd>
+      <dt>Officiële titel</dt><dd id="d-officieel"></dd>
+    </dl>
+    <p class="d-uit"><a id="d-link" href="#" target="_blank" rel="noopener">Bekijk bij de Tweede Kamer</a></p>
+  </div>
+</dialog>
+<div id="melding" role="status" popover="manual"></div>
 
 <script>
 const KLEUR={wet:'var(--wet)',motie:'var(--motie)',brief:'var(--brief)',debat:'var(--debat)'};
@@ -766,9 +802,9 @@ function bouwItems(){
     if(soort==='wet'&&gedaan.has(x.k)) return;
     const over=type==='motie'?hoofd((x.t.match(/ over (.+)$/)||[,x.t])[1].replace(/\s*\(t\.v\.v\.[^)]*\)/,'')):'';
     const titel=p.titel_nl||(type==='motie'?over:type==='debat'?debatNaam(x.t,x.k):soort==='begroting'?begrotingNaam(x.t):w&&w.t?w.t:soort==='wet'?citeer(x.t):x.t);
-    items.push({type,soort,nr:0,key:x.d,titel,uitleg:p.uitleg_nl||(w&&w.u)||'',officieel:x.t,min:x.m,topics:x.o,icoon:w&&w.i,k:x.k,nummer:x.n,uitslag:x.u||'',fractie:x.f||'',advies:x.p||'',debat:x.a||'',aantal:x.c||0,initiatief:!!x.i,vorm:x.v||'',
+    items.push({type,soort,nr:0,key:x.d,titel,uitleg:p.uitleg_nl||(w&&w.u)||'',officieel:x.t,min:x.m,topics:x.o,icoon:w&&w.i,k:x.k,nummer:x.n,uitslag:x.u||'',fractie:x.f||'',advies:x.p||'',debat:x.a||'',aantal:x.c||0,initiatief:!!x.i,vorm:x.v||'',bij:x.b||'',na:x.na||null,ve:x.ve||'',
       link:soort==='wet'&&x.k?`https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A${x.k}`:'https://www.tweedekamer.nl/zoeken?qry='+x.n,
-      label:type==='debat'?x.v.replace(/^Plenair debat.*$/,'Debat in de grote zaal').replace('Commissiedebat','Debat in de commissie'):{begroting:'Begroting',verdrag:'Verdrag',nota:'Voorstel van een Kamerlid'}[soort]||LABEL[type]});
+      label:type==='debat'?x.v.replace(/^Plenair debat \(tweeminutendebat\)$/,'Tweeminutendebat').replace(/^Plenair debat.*$/,'Debat in de grote zaal').replace('Commissiedebat','Debat in de commissie'):{begroting:'Begroting',verdrag:'Verdrag',nota:'Voorstel van een Kamerlid'}[soort]||LABEL[type]});
   };
   archief.stukken.forEach(x=>zet(x,x.s==='debat'?'debat':'wet'));
   moties.forEach(x=>zet(x,'motie')); brieven.forEach(x=>zet(x,'brief'));
@@ -1065,12 +1101,12 @@ function onder(i){
   if(i.type==='motie'){ const m=i.officieel.match(/van (?:het lid|de leden) (.+?)(?: c\.s\.)? over /); return (m?m[1]+' · ':'')+dagKort(i.key); }
   if(i.w) return i.w.wijzigingen_aangenomen?`${i.w.wijzigingen_aangenomen} keer aangepast door de Tweede Kamer`:`Na ${looptijd(i.w.ingediend,i.w.aangenomen)}`;
   if(i.type==='terug') return i.duur;
-  if(i.type==='debat') return i.label.includes('grote zaal')?'In de grote zaal':'In de commissie';
+  if(i.type==='debat') return i.label.includes('grote zaal')?'In de grote zaal':i.label==='Tweeminutendebat'?i.label:'In de commissie';
   return dagKort(i.key);
 }
 function plaat(i){
   const beeld=`<span class="hoes">${hoesVan(i)}<em>${i.type==='debat'?dagKort(i.key):i.type==='terug'?'&#9654; '+dagKort(i.key):i.w?(beide(i)?'Door beide Kamers':'Nu in Eerste Kamer'):i.type==='wet'?({begroting:'Begroting',verdrag:'Verdrag',nota:'Nota'}[i.soort]||'Voorstel'):KORT[i.type]}</em></span><b>${esc(nette(i))}</b><small>${esc(onder(i))}</small>`;
-  if(i.type==='terug') return `<a class="plaat" href="${i.url}" target="_blank" rel="noopener" aria-label="${esc(i.titel)}, terugkijken op Debat Direct">${beeld}</a>`;
+  if(i.type==='terug') return `<button class="plaat" data-vid="${i.vid}">${beeld}</button>`;
   const doel=i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${i.nr}"`;
   return `<button class="plaat" ${doel}>${beeld}</button>`;
 }
@@ -1080,8 +1116,8 @@ function duur(s){const [u,m]=(s||'').split(':').map(Number);return u?`${u} uur${
 function bouwTerug(t){
   if(!t) return; terugLinks=t.links||{};
   const tel={}; t.debatten.forEach(d=>{const k=d.datum+d.titel;tel[k]=(tel[k]||0)+1;}); const over={...tel};
-  terugItems=t.debatten.map(d=>{const k=d.datum+d.titel, n=over[k]--, w=plainWet(d.titel);
-    return {type:'terug',key:d.datum,titel:(w?w.t:d.titel.replace(/^Debat over (.)/,(m,c)=>c.toUpperCase()).replace(/ d\.d\. /,' '))+(tel[k]>1?`, deel ${n}`:''),uitleg:'',officieel:d.titel,topics:d.o,min:d.m||'',nummer:d.link,url:d.link,duur:duur(d.duur),lang:(d.duur||'').split(':').reduce((a,b,n)=>n<2?a*60+ +b:a,0)};});
+  terugItems=t.debatten.map((d,vid)=>{const k=d.datum+d.titel, n=over[k]--, w=plainWet(d.titel);
+    return {type:'terug',vid,label:'Video van een debat',key:d.datum,titel:(w?w.t:d.titel.replace(/^Debat over (.)/,(m,c)=>c.toUpperCase()).replace(/ d\.d\. /,' '))+(tel[k]>1?`, deel ${n}`:''),uitleg:'',officieel:d.titel,topics:d.o,min:d.m||'',nummer:d.link,url:d.link,duur:duur(d.duur),lang:(d.duur||'').split(':').reduce((a,b,n)=>n<2?a*60+ +b:a,0)};});
 }
 let werk=null, ek=null;
 const ekVan=i=>(ek&&i.w&&ek.wetten[i.w.dossier])||null;
@@ -1145,8 +1181,8 @@ function weekHtml(){
   const wet=aangenomen.filter(i=>in7(i.key)), eerste=aangenomen.filter(i=>beide(i)&&ekVan(i).datum&&in7(ekVan(i).datum)), deb=items.filter(i=>i.type==='debat'&&in7(i.key)), mot=items.filter(i=>i.type==='motie'&&in7(i.key)), nieuw=items.filter(i=>i.type==='wet'&&i.soort==='wet'&&in7(i.key)), kijk=terugItems.filter(i=>in7(i.key)), ja=mot.filter(i=>i.uitslag==='aangenomen').length;
   const kop=max(wet,i=>i.w.wijzigingen_voorgesteld)||max(eerste,i=>i.w.wijzigingen_voorgesteld)||max(nieuw,i=>+i.key.replace(/-/g,'')), stand=i=>{const x=stemmen[i.k]; return x?[som(x.voor),som(x.tegen)]:null;};
   const krap=wet.concat(eerste).filter(i=>in7(i.key)&&stand(i)).sort((a,b)=>Math.abs(stand(a)[0]-stand(a)[1])-Math.abs(stand(b)[0]-stand(b)[1]))[0], lang=max(kijk,i=>i.lang), meest=max(deb.filter(i=>i.aantal),i=>i.aantal);
-  const doel=i=>i.type==='terug'?`href="${i.url}" target="_blank" rel="noopener"`:i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${i.nr}"`, feit=(l,i,t)=>{ const tag=i.type==='terug'?'a':'button'; return `<li><${tag} class="feit" ${doel(i)}><span class="hoes">${hoesVan(i)}</span><span><small>${l}</small><b>${esc(nette(i))}</b><i>${t}</i></span></${tag}></li>`; };
-  const F=[]; if(krap&&krap!==kop) F.push(feit('Krapste stemming',krap,`${stand(krap)[0]} voor, ${stand(krap)[1]} tegen in de Tweede Kamer`)); if(lang) F.push(feit('Langste debat',lang,`${lang.duur}, terug te kijken`)); if(meest) F.push(feit('Meeste moties',meest,`${meest.aantal} moties ingediend`));
+  const doel=i=>i.type==='terug'?`data-vid="${i.vid}"`:i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${i.nr}"`, feit=(l,i,t)=>{ return `<li><button class="feit" ${doel(i)}><span class="hoes">${hoesVan(i)}</span><span><small>${l}</small><b>${esc(nette(i))}</b><i>${t}</i></span></button></li>`; };
+  const F=[]; if(krap&&krap!==kop) F.push(feit('Krapste stemming',krap,`${stand(krap)[0]} voor, ${stand(krap)[1]} tegen in de Tweede Kamer`)); if(lang) F.push(feit('Langste debat',lang,`${lang.duur}, met video`)); if(meest) F.push(feit('Meeste moties',meest,`${meest.aantal} moties ingediend`));
   const ekw=max(eerste.filter(i=>i!==kop),i=>i.w.wijzigingen_voorgesteld); if(ekw) F.push(feit('Goedgekeurd door de Eerste Kamer',ekw,eerste.length>1?`en ${eerste.length-1} ${eerste.length===2?'andere wet':'andere wetten'}`:'De wet kan nu in werking treden')); else if(nieuw.length&&nieuw[nieuw.length-1]!==kop) F.push(feit('Nieuw wetsvoorstel',nieuw[nieuw.length-1],nieuw.length>1?`en nog ${nieuw.length-1} ${nieuw.length===2?'ander voorstel':'andere voorstellen'}`:'Ingediend bij de Tweede Kamer'));
   const x=kop&&stand(kop), a=dag(weekStart), b=plus(a,4), per=(a.getMonth()===b.getMonth()?a.getDate():a.toLocaleDateString('nl-NL',{day:'numeric',month:'long'}))+' tot en met '+b.toLocaleDateString('nl-NL',{day:'numeric',month:'long'}), cur=weekStart===weekVan(nu);
   const cijf=[[deb.length,'debat','debatten'],[wet.length,'wet door de Tweede Kamer','wetten door de Tweede Kamer'],[eerste.length,'wet door de Eerste Kamer','wetten door de Eerste Kamer'],[ja,'motie aangenomen','moties aangenomen']].filter(c=>c[0]);
@@ -1170,7 +1206,7 @@ function tekenHome(inhoud,toel){
       :`<section class="rij"><div class="rij-kop"><h2>${esc(naam(t))}</h2></div><p class="o-leeg">Hier ligt op dit moment niets voor in de gegevens die we ophalen.</p></section>`; }).join('');
   let zij=r?`<section><h3>Moties in de Tweede Kamer</h3><div class="stand"><i style="flex:${motieTel('aangenomen')}"></i><i style="flex:${motieTel('verworpen')}"></i></div><div class="stand-t"><span><b>${motieTel('aangenomen').toLocaleString('nl-NL')}</b> aangenomen</span><span><b>${motieTel('verworpen')}</b> verworpen</span></div><button class="tekstknop" data-tab="resultaten">Bekijk beide Kamers</button></section>`:'';
   zij+=`<section><h3>Post van het kabinet</h3>${nieuw('brief').slice(0,6).map(i=>`<button class="regel" data-id="${i.nr}"><span class="hoes">${hoesVan(i)}</span><span><b>${esc(i.titel)}</b><small>${esc(i.min)}</small></span></button>`).join('')}<button class="tekstknop" data-oweergave="ministerie">Bekijk per ministerie</button></section>`;
-  inhoud.innerHTML=route()+kop+`<section class="week" id="week">${weekHtml()}</section>`+(eigen?eigenRijen+gedaan:gedaan)+'<div class="home"><div>'+
+  inhoud.innerHTML=route()+kop+sindsHtml()+`<section class="week" id="week">${weekHtml()}</section><section class="mee" id="mee">${meeHtml()}</section>`+(eigen?eigenRijen+gedaan:gedaan)+'<div class="home"><div>'+
     rij('Door beide Kamers aangenomen',aangenomen.filter(beide).map(plaat).join(''))+
     rij('Nu bij de Eerste Kamer',aangenomen.filter(i=>!beide(i)).map(plaat).join(''))+
     rij('Nieuw bij de Tweede Kamer',nieuw('wet').map(plaat).join(''))+
@@ -1181,7 +1217,7 @@ function tekenHome(inhoud,toel){
     (eigen?'':'<section class="rij alleen-mobiel" id="per-onderwerp"></section>')+
     `</div><div class="zij">${zij}</div></div><button class="waarom-strook" data-tab="uitleg"><span><b>Over Pocketpolitiek</b><small>Waarom we dit maken, en wat we wel en niet kunnen.</small></span><i aria-hidden="true">&#8250;</i></button>`;
   tekenPillen(); requestAnimationFrame(allePijlen);
-  toel.textContent='Titels van wetten zijn door AI herschreven. Aangenomen wetten zijn vergeleken met de samenvatting van de Eerste Kamer, nog niet door een mens nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat grotendeels automatisch. Terugkijken opent Debat Direct, de videodienst van de Tweede Kamer.';
+  toel.textContent='Titels van wetten zijn door AI herschreven. Aangenomen wetten zijn vergeleken met de samenvatting van de Eerste Kamer, nog niet door een mens nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat grotendeels automatisch. Video’s staan op Debat Direct, de videodienst van de Tweede Kamer.';
 }
 function pijlen(r){ const b=r.querySelector('.baan'), k=r.querySelectorAll('[data-schuif]'); if(!b||k.length<2) return; const past=b.scrollWidth<=b.clientWidth+4;
   k.forEach(x=>{ x.hidden=past; x.disabled=+x.dataset.schuif<0?b.scrollLeft<4:b.scrollLeft+b.clientWidth>b.scrollWidth-4; }); }
@@ -1205,7 +1241,7 @@ function datumNl(s){return s?dag(s).toLocaleDateString('nl-NL',{day:'numeric',mo
 function uniek(l){const g=new Map();l.forEach(x=>g.set(x.titel,x));return [...g.values()];}
 function lijstRegels(lijst){
   if(!lijst||!lijst.length) return '<li>Geen</li>';
-  return uniek(lijst).reverse().map(x=>`<li><a href="${x.link}" target="_blank" rel="noopener">${esc(/begrotingssta/.test(x.titel)?begrotingNaam(x.titel):(plainWet(x.titel)||{t:x.titel}).t)}</a><small>${datumNl(x.datum)}</small></li>`).join('');
+  return uniek(lijst).reverse().map(x=>{ const t=esc(/begrotingssta/.test(x.titel)?begrotingNaam(x.titel):(plainWet(x.titel)||{t:x.titel}).t), i=items.find(i=>i.type==='wet'&&(i.officieel===x.titel||x.link.includes(i.nummer))); return `<li>${i?`<button class="linkknop" data-id="${i.nr}">${t}</button>`:`<a href="${x.link}" target="_blank" rel="noopener">${t}</a>`}<small>${datumNl(x.datum)}</small></li>`; }).join('');
 }
 // ---- Zetels: grootste fractie eerst; aangetikte partijen schuiven naar links.
 const PKLEUR={D66:'#1fb65a',VVD:'#ff8a1f',PRO:'#e8364f',PVV:'#4f8fe8',CDA:'#2bb8a6',JA21:'#8d9be0',FVD:'#b0463c','Groep Markuszower':'#8a93ad',SGP:'#d7762b',DENK:'#3fd0d8',ChristenUnie:'#5fb8ff',SP:'#ff5a4d','Groep Keijzer':'#c5b06a',BBB:'#a5d64a',PvdD:'#4f9a55','50PLUS':'#b36be0',Volt:'#7a4bd0'};
@@ -1238,7 +1274,7 @@ function tekenLeden(){
   document.getElementById('z-leden').innerHTML=html||'<p class="o-leeg">Niemand gevonden met die naam in deze Kamer.</p>';
   document.getElementById('z-wiekop').textContent=kamer==='ek'?'Wie zitten er in de Eerste Kamer?':'Wie zitten er in de Tweede Kamer?';
   document.getElementById('z-sub').textContent=kamer==='ek'?`De Eerste Kamer controleert wetten die de Tweede Kamer heeft aangenomen. Ze kan voor of tegen stemmen, maar niets aanpassen. ${ek.fracties.length} fracties, 75 zetels. Stand van 22 december 2026.`:`De Tweede Kamer controleert de regering, past wetten aan en stemt erover. ${zetels.fracties.length} fracties, 150 zetels. Stand van ${datumNl(zetels.bijgewerkt)}.`;
-  document.getElementById('z-tip').textContent='Tik op een naam voor de persoonlijke pagina bij de '+(kamer==='ek'?'Eerste':'Tweede')+' Kamer.';
+  document.getElementById('z-tip').textContent='Een naam met een pijltje opent de pagina van dat Kamerlid op de site van de '+(kamer==='ek'?'Eerste':'Tweede')+' Kamer, in een nieuw tabblad.';
 }
 document.getElementById('z-zoek').addEventListener('input',tekenLeden);
 function tekenResultaten(){
@@ -1260,67 +1296,171 @@ function tekenResultaten(){
 
 function open(id){ toon(items[id]); }
 let detailNu=null;
-let focusTerug=null;
 const ADVIES={'Ontraden':'Het kabinet raadde deze motie af.','Oordeel Kamer':'Het kabinet liet het oordeel aan de Tweede Kamer.','Ontijdig':'Het kabinet vond het te vroeg voor deze motie.','Overnemen':'Het kabinet neemt deze motie over.','Overgenomen':'Het kabinet neemt deze motie over.'};
 function waaromHtml(i){
   if(i.type==='motie') return ADVIES[i.advies]?`<h4>Wat vindt het kabinet?</h4><p>${ADVIES[i.advies]}</p>`:'';
   if(i.type!=='wet'||i.soort==='begroting') return ''; const w=uitlegVan((i.k||'').split('-')[0]);
   if(!w||!w.w) return i.soort==='wet'?'<h4>Waarom dit voorstel?</h4><p>Dit hebben we nog niet uitgezocht. Je leest het in de memorie van toelichting op tweedekamer.nl.</p>':'';
-  return `<h4>Waarom dit voorstel?</h4><p>${esc(w.w)}</p><small>${i.initiatief?'Dit is de uitleg van de indieners zelf':'Dit is de uitleg van de regering zelf'}, samengevat door AI.${w.doc?` <a href="https://www.tweedekamer.nl/kamerstukken/detail?id=${w.doc}&did=${w.doc}" target="_blank" rel="noopener">Lees de toelichting</a>`:''}</small>`; }
+  return `<h4>Waarom dit voorstel?</h4><p>${esc(w.w)}</p><small>${i.initiatief?'Dit is de uitleg van de indieners zelf':'Dit is de uitleg van de regering zelf'}, samengevat door AI.${w.doc?` <a href="https://www.tweedekamer.nl/kamerstukken/detail?id=${w.doc}&did=${w.doc}" target="_blank" rel="noopener">Lees de officiële toelichting</a>`:''}</small>`; }
 function wetrij(i){ const x=stemmen[i.k], som=o=>Object.values(o).reduce((a,b)=>a+b,0);
   return `<div class="wetrij"><button class="wetknop" data-aan="${i.aan}"><span class="hoes">${hoesVan(i)}</span><span><b>${esc(nette(i))}</b><small>${datumNl(i.key)} · ${beide(i)?'door beide Kamers aangenomen':'nu bij de Eerste Kamer'}</small></span></button>`+
     (x?`<details class="stemvouw"><summary>Wie stemde voor en tegen? <i>${som(x.voor)} voor, ${som(x.tegen)} tegen</i></summary>${stemHtml(i,true)}</details>`:'')+`</div>`; }
 function stemHtml(i,kaal){ const x=stemmen[i.k]; if(!x) return ''; const som=o=>Object.values(o).reduce((a,b)=>a+b,0), v=som(x.voor), t=som(x.tegen), rij=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([f,n])=>`<span>${esc(f)} <i>${n}</i></span>`).join('');
   return `${kaal?'':'<h4>Zo stemde de Tweede Kamer</h4>'}<p class="s-hoe">${x.h===undefined?'':x.h?'Hoofdelijk: elk Kamerlid stemde apart. ':'Per partij, met handen omhoog. '}<button class="tekstknop" data-hoe="stemmen">Hoe werkt dat?</button></p><div class="stand" role="img" aria-label="${v} voor, ${t} tegen"><i style="flex:${v}"></i><i style="flex:${t}"></i></div><dl class="stem"><div><dt><b>${v}</b> voor</dt><dd>${rij(x.voor)}</dd></div>${t?`<div><dt><b>${t}</b> tegen</dt><dd>${rij(x.tegen)}</dd></div>`:'<div><dt><b>0</b> tegen</dt><dd>Niemand stemde tegen.</dd></div>'}</dl>`; }
-function dicht(){ const was=detailNu; detailNu=null; const d=document.getElementById('detail'); d.classList.remove('open'); d.inert=true; if(was&&focusTerug&&focusTerug.isConnected) focusTerug.focus({preventScroll:true}); focusTerug=null; }
-function sluit(){ if(!detailNu) return; if(kanTerug&&history.state&&history.state.det) history.back(); else dicht(); }
-function toon(i){
-  if(!i) return;
-  if(detailNu===i){ sluit(); return; }
-  const was=detailNu; detailNu=i;
-  if(!was) stapVooruit(true);
-  const kd=document.getElementById('d-kijk'), kl=terugLinks[i.nummer]; kd.hidden=!kl; if(kl) kd.href=kl;
-  document.getElementById('d-soort').textContent=i.label;
-  document.getElementById('d-soort').style.color=KLEUR[i.type];
-  document.getElementById('d-titel').textContent=nette(i);
-  document.getElementById('d-datum').textContent=dag(i.key).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-  {const dm=document.getElementById('d-min');dm.textContent=i.min;dm.hidden=dm.previousElementSibling.hidden=!i.min;}
-  const veld=(id,t)=>{const x=document.getElementById(id); x.textContent=t; x.hidden=!t; if(x.tagName==='DD') x.previousElementSibling.hidden=!t;};
-  veld('d-status',i.w?(beide(i)?'Door beide Kamers aangenomen':'Door de Tweede Kamer aangenomen, nu bij de Eerste Kamer'):i.uitslag?hoofd(i.uitslag)+(i.type==='motie'?' door de Tweede Kamer':''):i.type==='motie'?'Nog niet over gestemd':i.soort==='wet'?'In behandeling bij de Tweede Kamer':'');
+// ---- Uitleg van woorden: op de pagina Parlement en in het venster.
+const BEGRIP={motie:['Wat is een motie?','Met een motie vraagt de Tweede Kamer het kabinet iets te doen of juist te laten. Het kabinet hoeft een aangenomen motie niet uit te voeren, maar moet dan wel uitleggen waarom.'],
+ amendement:['Wat is een amendement?','Een voorstel om de tekst van een wet te veranderen. Alleen de Tweede Kamer mag dat. Stemt een meerderheid voor, dan verandert de wet.'],
+ cd:['Wat is een commissiedebat?','Een debat in een kleinere zaal, met de Kamerleden die over het onderwerp gaan en een minister of staatssecretaris. Er wordt niet gestemd en je kunt er geen moties indienen. Wil een partij dat wel, dan vraagt zij een tweeminutendebat aan.'],
+ tm:['Wat is een tweeminutendebat?','Een kort debat in de grote zaal, meestal als vervolg op een commissiedebat. Elke partij krijgt ongeveer twee minuten en kan moties indienen. Daarna wordt er op een andere dag over gestemd.'],
+ plenair:['Wat is een plenair debat?','Een debat in de grote zaal van de Tweede Kamer. Alle partijen mogen meedoen en Kamerleden kunnen moties indienen.'],
+ wgo:['Wat is een wetgevingsoverleg?','Een commissie bespreekt een wetsvoorstel of begroting tot in de details. Anders dan bij een commissiedebat mogen Kamerleden hier moties indienen.'],
+ no:['Wat is een notaoverleg?','Een commissie bespreekt een plan van het kabinet of van een Kamerlid. Kamerleden mogen hier moties indienen.'],
+ brief:['Wat is een Kamerbrief?','Een brief waarin een minister of staatssecretaris de Tweede Kamer informeert, bijvoorbeeld over een plan of over wat er met een motie is gedaan.'],
+ begroting:['Wat is een begroting?','Het plan voor de inkomsten en uitgaven van een ministerie in een jaar. Een begroting is een wet, dus beide Kamers stemmen erover.'],
+ verdrag:['Wat is een verdrag?','Een afspraak tussen landen. Het parlement moet meestal eerst akkoord gaan voordat Nederland eraan vastzit.'],
+ nota:['Wat is een initiatiefnota?','Een plan van een Tweede Kamerlid, nog geen wet. De Tweede Kamer bespreekt het met het kabinet.'],
+ initiatief:['Wat is een initiatiefwet?','Een wetsvoorstel van een of meer Tweede Kamerleden. De meeste wetsvoorstellen komen van de regering.'],
+ novelle:['Wat is een novelle?','Een wet die een andere wet aanpast terwijl die nog bij de Eerste Kamer ligt. Dat gebeurt omdat de Eerste Kamer zelf geen wijzigingen mag maken.'],
+ fractie:['Wat is een fractie?','Alle Kamerleden van dezelfde partij samen.'],
+ coalitie:['Wat zijn coalitie en oppositie?','De coalitie bestaat uit de partijen die samen het kabinet vormen. Alle andere partijen zijn de oppositie. Heeft de coalitie geen meerderheid, dan heet het een minderheidskabinet. Dat moet voor elk plan steun zoeken bij andere partijen.'],
+ regering:['Wat is het verschil tussen regering en kabinet?','Het kabinet bestaat uit de ministers en staatssecretarissen. De regering bestaat uit de ministers en de Koning.'],
+ rvs:['Wat doet de Raad van State?','De Raad van State geeft de regering en het parlement advies over nieuwe wetten. Het kabinet hoeft dat advies niet te volgen.'],
+ mvt:['Wat is een memorie van toelichting?','De uitleg die bij een wetsvoorstel hoort. Hierin schrijft de indiener waarom de wet nodig is en wat er verandert.']};
+const wat=k=>BEGRIP[k]?`<details class="wat"><summary>${BEGRIP[k][0]}</summary><p>${BEGRIP[k][1]}</p></details>`:'';
+const begripVan=i=>i.type==='motie'||i.type==='brief'?i.type:i.type==='debat'?(/tweeminuten/i.test(i.vorm)?'tm':/^Plenair/.test(i.vorm)?'plenair':/Wetgeving/.test(i.vorm)?'wgo':/Nota/.test(i.vorm)?'no':'cd'):i.type==='wet'?(i.soort==='wet'?(i.initiatief?'initiatief':''):i.soort):'';
+document.getElementById('woordlijst').innerHTML=Object.keys(BEGRIP).sort((a,b)=>BEGRIP[a][0].replace(/^Wat (is|zijn|doet) (het verschil tussen |een |de )?/,'').localeCompare(BEGRIP[b][0].replace(/^Wat (is|zijn|doet) (het verschil tussen |een |de )?/,''),'nl')).map(wat).join('');
+
+// ---- Beide kanten van het debat, samengevat uit de officiële verslagen.
+let argumenten={};
+function kanten(a,metPartij){ const kant=(n,l,k)=>`<div class="kant ${k}"><h5>${n}</h5><ul>${l.map(([p,t])=>`<li>${metPartij?`<b>${esc(p)}</b>: `:''}${esc(t)}</li>`).join('')}</ul></div>`; return `<div class="kanten">${kant('Argumenten voor',a.v,'voor')}${kant('Argumenten tegen',a.t,'tegen')}</div>`; }
+const verslag=a=>`<small class="klein">Samengevat door AI uit het officiële verslag van het debat dat eindigde op ${datumNl(a.d)}. Sommige verslagen zijn nog niet definitief. Dit zijn een paar partijen, niet alle. Vaak dachten meer partijen er zo over.</small>`;
+function kantenHtml(i){ const a=i.w&&argumenten[i.k]; return a?`<h4>Waar ging het debat over?</h4>${kanten(a,true)}${verslag(a)}`:''; }
+
+// ---- Verbanden: motie en debat, commissiedebat en tweeminutendebat, wet en debat.
+const opNr=n=>n?items.find(i=>i.nummer===n&&i.type==='debat'):null;
+const rijtje=(i,extra,van)=>{ const gelijk=van&&nette(van)===nette(i), kop=!gelijk?nette(i):i.type==='wet'?'Naar de wet zelf':i.label; return `<button class="verband" ${i.aan!==undefined?`data-aan="${i.aan}"`:i.type==='terug'?`data-vid="${i.vid}"`:`data-id="${i.nr}"`}><span class="hoes">${hoesVan(i)}</span><span><b>${esc(kop)}</b><small>${[gelijk?'':i.type==='debat'||i.type==='terug'?i.label:KORT[i.type],(i.w?'aangenomen op ':'')+datumNl(i.key),extra].filter(Boolean).map((x,n)=>n?x:hoofd(x)).join(' · ')}</small></span></button>`; };
+const kopje=(kop,html)=>html?`<h4>${kop}</h4>${html}`:'';
+const wetBij=k=>k?aangenomen.find(w=>w.k===k)||items.find(w=>w.type==='wet'&&w.soort==='wet'&&w.k===k):null;
+const debatBij=v=>{ const w=new Set(plat(v.titel.replace(/, deel \d+$/,'')).split(' ').filter(x=>x.length>3)); if(!w.size) return null; const l=items.filter(i=>i.type==='debat'&&i.key===v.key).map(i=>{ const d=new Set(plat(i.titel).split(' ')); return [[...w].filter(x=>d.has(x)).length/w.size,i]; }).sort((a,b)=>b[0]-a[0]); return l[0]&&l[0][0]>=.6?l[0][1]:null; };
+const tel=(n,een,meer)=>n===1?'1 '+een:n+' '+meer;
+function verbandHtml(i){ const h=[];
+  if(i.type==='motie'){ const d=opNr(i.debat); h.push(kopje('Ingediend bij dit debat',d?rijtje(d):`<p class="d-kern" style="margin:0">${i.bij?esc(hoofd(i.bij))+'.':'De Tweede Kamer vermeldt niet bij welk debat deze motie hoort.'}</p>`)); const w=d&&wetBij(d.k)||wetBij(i.k); if(w) h.push(kopje('Gaat over deze wet',rijtje(w,'',d||i))); }
+  if(i.type==='debat'){
+    if(i.na){ const d=opNr(i.na.n); h.push(kopje('Vervolg op dit commissiedebat',d?rijtje(d,'',i):`<a class="verband" href="https://www.tweedekamer.nl/zoeken?qry=${i.na.n}" target="_blank" rel="noopener"><span><b>${esc(debatNaam(i.na.t))}</b><small>${datumNl(i.na.d)} · bij de Tweede Kamer</small></span></a>`)); }
+    const v=opNr(i.ve); if(v) h.push(kopje(v.key>=sleutel(vandaag)?'Krijgt een vervolg in dit tweeminutendebat':'Kreeg een vervolg in dit tweeminutendebat',rijtje(v,v.aantal?tel(v.aantal,'motie','moties'):'',i)));
+    const w=wetBij(i.k); if(w) h.push(kopje('Gaat over deze wet',rijtje(w,'',i))); }
+  if(i.type==='wet'&&i.soort==='wet'&&i.k){ const l=items.filter(d=>d.type==='debat'&&d.k===i.k).reverse(); h.push(kopje(l.length===1?'Het debat over deze wet':'De debatten over deze wet',l.map(d=>rijtje(d,d.aantal?tel(d.aantal,'motie','moties'):'',i)).join(''))); }
+  if(i.type==='terug'){ const d=debatBij(i); if(d) h.push(kopje('Meer over dit debat',rijtje(d,'',i))); }
+  return h.filter(Boolean).join('<div style="height:22px"></div>'); }
+const videoVan=i=>{ if(i.type==='terug') return i; if(i.type!=='debat') return null; const l=terugItems.filter(v=>v.key===i.key&&debatBij(v)===i); return l[0]||(terugLinks[i.nummer]?{url:terugLinks[i.nummer],duur:''}:null); };
+
+// ---- Het venster: een echt dialoogvenster. De pagina erachter blijft precies staan waar hij stond.
+const venster=document.getElementById('detail'), kanVenster=!!venster.showModal; let sluitWacht=0;
+const sid=i=>i.type==='terug'?'video/'+i.url.replace(/^.*tweedekamer\.nl\//,''):i.type==='wet'&&i.soort==='wet'&&i.k?'wet/'+i.k:'stuk/'+i.nummer;
+const opSid=x=>{ if(!x) return null; const [a,...b]=x.split('/'), y=b.join('/'); return a==='video'?terugItems.find(i=>sid(i)===x):a==='wet'?wetBij(y):a==='stuk'?items.find(i=>i.nummer===y):null; };
+function dicht(){ if(!detailNu) return; detailNu=null; venster.classList.remove('open'); clearTimeout(sluitWacht); venster.style.transform=''; sluitWacht=setTimeout(()=>{ if(!detailNu&&venster.open) venster.close(); },matchMedia('(prefers-reduced-motion:reduce)').matches?0:230); }
+function sluit(){ if(!detailNu) return; const d=(history.state||{}).d; if(bezig) return; if(!(kanTerug&&d&&achteruit(d))) dicht(); }
+function toon(i,stil){
+  if(!i) return; const was=detailNu; if(was===i) return;
+  detailNu=i; if(!stil) stapVooruit(sid(i));
+  const el=id=>document.getElementById(id), veld=(id,t)=>{ const x=el(id); x.textContent=t; x.hidden=!t; if(x.tagName==='DD') x.previousElementSibling.hidden=!t; };
+  el('d-soort').textContent=i.label; el('d-soort').style.color=KLEUR[i.type]||'var(--debat)';
+  el('d-terug').hidden=!((history.state||{}).d>1);
+  el('d-titel').textContent=nette(i).replace(/(\w)-(\w)/g,'$1\u2060-\u2060$2');
+  veld('d-datum',dag(i.key).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long',year:'numeric'}));
+  veld('d-min',i.min==='Geen ministerie gekoppeld'?'':i.min);
+  veld('d-status',i.w?(beide(i)?'Door beide Kamers aangenomen':'Door de Tweede Kamer aangenomen, nu bij de Eerste Kamer'):i.uitslag?hoofd(i.uitslag)+(i.type==='motie'?' door de Tweede Kamer':''):i.type==='motie'?'Nog niet over gestemd':i.soort==='wet'?'In behandeling bij de Tweede Kamer':i.type==='debat'?(i.key>=sleutel(vandaag)?'Gepland':'Geweest'):'');
   veld('d-uitleg',i.uitleg); veld('d-officieel',i.officieel&&i.officieel!==i.titel?i.officieel:'');
-  document.getElementById('d-waarom').innerHTML=waaromHtml(i); document.getElementById('d-stem').innerHTML=i.soort==='wet'&&i.w?stemHtml(i):'';
-  document.getElementById('d-weg').innerHTML=i.w?weg(i.w):''; document.getElementById('d-hoe').hidden=i.type!=='wet';
-  document.getElementById('d-link').href=i.link;
-  {const d=document.getElementById('detail'); d.inert=false; d.scrollTop=0; d.classList.add('open'); if(!was) focusTerug=document.activeElement; document.getElementById('sluit').focus({preventScroll:true});}
+  const v=videoVan(i); el('d-video').innerHTML=v?`<a class="kijk" href="${v.url}" target="_blank" rel="noopener">Bekijk op Debat Direct</a>${v.duur?`<small class="klein">De video duurt ${v.duur}. Je gaat naar de videosite van de Tweede Kamer, in een nieuw tabblad.</small>`:'<small class="klein">Je gaat naar de videosite van de Tweede Kamer, in een nieuw tabblad.</small>'}`:'';
+  el('d-waarom').innerHTML=waaromHtml(i); el('d-kanten').innerHTML=kantenHtml(i); el('d-stem').innerHTML=i.soort==='wet'&&i.w?stemHtml(i):'';
+  el('d-weg').innerHTML=i.w?`<h4 style="margin-bottom:16px">De weg van deze wet</h4>${weg(i.w)}`:''; el('d-verband').innerHTML=verbandHtml(i);
+  const m=i.type==='debat'?items.filter(x=>x.type==='motie'&&x.debat===i.nummer).sort((a,b)=>(a.uitslag==='aangenomen'?0:1)-(b.uitslag==='aangenomen'?0:1)):[];
+  el('d-moties').innerHTML=m.length?`<h4>${m.length===1?'1 motie':m.length+' moties'} bij dit debat</h4>${lijst('dm',m,'',m.length>8)}`:'';
+  el('d-wat').innerHTML=wat(begripVan(i))+(i.type==='wet'&&i.soort==='wet'?`<button class="tekstknop" data-hoe="hoe">Hoe wordt een plan een wet?</button>`:'');
+  {const l=el('d-link'); l.hidden=!i.link; if(i.link) l.href=i.link;}
+  clearTimeout(sluitWacht); venster.scrollTop=0; venster.classList.remove('gerold');
+  if(!venster.open){ if(kanVenster) venster.showModal(); else venster.setAttribute('open',''); venster.getBoundingClientRect(); }
+  venster.classList.add('open'); el('d-titel').focus({preventScroll:true});
 }
+venster.addEventListener('scroll',()=>venster.classList.toggle('gerold',venster.scrollTop>6),{passive:true});
+venster.addEventListener('cancel',e=>{ e.preventDefault(); sluit(); });
+venster.addEventListener('close',()=>{ if(detailNu) sluit(); });
+{ let begon=false; const buiten=e=>{ const r=venster.getBoundingClientRect(); return e.target===venster&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom); };
+  venster.addEventListener('pointerdown',e=>{ begon=buiten(e); }); venster.addEventListener('click',e=>{ if(begon&&buiten(e)) sluit(); begon=false; });
+  // op de telefoon: aan de balk naar beneden trekken sluit het venster
+  const balk=venster.querySelector('.d-balk'); let y0=null, dy=0;
+  balk.addEventListener('touchstart',e=>{ if(!mobiel.matches) return; y0=e.touches[0].clientY; dy=0; venster.style.transition='none'; },{passive:true});
+  balk.addEventListener('touchmove',e=>{ if(y0===null) return; dy=Math.max(0,e.touches[0].clientY-y0); venster.style.transform=dy?`translateY(${dy}px)`:''; if(dy>4&&e.cancelable) e.preventDefault(); },{passive:false});
+  const los=()=>{ if(y0===null) return; y0=null; venster.style.transition=''; if(dy>90) sluit(); else venster.style.transform=''; }; balk.addEventListener('touchend',los); balk.addEventListener('touchcancel',()=>{ dy=0; los(); }); }
+let meldWacht=0;
+function meld(t){ const m=document.getElementById('melding'); try{ m.hidePopover(); }catch(e){} try{ m.showPopover(); }catch(e){} m.textContent=t; m.getBoundingClientRect(); m.classList.add('aan'); clearTimeout(meldWacht); meldWacht=setTimeout(()=>{ m.classList.remove('aan'); setTimeout(()=>{ try{ m.hidePopover(); }catch(e){} },200); },2200); }
+document.getElementById('d-deel').onclick=async()=>{ if(!detailNu) return; const url=location.origin+location.pathname+'#'+sid(detailNu), title=nette(detailNu);
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches){ try{ await navigator.share({title:title+' | Pocketpolitiek',url}); }catch(e){} return; }
+  try{ await navigator.clipboard.writeText(url); meld('Link gekopieerd'); }catch(e){ meld('Kopiëren lukt niet. De link staat in de adresbalk.'); } };
+document.getElementById('d-terug').onclick=()=>achteruit(1);
+
+// ---- Stem mee: eerst zelf kiezen, dan pas zien wie wat vond. De keuze zelf bewaren we nergens.
+let meeGedaan=[], meeNu=null, meeKeuze='';
+try{ meeGedaan=JSON.parse(localStorage.getItem('pp-gedaan'))||[]; }catch(e){}
+const meeWetten=()=>aangenomen.filter(i=>argumenten[i.k]&&stemmen[i.k]);
+function meeKies(){ const l=meeWetten(), over=l.filter(i=>!meeGedaan.includes(i.k)), mijn=interesses||[]; if(!over.length) return null; return over.find(i=>mijn.some(t=>hoortBij(i,t)))||over[0]; }
+function meeHtml(){ const alle=meeWetten(); if(!alle.length) return ''; if(!meeNu) meeNu=meeKies(); const i=meeNu, n=alle.filter(x=>meeGedaan.includes(x.k)).length, kop=`<div class="mee-kop"><h2>Stem mee</h2><span>${n} van ${alle.length} wetten gedaan</span></div>`;
+  if(!i) return kop+`<p>Je hebt over alle wetten gestemd. Zodra er nieuwe zijn uitgezocht, staan ze hier.</p><button class="knop" data-mee="opnieuw">Begin opnieuw</button>`;
+  const a=argumenten[i.k], x=stemmen[i.k], som=o=>Object.values(o).reduce((p,q)=>p+q,0), v=som(x.voor), t=som(x.tegen);
+  const links=`<div><span class="hoes">${hoesVan(i)}</span><h3 tabindex="-1">${esc(nette(i))}</h3><p>${esc(i.uitleg)}</p></div>`;
+  if(!meeKeuze) return kop+`<p>Wat zou jij doen als Tweede Kamerlid? Lees beide kanten en kies. Daarna zie je wie wat zei.</p><div class="mee-wet">${links}<div>${kanten(a,false)}<div class="mee-knoppen"><button class="knop on" data-mee="voor">Ik stem voor</button><button class="knop on" data-mee="tegen">Ik stem tegen</button><button class="knop" data-mee="over">Sla over</button></div></div></div><small class="klein">Dit is geen stemadvies. We bewaren je keuze niet, alleen op dit apparaat welke wetten je al deed.</small>`;
+  const mee=meeKeuze==='voor'?v:t, zelfde=Object.keys(x[meeKeuze]);
+  return kop+`<p>Zo ging het echt.</p><div class="mee-wet">${links}<div><p class="mee-uit" role="status">Jij stemde <b>${meeKeuze}</b>, net als <b>${mee}</b> van de ${v+t} Tweede Kamerleden. De wet is ${x.uitslag}.</p><div class="stand" aria-hidden="true"><i style="flex:${v}"></i><i style="flex:${t}"></i></div><div class="stand-t" style="margin-bottom:22px"><span><b>${v}</b> voor</span><span><b>${t}</b> tegen</span></div>${kanten(a,true)}<div class="mee-knoppen"><button class="knop on" data-mee="volgende">Volgende wet</button><button class="knop" data-aan="${i.aan}">Alles over deze wet</button></div></div></div>${verslag(a)}`; }
+function meeKlik(w){ const el=document.getElementById('mee');
+  if(w==='voor'||w==='tegen'){ meeKeuze=w; if(!meeGedaan.includes(meeNu.k)) meeGedaan.push(meeNu.k); }
+  else if(w==='opnieuw'){ meeGedaan=[]; meeNu=null; meeKeuze=''; }
+  else { if(w==='over'){ const l=meeWetten().filter(i=>!meeGedaan.includes(i.k)); meeNu=l[(l.indexOf(meeNu)+1)%l.length]; } else meeNu=null; meeKeuze=''; }
+  try{ localStorage.setItem('pp-gedaan',JSON.stringify(meeGedaan)); }catch(e){}
+  el.innerHTML=meeHtml(); const f=el.querySelector('h3'); if(f) f.focus({preventScroll:true}); const z=el.querySelector('.mee-uit')||el, t=z.getBoundingClientRect().top; if(t<80||t>innerHeight-160) scrollTo({top:scrollY+t-100,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }
+
+// ---- Nieuw sinds je vorige bezoek: alleen de datum, alleen op dit apparaat.
+let vorigBezoek='';
+try{ const b=JSON.parse(localStorage.getItem('pp-bezoek'))||{}, nu=sleutel(vandaag); vorigBezoek=b.nu&&b.nu<nu?b.nu:b.vorig||''; localStorage.setItem('pp-bezoek',JSON.stringify({nu,vorig:vorigBezoek})); }catch(e){}
+function sindsHtml(){ if(!vorigBezoek) return ''; const nu=sleutel(vandaag), na=l=>l.filter(i=>i.key>vorigBezoek&&i.key<=nu).length;
+  const d=[[na(aangenomen),'aangenomen wet','aangenomen wetten'],[na(items.filter(i=>i.type==='debat')),'debat','debatten'],[na(items.filter(i=>i.type==='motie'&&i.uitslag==='aangenomen')),'aangenomen motie','aangenomen moties'],[na(items.filter(i=>i.type==='brief')),'Kamerbrief','Kamerbrieven']].filter(x=>x[0]).map(x=>`<b>${x[0]}</b> ${x[0]===1?x[1]:x[2]}`);
+  return d.length?`<p class="sinds">Nieuw sinds ${datumNl(vorigBezoek).replace(/ \d{4}$/,'')}: ${d.length>1?d.slice(0,-1).join(', ')+' en '+d[d.length-1]:d[0]}.</p>`:''; }
 
 // Terug: elke stap komt in de geschiedenis, zodat ook de terugknop van telefoon en browser werkt.
-let kanTerug=true;
+let kanTerug=true, bezig=0;
+// Nooit twee stappen terug door een dubbele klik, en nooit verder terug dan het begin van ons eigen bezoek.
+function achteruit(k){ const n=(history.state||{}).n||0; if(bezig||!k||k>n) return false; bezig=setTimeout(()=>{ bezig=0; },600); history.go(-k); return true; }
 const pad=()=>({tab,oKeuze,mKeuze,oWeergave});
 // Elke pagina heeft een eigen adres, zodat verversen, bewaren en delen werkt.
-const adres=()=>tab==='agenda'?'#agenda':tab==='resultaten'?'#parlement':tab==='uitleg'?'#over-ons':oWeergave==='ministerie'?(mKeuze?'#ministerie/'+encodeURIComponent(mKeuze):'#ministeries'):oKeuze?'#onderwerp/'+oKeuze:location.pathname+location.search;
+const adres=()=>detailNu?'#'+sid(detailNu):tab==='agenda'?'#agenda':tab==='resultaten'?'#parlement':tab==='uitleg'?'#over-ons':oWeergave==='ministerie'?(mKeuze?'#ministerie/'+encodeURIComponent(mKeuze):'#ministeries'):oKeuze?'#onderwerp/'+oKeuze:location.pathname+location.search;
 function leesAdres(){ let h=''; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(e){} const [a,...r]=h.split('/'), b=r.join('/'), p={tab:'onderwerpen',oKeuze:null,mKeuze:null,oWeergave:'onderwerpen'};
+  if(a==='wet'||a==='stuk'||a==='video') startStuk=h;
   if(a==='agenda') p.tab='agenda'; else if(a==='parlement') p.tab='resultaten'; else if(a==='over-ons'||a==='uitleg') p.tab='uitleg';
   else if(a==='ministeries') p.oWeergave='ministerie'; else if(a==='ministerie'&&b){ p.oWeergave='ministerie'; p.mKeuze=b; }
   else if(a==='onderwerp'&&onderwerpen&&onderwerpen.onderwerpen.some(o=>o.id===b)) p.oKeuze=b;
   ({tab,oKeuze,mKeuze,oWeergave}=p); }
 function paginaTitel(){ const t=tab==='agenda'?'Agenda':tab==='resultaten'?'Het parlement':tab==='uitleg'?'Over ons':mKeuze||(oWeergave==='ministerie'?'Ministeries':oKeuze?(oKeuze==='overig'?'Overig':(onderwerpen.onderwerpen.find(o=>o.id===oKeuze)||{}).naam):''); document.title=(t?t+' | ':'')+'Pocketpolitiek'; }
 const opHome=()=>tab==='onderwerpen'&&!oKeuze&&oWeergave==='onderwerpen'&&!oZoek;
-function stapVooruit(det){ try{ history.pushState({...pad(),n:((history.state||{}).n||0)+1,det:!!det,y:0},'',adres()); }catch(e){ kanTerug=false; } }
+function stapVooruit(det){ const h=history.state||{}; if(det&&!h.d) onthoudY(); try{ history.pushState({...pad(),n:(h.n||0)+1,det:det||'',d:det?(h.d||0)+1:0,y:det?h.y||0:0},'',adres()); }catch(e){ kanTerug=false; } }
+function onthoudY(){ try{ history.replaceState({...(history.state||{}),y:scrollY},''); }catch(e){} }
 function onthoud(){ try{ history.replaceState({n:0,...(history.state||{}),...pad(),y:scrollY},'',adres()); }catch(e){ kanTerug=false; } }
 function leegZoek(){ oZoek=''; document.getElementById('o-zoek').value=''; document.body.classList.remove('zoekt'); }
-function ga(nieuw){ onthoud(); leegZoek(); dicht(); sluitFilter(); dagKeuze=null; if('tab' in nieuw) tab=nieuw.tab; oKeuze=nieuw.oKeuze||null; mKeuze=nieuw.mKeuze||null; oWeergave=nieuw.oWeergave||'onderwerpen'; stapVooruit(false); teken(); scrollTo(0,0); }
+function ga(nieuw){ if(!detailNu) onthoud(); leegZoek(); dicht(); sluitFilter(); dagKeuze=null; if('tab' in nieuw) tab=nieuw.tab; oKeuze=nieuw.oKeuze||null; mKeuze=nieuw.mKeuze||null; oWeergave=nieuw.oWeergave||'onderwerpen'; stapVooruit(false); teken(); scrollTo(0,0); }
 function terug(){
-  if(detailNu){ sluit(); return; }
   if(oZoek){ leegZoek(); teken(); return; }
   if(tab==='agenda'&&document.getElementById('filters').classList.contains('open')){ sluitFilter(); return; }
   if(tab==='agenda'&&dagKeuze){ dagKeuze=null; teken(); return; }
-  if(kanTerug&&history.state&&history.state.n>0){ history.back(); return; }
+  if(bezig) return; if(kanTerug&&achteruit(1)) return;
   ga(mKeuze?{tab:'onderwerpen',oWeergave:'ministerie'}:{tab:'onderwerpen'});
 }
-addEventListener('popstate',e=>{ const s=e.state; if(!s){ if(!data) return; dicht(); leegZoek(); leesAdres(); onthoud(); teken(); scrollTo(0,0); return; } const wasDetail=!!detailNu; dicht();
-  if(wasDetail&&s.tab===tab&&s.oKeuze===oKeuze&&s.mKeuze===mKeuze&&s.oWeergave===oWeergave) return;
-  leegZoek(); tab=s.tab; oKeuze=s.oKeuze; mKeuze=s.mKeuze; oWeergave=s.oWeergave; teken(); scrollTo(0,s.y||0); });
+addEventListener('popstate',e=>{ clearTimeout(bezig); bezig=0; const s=e.state;
+  if(!s){ if(!data) return; dicht(); leegZoek(); leesAdres(); onthoud(); teken(); scrollTo(0,0); openAdres(); return; }
+  const zelfde=s.tab===tab&&s.oKeuze===oKeuze&&s.mKeuze===mKeuze&&s.oWeergave===oWeergave, had=!!detailNu, i=opSid(s.det);
+  if(!i) dicht();
+  if(!(zelfde&&(had||i))){ leegZoek(); tab=s.tab; oKeuze=s.oKeuze; mKeuze=s.mKeuze; oWeergave=s.oWeergave; teken(); scrollTo(0,s.y||0); }
+  if(i) toon(i,true); });
+// Een gedeelde link opent het stuk boven de homepage; sluiten brengt je dan gewoon op de site.
+let startStuk=null;
+function openAdres(){ const i=opSid(startStuk); startStuk=null; if(i) toon(i); }
 document.addEventListener('click',e=>{
   const kz=e.target.closest('[data-kies]');
   if(kz){ const k=kz.dataset.kies; kiezen.has(k)?kiezen.delete(k):kiezen.add(k); kz.setAttribute('aria-pressed',kiezen.has(k)); kiesKnop(); return; }
@@ -1328,10 +1468,11 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#k-over')){ sluitKiezer(interesses?null:[]); return; }
   if(e.target.closest('[data-kiezer]')){ toonKiezer(); return; }
   if(e.target.closest('#terug')){ terug(); return; }
-  if(detailNu&&!e.target.closest('#detail')&&!e.target.closest('[data-id],[data-aan]')){ sluit(); return; }
+  const me=e.target.closest('[data-mee]'); if(me){ meeKlik(me.dataset.mee); return; }
+  const vi=e.target.closest('[data-vid]'); if(vi){ toon(terugItems[+vi.dataset.vid]); return; }
   const km=e.target.closest('[data-kamer]');
   if(km){ kamer=km.dataset.kamer; zKeuze=new Set(KABINET); document.getElementById('z-zoek').value=''; tekenZetels(); tekenLeden(); return; }
-  if(e.target.closest('[data-hoe]')){ dicht(); if(tab!=='resultaten') ga({tab:'resultaten'}); document.getElementById(e.target.closest('[data-hoe]').dataset.hoe||'hoe').scrollIntoView(); return; }
+  if(e.target.closest('[data-hoe]')){ if(tab!=='resultaten') ga({tab:'resultaten'}); else if(detailNu) ga({tab:'resultaten'}); document.getElementById(e.target.closest('[data-hoe]').dataset.hoe||'hoe').scrollIntoView(); return; }
   const nr=e.target.closest('[data-naar]');
   if(nr){ document.getElementById(nr.dataset.naar).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); return; }
   const zt=e.target.closest('[data-zet]');
@@ -1361,7 +1502,7 @@ document.addEventListener('click',e=>{
     if(lm.dataset.meer) L.n+=L.vorm==='plaat'?L.basis*2:25; else if(lm.dataset.minder) L.n=L.basis; else { L.filter=lm.dataset.w; L.n=L.basis; }
     vak.innerHTML=lijstHtml(id);
     if(lm.dataset.meer){ const f=vak.querySelectorAll('.stuk,.plaat,.wetknop')[eerst]; if(f) f.focus({preventScroll:true}); }
-    else if(lm.dataset.minder){ if(vak.getBoundingClientRect().top<0) vak.closest('details').scrollIntoView(); }
+    else if(lm.dataset.minder){ if(vak.getBoundingClientRect().top<0) (vak.closest('details')||vak.parentElement).scrollIntoView(); }
     else vak.querySelector(`[data-w="${L.filter}"]`).focus({preventScroll:true});
     return; }
   const wk=e.target.closest('[data-week]');
@@ -1377,7 +1518,7 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('kies').hidd
   if(e.key==='Escape') sluitKiezer(interesses?null:[]);
   if(e.key==='Tab'){ const f=[...document.querySelectorAll('#kies button:not(:disabled)')], a=f[0], z=f[f.length-1]; if(e.shiftKey&&(document.activeElement===a||document.activeElement.id==='k-kop')){e.preventDefault();z.focus();} else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();} }
   return; }
-  if(e.key==='Escape')sluit();});
+});
 document.getElementById('sluit').onclick=sluit;
 document.getElementById('vandaag').onclick=()=>{anker=werkdag(vandaag);view='week';dagKeuze=mobiel.matches?sleutel(anker):null;sluitFilter();teken();scrollTo(0,0);};
 function stap(n){
@@ -1415,9 +1556,9 @@ Promise.all([
   fetch(DATA+'werk.json').then(r=>r.json()).catch(()=>null),
   fetch(DATA+'eerstekamer.json').then(r=>r.json()).catch(()=>null),
   fetch(DATA+'profielen.json').then(r=>r.json()).catch(()=>null),
-  ...['archief','moties','brieven','waarom','stemmen'].map(n=>fetch(DATA+n+'.json').then(r=>r.json()))
-]).then(([d,o,tk,zz,wk,ee,pr,ar,mo,br,wa,st])=>{
-  archief=ar; moties=mo.stukken; brieven=br.stukken; waarom=wa.wetten; stemmen=st.wetten;
+  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>fetch(DATA+n+'.json').then(r=>r.json()))
+]).then(([d,o,tk,zz,wk,ee,pr,ar,mo,br,wa,st,arg])=>{
+  archief=ar; moties=mo.stukken; brieven=br.stukken; waarom=wa.wetten; stemmen=st.wetten; argumenten=arg.wetten;
   profielen=pr;
   zetels=zz; werk=wk; ek=ee;
   data=d; onderwerpen=o; 
@@ -1426,12 +1567,12 @@ Promise.all([
   bouwTerug(tk);
   document.getElementById('u-muur').innerHTML=muur(12);
   leesAdres();
-  onthoud();
+  try{ history.replaceState({...pad(),n:(history.state||{}).n||0,det:'',d:0,y:(history.state||{}).y||0},'',startStuk?location.pathname+location.search:adres()); }catch(e){ kanTerug=false; }
   bouwMinisteries();
   beginWeek();
   teken();
-  if(interesses===null&&opHome()) toonKiezer();
-});
+  if(startStuk) openAdres(); else if(interesses===null&&opHome()) toonKiezer();
+}).catch(e=>{ console.error(e); document.getElementById('o-inhoud').innerHTML='<h1>Dat ging mis</h1><p class="sub">De gegevens konden niet worden geladen. Probeer het over een paar minuten opnieuw.</p><p><button class="knop on groot" onclick="location.reload()">Probeer opnieuw</button></p>'; });
 </script>
 </body>
 </html>
