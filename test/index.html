@@ -935,24 +935,47 @@ function plainWet(t){ const k=String(t||'').toLowerCase().replace(/^\d+[^a-z]*/,
 let oKeuze=null, oWeergave='onderwerpen', mKeuze=null, oZoek='';
 // ---- Zoeken: alle woorden moeten voorkomen. Korte woorden (ai, ns, om) alleen als heel woord, langere vanaf het begin van een woord.
 const plat=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/(\d{2})\.(\d{3})\b/g,'$1$2').replace(/[^a-z0-9]+/g,' ').trim();
-const OOK=[['ov','openbaar vervoer'],['zzp','zelfstandigen'],['zzper','zelfstandigen'],['huren','huur'],['huizen','woningen'],['huis','woning'],['stroom','elektriciteit'],['nato','navo'],['kunstmatige intelligentie','ai'],['jeugdzorg','jeugdhulp'],['studieschuld','leenstelsel'],['basisbeurs','studiefinanciering'],['uitkering','bijstand'],['boeren','landbouw'],['vluchtelingen','asiel'],['asielzoekers','asiel'],['benzine','accijns'],['treinen','spoor'],['trein','spoor'],['bejaarden','ouderen'],['thuiszorg','wmo'],['crimineel','criminaliteit'],['vliegen','luchtvaart'],['kernenergie','kerncentrale'],['kerncentrales','kernenergie'],['wolven','wolf'],['btw','belasting']];
+const OOK=[['ov','openbaar vervoer'],['zzp','zelfstandigen'],['zzper','zelfstandigen'],['huren','huur'],['huizen','woningen'],['huis','woning'],['stroom','elektriciteit'],['nato','navo'],['jeugdzorg','jeugdhulp'],['studieschuld','leenstelsel'],['basisbeurs','studiefinanciering'],['uitkering','bijstand'],['boeren','landbouw'],['vluchtelingen','asiel'],['asielzoekers','asiel'],['benzine','brandstof'],['diesel','brandstof'],['tanken','brandstof'],['chatgpt','ai'],['chatbot','ai'],['algoritme','ai'],['vapen','vapes','e sigaretten'],['vape','e sigaretten'],['roken','rook','tabak'],['zonnepanelen','zonne'],['lerarentekort','leraren'],['docenten','leraren'],['leraar','leraren'],['dienstplicht','reservisten','krijgsmacht'],['leger','krijgsmacht','defensie'],['woningtekort','woningbouw'],['woningnood','woningbouw'],['zorgpremie','zorgverzekering','eigen risico'],['zorgverzekering','eigen risico'],['zorgkosten','eigen risico'],['snelweg','weggebruikers','autosnelweg'],['amerika','verenigde staten'],['medicijnen','geneesmiddelen'],['medicijn','geneesmiddel'],['gokken','kansspelen'],['casino','kansspelen'],['prostitutie','sekswerk'],['daklozen','dakloosheid'],['wachtlijst','wachtlijsten','wachttijden'],['wachtlijsten','wachttijden'],['psycholoog','ggz'],['stroomnet','netcongestie','elektriciteitsnet'],['verkeersboete','verkeersboetes','boete'],['studenten','studie','hoger onderwijs'],['treinen','spoor'],['trein','spoor'],['bejaarden','ouderen'],['thuiszorg','wmo'],['crimineel','criminaliteit'],['vliegen','luchtvaart'],['kernenergie','kerncentrale'],['kerncentrales','kernenergie'],['wolven','wolf'],['btw','belasting']];
+// Vaste combinaties van woorden die in Den Haag anders heten.
+const SAMEN=[['kunstmatige intelligentie','ai'],['artificial intelligence','ai'],['openbaar vervoer','ov'],['geestelijke gezondheidszorg','ggz']];
 const STOP=new Set('de het een en of in op van voor met te over aan bij naar om er is die dat'.split(' '));
 const stam=w=>w.length>6&&w.endsWith('en')?w.slice(0,-2):w.length>5&&w.endsWith('s')?w.slice(0,-1):w;
 const proef=w=>{ const x=w.length<4||/^\d+$/.test(w)?`(^| )${w}( |$)`:`(^| )${stam(w)}`; return new RegExp(x); };
 let vraag={ruw:null,w:[],ook:null};
-function maakVraag(q){ if(vraag.ruw===q) return vraag; const p=plat(q), alleen=p.split(' ').filter(Boolean), k=alleen.filter(x=>!STOP.has(x)), woorden=k.length?k:alleen, ook=[];
-  const alt=woorden.map(w=>{ const o=OOK.find(x=>x[0]===w); if(!o) return proef(w); ook.push(o[1]); return new RegExp(proef(w).source+'|(^| )'+plat(o[1])); });
-  return vraag={ruw:q,p,w:woorden.map(proef),woorden,ook:ook.join('” en “'),ookw:ook.length?alt:null}; }
+function maakVraag(q){ if(vraag.ruw===q) return vraag; let p=plat(q); const ook=[]; for(const [van,naar] of SAMEN) if((' '+p+' ').includes(' '+van+' ')&&van!=='openbaar vervoer'){ p=p.replace(van,naar); ook.push(naar); }
+  const alleen=p.split(' ').filter(Boolean), k=alleen.filter(x=>!STOP.has(x)), woorden=k.length?k:alleen, was=ook.length;
+  const alt=woorden.map(w=>{ const o=OOK.find(x=>x[0]===w); if(!o) return proef(w); ook.push(...o.slice(1)); return new RegExp([proef(w).source,...o.slice(1).map(x=>proef(plat(x)).source)].join('|')); });
+  // Nederlandse samenstellingen: "premie" zit ook in "zorgpremie". Alleen voor langere woorden, en onderaan.
+  const midden=woorden.every(w=>w.length>4)?woorden.map(w=>new RegExp(stam(w))):null;
+  return vraag={ruw:q,p,w:woorden.map(proef),woorden,ook:ook.join('” en “'),ookw:ook.length>was?alt:null,midden}; }
 function score(i){ const q=maakVraag(oZoek); if(!q.w.length) return 0;
   if(!i.zt){ i.zt=plat(nette(i)); i.zr=plat([i.uitleg,i.officieel,i.fractie,(uitlegVan((i.k||'').split('-')[0])||{}).w].join(' ')); i.zn=plat([i.nummer,(i.k||'').split('-')[0]].join(' ')); }
   if(q.woorden.length===1&&(' '+i.zn+' ').includes(' '+q.p+' ')) return 100;
-  const alle=(l,t)=>l.every(r=>r.test(t));
+  const alle=(l,t)=>l.every(r=>r.test(t)), t=i.zt+' '+i.zr;
   if(alle(q.w,i.zt)) return (' '+i.zt+' ').includes(' '+q.p)?40:30;
-  if(alle(q.w,i.zt+' '+i.zr)) return 20;
-  if(q.ookw){ if(alle(q.ookw,i.zt)) return 10; if(alle(q.ookw,i.zt+' '+i.zr)) return 6; }
+  if(alle(q.w,t)) return 20;
+  if(q.ookw){ if(alle(q.ookw,i.zt)) return 10; if(alle(q.ookw,t)) return 6; }
+  if(q.midden&&alle(q.midden,t)) return 3;
   return 0; }
+// Niets gevonden? Dan eerst kijken of het een typefout is, en anders wat er het dichtst bij komt.
+let woordTel=null;
+function afstand(a,b,max){ if(Math.abs(a.length-b.length)>max) return 9; let v=[], w=Array.from({length:b.length+1},(_,i)=>i), vv; for(let i=1;i<=a.length;i++){ vv=v; v=w; w=[i]; let laag=i; for(let j=1;j<=b.length;j++){ let x=Math.min(v[j]+1,w[j-1]+1,v[j-1]+(a[i-1]===b[j-1]?0:1)); if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) x=Math.min(x,vv[j-2]+1); w[j]=x; if(x<laag) laag=x; } if(laag>max) return 9; } return w[b.length]; }
+function verbeter(w){ if(w.length<5||/\d/.test(w)) return w; if(!woordTel){ woordTel=new Map(); for(const i of items){ score(i); for(const x of (i.zt+' '+i.zr).split(' ')) if(x.length>3) woordTel.set(x,(woordTel.get(x)||0)+1); } for(const o of OOK) woordTel.set(o[0],(woordTel.get(o[0])||0)+3); for(const k of [zetels,ek].flatMap(b=>b&&b.fracties?b.fracties.flatMap(f=>f.leden):[])) for(const x of plat(k.naam).split(' ')) if(x.length>3) woordTel.set(x,(woordTel.get(x)||0)+2); }
+  const pr=proef(w); for(const x of woordTel.keys()) if(pr.test(x)) return w;
+  const max=w.length>7?2:1; let beste=w, punt=0; for(const [x,n] of woordTel){ const d=afstand(w,x,max); if(d<=max){ const y=(3-d)*100+(x[0]===w[0]?50:0)+Math.min(40,n); if(y>punt){ punt=y; beste=x; } } }
+  if(!punt&&w.length>6) for(const x of woordTel.keys()) if(x.length>w.length+1&&x[0]===w[0]) for(const n of [w.length,w.length+1]){ const k=x.slice(0,n), d=afstand(w,k,1); if(d===1&&k.endsWith(w.slice(-2))){ return k; } } // begin van een samenstelling: hypoteek, hypotheek(rente)
+  return beste; }
+// "vuurwerkverbod" staat nergens, "vuurwerk" wel: neem het langste begin dat wel bestaat.
+function begin(w){ let b=''; for(const x of woordTel?woordTel.keys():[]) if(x.length>4&&x.length>b.length&&w.startsWith(x)&&w.length>x.length+2) b=x; return b; }
+function zoekStukken(){ const vind=()=>[...aangenomen,...items].map(i=>[score(i),i]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||b[1].key.localeCompare(a[1].key)).map(x=>x[1]);
+  maakVraag(oZoek); let h=vind(); if(h.length||mensen(oZoek).length||oZoek.trim().length<3) return h;
+  const w=vraag.woorden, beter=w.map(verbeter), anders=(q,extra)=>{ vraag={ruw:null}; vraag={...maakVraag(q),...extra,ruw:oZoek}; return vind(); };
+  if(beter.join(' ')!==w.join(' ')){ h=anders(beter.join(' '),{typ:beter.join(' ')}); if(h.length||mensen(oZoek).length) return h; }
+  if(beter.length>1){ let top=[], naam=''; const delen=beter.length>2?beter.map((_,n)=>beter.filter((_,m)=>m!==n)):[]; for(const d of [...delen,...beter.map(x=>[x])]){ const l=anders(d.join(' '),{}); if(l.length&&(!top.length||(d.length===naam.split(' ').length&&l.length<top.length))){ top=l; naam=d.join(' '); } else if(top.length&&d.length<naam.split(' ').length) break; } if(top.length) return anders(naam,{deel:naam}); }
+  if(w.length===1){ const b=begin(w[0]); if(b){ h=anders(b,{deel:b}); if(h.length) return h; } }
+  anders(w.join(' '),{}); return []; }
 const merk=t=>{ const q=oZoek?maakVraag(oZoek):null; if(!q||!q.woorden.length) return esc(t); // zet gevonden woorden in de titel aan
-  return t.split(/(\s+)/).map(w=>{ const p=plat(w); return p&&(q.ookw||q.w).some(r=>p.split(' ').some(d=>r.test(d)))?`<mark>${esc(w)}</mark>`:esc(w); }).join(''); };
+  return t.split(/(\s+)/).map(w=>{ const p=plat(w); return p&&(q.ookw||q.w).concat(q.midden||[]).some(r=>p.split(' ').some(d=>r.test(d)))?`<mark>${esc(w)}</mark>`:esc(w); }).join(''); };
 function zoekRegel(i,extra){return `<button class="kaart" style="border-left-color:${KLEUR[i.type]}" data-id="${i.nr}"><span>${esc(i.titel)}</span><small>${esc(i.key)} · ${esc(i.nummer)}${extra?' · '+esc(extra):''}</small></button>`;}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
 // Keuze bovenaan: op onderwerp of per ministerie.
@@ -995,10 +1018,10 @@ function tekenMinisterie(){
   inhoud.innerHTML=`<div class="topic-kop"><span class="hoes">${minHoes(mKeuze)}</span><h1 style="margin:0">${esc(mKeuze)}</h1></div>`+overzicht(i=>i.min===mKeuze,terugItems.filter(i=>i.min===mKeuze));
 }
 function zoekPagina(inhoud){
-  const q=maakVraag(oZoek), wie=mensen(oZoek), h=[...aangenomen,...items].map(i=>[score(i),i]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||b[1].key.localeCompare(a[1].key)).map(x=>x[1]), g=t=>h.filter(i=>i.type===t), n=h.length+wie.length;
+  const h=zoekStukken(), q=maakVraag(oZoek), wie=mensen(oZoek), g=t=>h.filter(i=>i.type===t), n=h.length+wie.length;
   const past=naam=>{ const t=plat(naam); return q.p.length>2&&(q.w.every(r=>r.test(t))); }, naar=[...onderwerpen.onderwerpen.filter(o=>o.id!=='overig'&&past(o.naam)).map(o=>`<button class="knop" data-topic="${o.id}">Onderwerp: ${esc(o.naam)}</button>`),...Object.keys(MIN_ICOON).filter(past).map(m=>`<button class="knop" data-mkeuze="${esc(m)}">Ministerie: ${esc(m)}</button>`)];
   inhoud.innerHTML='<h1>Zoekresultaten</h1>'+
-    (n?`<p class="sub" role="status">${n===1?'1 resultaat':n.toLocaleString('nl-NL')+' resultaten'} voor “${esc(oZoek)}”${q.ook?`. Ook gezocht op “${esc(q.ook)}”`:''}. De beste treffers staan bovenaan.</p>`:`<p class="sub" role="status">Niets gevonden voor “${esc(oZoek)}”.</p><p class="sub">Alle woorden moeten in een stuk voorkomen. Probeer er een minder. We doorzoeken alle stukken vanaf september 2026 en de namen van alle Kamerleden. Of kies een onderwerp:</p><div class="muur zoekmuur">${muur()}</div>`)+
+    (n?`<p class="sub" role="status">${n===1?'1 resultaat':n.toLocaleString('nl-NL')+' resultaten'} voor “${esc(q.typ||q.deel||oZoek)}”${q.typ?`. “${esc(oZoek)}” komt niet voor`:q.deel?`. Er is geen stuk over precies “${esc(oZoek)}”`:''}${q.ook?`. Ook gezocht op “${esc(q.ook)}”`:''}. De beste treffers staan bovenaan.</p>`:`<p class="sub" role="status">Niets gevonden voor “${esc(oZoek)}”.</p><p class="sub">Alle woorden moeten in een stuk voorkomen. Probeer er een minder. We doorzoeken alle stukken vanaf september 2026 en de namen van alle Kamerleden. Of kies een onderwerp:</p><div class="muur zoekmuur">${muur()}</div>`)+
     (naar.length?`<div class="k-chips zoeknaar">${naar.join('')}</div>`:'')+
     (wie.length?vouw('Mensen',wie.length,true,`<ul class="z-namen zoek-namen">${wie.map(x=>`<li>${x.link?`<a href="${x.link}" target="_blank" rel="noopener">${esc(x.naam)}</a>`:esc(x.naam)}<small>${esc(x.sub)}</small></li>`).join('')}</ul>`):'')+
     vouw('Wetten en begrotingen',g('wet').length,true,lijst('zw',g('wet')))+vouw('Debatten',g('debat').length,true,lijst('zd',g('debat')))+vouw('Moties',g('motie').length,true,lijst('zm',g('motie'),'',true))+vouw('Brieven van het kabinet',g('brief').length,true,lijst('zb',g('brief')));
