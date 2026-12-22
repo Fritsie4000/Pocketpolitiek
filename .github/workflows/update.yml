@@ -18,6 +18,8 @@ jobs:
         continue-on-error: true
       - run: python scripts/werk.py
         continue-on-error: true
+      - run: python scripts/eerstekamer.py
+        continue-on-error: true
       - run: python scripts/debatdirect.py
         continue-on-error: true
       - name: Commit als er iets gewijzigd is

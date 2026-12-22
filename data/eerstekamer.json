@@ -1,0 +1,601 @@
+{
+ "bron": "eerstekamer.nl",
+ "bijgewerkt": "2026-12-22",
+ "wetten": {
+  "37052": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/37052_spoedwet_vervangen",
+   "status": "bezig",
+   "volgende": "De commissie bespreekt de aanpak op 12 januari 2027"
+  },
+  "36976": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36976_wet_voorzieningen",
+   "status": "bezig",
+   "volgende": "De commissie bespreekt de aanpak op 12 januari 2027"
+  },
+  "36972": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36972_novelle_schrappen",
+   "status": "bezig",
+   "volgende": "Nog geen datum bekend"
+  },
+  "36713": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36713_wet_vervanging",
+   "status": "bezig",
+   "volgende": "Nog geen datum bekend"
+  },
+  "36995": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36995_aanpassing_van_de",
+   "status": "bezig",
+   "volgende": "Nog geen datum bekend"
+  },
+  "36984": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36984_permanentmaking_intrekken",
+   "status": "bezig",
+   "volgende": "Debat gepland op 16 februari 2027"
+  },
+  "37053": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding",
+   "status": "aangenomen",
+   "datum": "2026-12-15",
+   "ingang": "Verschilt per onderdeel"
+  },
+  "37025": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/37025_wet_veiligehavenregels_wet",
+   "status": "aangenomen",
+   "datum": "2026-12-15",
+   "ingang": "1 januari 2027, enkele onderdelen op een ander moment"
+  },
+  "37024": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/37024_wet_fiscale_stimulering",
+   "status": "aangenomen",
+   "datum": "2026-12-15",
+   "ingang": "De regering bepaalt de datum"
+  },
+  "37023": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/37023_overige_fiscale_maatregelen",
+   "status": "aangenomen",
+   "datum": "2026-12-15",
+   "ingang": "1 januari 2027, enkele onderdelen op een ander moment"
+  },
+  "37022": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027",
+   "status": "aangenomen",
+   "datum": "2026-12-15",
+   "ingang": "1 januari 2027, enkele onderdelen op een ander moment"
+  },
+  "36700": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36700_verdrag_over_luchtdiensten",
+   "status": "aangenomen",
+   "datum": "2026-11-24",
+   "ingang": "De dag na publicatie in het Staatsblad"
+  },
+  "36634": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36634_uitgebreide",
+   "status": "bezig",
+   "volgende": "De commissie wacht op antwoord van de minister"
+  },
+  "36876": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36876_implementatiewet_herziene",
+   "status": "bezig",
+   "volgende": "De commissie stelt vragen op, voorzien voor 22 december 2026"
+  },
+  "36586": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36586_wet_verbetering_aanpak",
+   "status": "aangenomen",
+   "datum": "2026-11-10",
+   "ingang": "De regering bepaalt de datum"
+  },
+  "36585": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36585_alcoholmeter",
+   "status": "aangenomen",
+   "datum": "2026-11-17",
+   "ingang": "De regering bepaalt de datum"
+  },
+  "36918": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36918_permanentmaking_tijdelijke",
+   "status": "bezig",
+   "volgende": "Debat gepland op 16 februari 2027"
+  },
+  "35985": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/35985_aanpassing_bepalingen_over",
+   "status": "bezig",
+   "volgende": "De commissie wacht op antwoord van de minister"
+  },
+  "36947": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36947_wet_bijmengverplichting",
+   "status": "aangenomen",
+   "datum": "2026-12-08",
+   "ingang": "De regering bepaalt de datum"
+  },
+  "36938": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36938_fiscale_verzamelwet_2027",
+   "status": "aangenomen",
+   "datum": "2026-10-27",
+   "ingang": "1 januari 2027, enkele onderdelen op een ander moment"
+  },
+  "36924": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene",
+   "status": "bezig",
+   "volgende": "De commissie stelt een tweede ronde vragen op"
+  },
+  "36922": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36922_verstrekking_van_een",
+   "status": "aangenomen",
+   "datum": "2026-10-27",
+   "ingang": "De regering bepaalt de datum"
+  },
+  "36835": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene",
+   "status": "bezig",
+   "volgende": "De commissie wacht op antwoord van de minister"
+  },
+  "36702": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36702_wet_digitale_identificatie",
+   "status": "aangenomen",
+   "datum": "2026-10-27",
+   "ingang": "De regering bepaalt de datum"
+  },
+  "36655": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36655_verankering_maatschappelijke",
+   "status": "bezig",
+   "volgende": "De commissie levert vragen aan op 12 januari 2027"
+  },
+  "36799": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36799_wet_proactieve",
+   "status": "bezig",
+   "volgende": "De commissie levert vragen aan op 12 januari 2027"
+  },
+  "36899": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36899_implementatiewet",
+   "status": "bezig",
+   "volgende": "De commissie levert vragen aan op 19 januari 2027"
+  },
+  "36892": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36892_wet_bevorderen_integriteit",
+   "status": "bezig",
+   "volgende": "De commissie wacht op een oordeel over de uitvoerbaarheid"
+  },
+  "36889": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36889_raadplegen_en_gebruik_van",
+   "status": "bezig",
+   "volgende": "De commissie wacht op antwoord van de minister"
+  },
+  "36879": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36879_implementatie_herziening",
+   "status": "bezig",
+   "volgende": "De commissie wacht op antwoord van de minister"
+  },
+  "36832": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36832_wijziging_van_de_wet_op_de",
+   "status": "bezig",
+   "volgende": "De commissie wacht op antwoord van de minister"
+  },
+  "36774": {
+   "link": "https://www.eerstekamer.nl/wetsvoorstel/36774_initiatiefvoorstel_bushoff",
+   "status": "bezig",
+   "volgende": "De commissie levert vragen aan op 12 januari 2027"
+  }
+ },
+ "fracties": [
+  {
+   "kort": "PRO",
+   "naam": "Progressief Nederland",
+   "leden": [
+    {
+     "naam": "Paul Rosenmöller",
+     "voorzitter": true
+    },
+    {
+     "naam": "Ferd Crone",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mary Fiers",
+     "voorzitter": false
+    },
+    {
+     "naam": "Roel van Gurp",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hetty Janssen-van Helvoort",
+     "voorzitter": false
+    },
+    {
+     "naam": "Farah Karimi",
+     "voorzitter": false
+    },
+    {
+     "naam": "Saskia Kluit",
+     "voorzitter": false
+    },
+    {
+     "naam": "Randy Martens",
+     "voorzitter": false
+    },
+    {
+     "naam": "Artie Ramsodit",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jeroen Recourt",
+     "voorzitter": false
+    },
+    {
+     "naam": "Daan Roovers",
+     "voorzitter": false
+    },
+    {
+     "naam": "Noortje Thijssen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Gala Veldhoen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mei Li Vos",
+     "voorzitter": false,
+     "rol": "Voorzitter van de Eerste Kamer"
+    }
+   ]
+  },
+  {
+   "kort": "BBB",
+   "naam": "BoerBurgerBeweging",
+   "leden": [
+    {
+     "naam": "Ilona Lagas",
+     "voorzitter": true
+    },
+    {
+     "naam": "Math Goossen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Wim Jaspers",
+     "voorzitter": false
+    },
+    {
+     "naam": "Frans van Knapen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Bart Kroon",
+     "voorzitter": false
+    },
+    {
+     "naam": "Andrea van Langen-Visbeek",
+     "voorzitter": false
+    },
+    {
+     "naam": "Robbert Lievense",
+     "voorzitter": false
+    },
+    {
+     "naam": "Henk Marquart Scholtz",
+     "voorzitter": false
+    },
+    {
+     "naam": "Gert-Jan Oplaat",
+     "voorzitter": false
+    },
+    {
+     "naam": "Tekke Panman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Elly van Wijk",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "VVD",
+   "naam": "Volkspartij voor Vrijheid en Democratie",
+   "leden": [
+    {
+     "naam": "Tanja Klip-Martin",
+     "voorzitter": true
+    },
+    {
+     "naam": "Pim van Ballekom",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marian Kaljouw",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marjolein van der Linden",
+     "voorzitter": false
+    },
+    {
+     "naam": "Henk Jan Meijer",
+     "voorzitter": false
+    },
+    {
+     "naam": "Shirin Musa",
+     "voorzitter": false
+    },
+    {
+     "naam": "Koen Petersen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Karin Straus",
+     "voorzitter": false
+    },
+    {
+     "naam": "Rian Vogels",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "D66",
+   "naam": "Democraten 66",
+   "leden": [
+    {
+     "naam": "Paul van Meenen",
+     "voorzitter": true
+    },
+    {
+     "naam": "R.S. Croll",
+     "voorzitter": false
+    },
+    {
+     "naam": "Boris Dittrich",
+     "voorzitter": false
+    },
+    {
+     "naam": "Arie Griffioen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Antoon Kanis",
+     "voorzitter": false
+    },
+    {
+     "naam": "Meryem Karaaslan",
+     "voorzitter": false
+    },
+    {
+     "naam": "Carla Moonen",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "CDA",
+   "naam": "Christen-Democratisch Appèl",
+   "leden": [
+    {
+     "naam": "Theo Bovens",
+     "voorzitter": true
+    },
+    {
+     "naam": "Janny Bakker-Klein",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hugo Doornhof",
+     "voorzitter": false
+    },
+    {
+     "naam": "Theo Rietkerk",
+     "voorzitter": false
+    },
+    {
+     "naam": "Joris Steenkamp",
+     "voorzitter": false
+    },
+    {
+     "naam": "Madeleine van Toorenburg",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "PVV",
+   "naam": "Partij voor de Vrijheid",
+   "leden": [
+    {
+     "naam": "Alexander van Hattem",
+     "voorzitter": true
+    },
+    {
+     "naam": "Ilse Bezaan",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ton van Kesteren",
+     "voorzitter": false
+    },
+    {
+     "naam": "Gom van Strien",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "ChristenUnie",
+   "naam": "ChristenUnie",
+   "leden": [
+    {
+     "naam": "Tineke Huizinga-Heringa",
+     "voorzitter": true
+    },
+    {
+     "naam": "Eric Holterhues",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hendrik-Jan Talsma",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "FVD",
+   "naam": "Forum voor Democratie",
+   "leden": [
+    {
+     "naam": "Johan Dessing",
+     "voorzitter": true
+    },
+    {
+     "naam": "Eric Kemperman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Joris van den Oetelaar",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "SP",
+   "naam": "Socialistische Partij",
+   "leden": [
+    {
+     "naam": "Rik Janssen",
+     "voorzitter": true
+    },
+    {
+     "naam": "Lies van Aelst-den Uijl",
+     "voorzitter": false
+    },
+    {
+     "naam": "Bastiaan van Apeldoorn",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "JA21",
+   "naam": "JA21",
+   "leden": [
+    {
+     "naam": "Karin van Bijsterveld",
+     "voorzitter": true
+    },
+    {
+     "naam": "Ruben Baumgarten",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "PvdD",
+   "naam": "Partij voor de Dieren",
+   "leden": [
+    {
+     "naam": "Niko Koffeman",
+     "voorzitter": true
+    },
+    {
+     "naam": "Peter Nicolaï",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "SGP",
+   "naam": "Staatkundig Gereformeerde Partij",
+   "leden": [
+    {
+     "naam": "Peter Schalk",
+     "voorzitter": true
+    },
+    {
+     "naam": "Marc de Vries",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "Volt",
+   "naam": "Volt",
+   "leden": [
+    {
+     "naam": "Gaby Perin-Gopie",
+     "voorzitter": true
+    },
+    {
+     "naam": "Eddy Hartog",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "50PLUS",
+   "naam": "50PLUS",
+   "leden": [
+    {
+     "naam": "Martin van Rooijen",
+     "voorzitter": true
+    }
+   ]
+  },
+  {
+   "kort": "OPNL",
+   "naam": "Onafhankelijke Politiek Nederland",
+   "leden": [
+    {
+     "naam": "Auke van der Goot",
+     "voorzitter": true
+    }
+   ]
+  },
+  {
+   "kort": "Beukering",
+   "naam": "Fractie-Beukering",
+   "leden": [
+    {
+     "naam": "Toine Beukering",
+     "voorzitter": true
+    }
+   ]
+  },
+  {
+   "kort": "Van de Sanden",
+   "naam": "Fractie-Van de Sanden",
+   "leden": [
+    {
+     "naam": "Cees van de Sanden",
+     "voorzitter": true
+    }
+   ]
+  },
+  {
+   "kort": "Van Gasteren",
+   "naam": "Fractie-Van Gasteren",
+   "leden": [
+    {
+     "naam": "Robert van Gasteren",
+     "voorzitter": true
+    }
+   ]
+  },
+  {
+   "kort": "Visseren-Hamakers",
+   "naam": "Fractie-Visseren-Hamakers",
+   "leden": [
+    {
+     "naam": "Ingrid Visseren-Hamakers",
+     "voorzitter": true
+    }
+   ]
+  },
+  {
+   "kort": "Walenkamp",
+   "naam": "Fractie-Walenkamp",
+   "leden": [
+    {
+     "naam": "Pim Walenkamp",
+     "voorzitter": true
+    }
+   ]
+  }
+ ]
+}
