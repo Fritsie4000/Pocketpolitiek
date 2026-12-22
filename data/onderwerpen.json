@@ -245,7 +245,12 @@
   },
   {
    "id": "landbouw",
-   "naam": "Landbouw, visserij en natuur",
+   "naam": "Landbouw en visserij",
+   "items": []
+  },
+  {
+   "id": "natuur",
+   "naam": "Natuur en water",
    "items": []
   },
   {
@@ -1575,7 +1580,7 @@
   },
   {
    "id": "verkeer",
-   "naam": "Verkeer en water",
+   "naam": "Verkeer",
    "items": []
   },
   {

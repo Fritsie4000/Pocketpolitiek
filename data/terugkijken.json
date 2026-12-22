@@ -26,7 +26,8 @@
    "link": "https://debatdirect.tweedekamer.nl/2026-12-17/landbouw/plenaire-zaal/spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-14-28",
    "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
    "o": [
-    "landbouw"
+    "landbouw",
+    "natuur"
    ]
   },
   {
@@ -39,7 +40,8 @@
    "link": "https://debatdirect.tweedekamer.nl/2026-12-17/landbouw/plenaire-zaal/spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-10-18",
    "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
    "o": [
-    "landbouw"
+    "landbouw",
+    "natuur"
    ]
   },
   {
@@ -385,6 +387,7 @@
    "link": "https://debatdirect.tweedekamer.nl/2026-12-09/landbouw-natuur-voedselkwaliteit/troelstrazaal/natuur-14-00",
    "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
    "o": [
+    "natuur",
     "landbouw"
    ]
   },

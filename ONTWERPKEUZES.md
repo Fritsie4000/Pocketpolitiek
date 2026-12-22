@@ -27,3 +27,9 @@ wijzigingen staat in Git.
 - De homepage is gelaagd: eerst een zin over de week, dan een verhaal, dan hoogtepunten. Cijfers staan uitgeklapt eronder.
 - Zoeken gaat door de volledige tekst van moties, Kamerbrieven en toelichtingen bij wetten. Het zoekregister staat in kleine stukjes op de site, zonder betaalde dienst.
 - We zeggen coalitie als het om zetels gaat, en kabinet als het om ministers en staatssecretarissen gaat.
+
+## 23 december 2026: openingsfilm en onderwerp Natuur
+- Home opent met een film van volle schermen. 150 lichtjes, voor elk Tweede Kamerlid een, vormen de zaal, daarna ringen bij de weekcijfers en twee groepen bij een stemming (voor en tegen).
+- Eigen ontwerp, getekend op een canvas. Geen video, geen bibliotheek. Scrollen blijft gewoon scrollen.
+- Wie op het apparaat minder beweging instelt, krijgt een stilstaand beeld.
+- Natuur en water is een eigen onderwerp: natuur, stikstof, klimaatadaptatie, droogte, dijken, drinkwater en waterkwaliteit.
