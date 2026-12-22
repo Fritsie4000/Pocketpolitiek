@@ -1,0 +1,708 @@
+{
+ "bron": "Open data Tweede Kamer",
+ "bijgewerkt": "2026-12-22",
+ "fracties": [
+  {
+   "kort": "D66",
+   "naam": "Democraten 66",
+   "leden": [
+    {
+     "naam": "Jan Paternotte",
+     "voorzitter": true
+    },
+    {
+     "naam": "Robert van Asten",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mpanzu Bamenga",
+     "voorzitter": false
+    },
+    {
+     "naam": "Fatimazhra Belhirch",
+     "voorzitter": false
+    },
+    {
+     "naam": "Anouschka Biekman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Sarah El Boujdaini",
+     "voorzitter": false
+    },
+    {
+     "naam": "Heera Dijk",
+     "voorzitter": false
+    },
+    {
+     "naam": "Dion Huidekooper",
+     "voorzitter": false
+    },
+    {
+     "naam": "Renilde Huizenga",
+     "voorzitter": false
+    },
+    {
+     "naam": "Michelle Jagtenberg",
+     "voorzitter": false
+    },
+    {
+     "naam": "Felix Klos",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ulaş Köse",
+     "voorzitter": false
+    },
+    {
+     "naam": "Robin van Leijen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mahjoub Mathlouti",
+     "voorzitter": false
+    },
+    {
+     "naam": "Stephan Neijenhuis",
+     "voorzitter": false
+    },
+    {
+     "naam": "Henk-Jan Oosterhuis",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ouafa Oualhadj",
+     "voorzitter": false
+    },
+    {
+     "naam": "Wieke Paulusma",
+     "voorzitter": false
+    },
+    {
+     "naam": "Anne-Marijke Podt",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ilana Rooderkerk",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jan Schoonis",
+     "voorzitter": false
+    },
+    {
+     "naam": "Joost Sneller",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marijke Synhaeve",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marieke Vellinga-Beemsterboer",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marc Vervuurt",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hanneke van der Werf",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "VVD",
+   "naam": "Volkspartij voor Vrijheid en Democratie",
+   "leden": [
+    {
+     "naam": "Ruben Brekelmans",
+     "voorzitter": true
+    },
+    {
+     "naam": "Martin de Beer",
+     "voorzitter": false
+    },
+    {
+     "naam": "Bart Bikkers",
+     "voorzitter": false
+    },
+    {
+     "naam": "Thom van Campen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Wendy van Eijk",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ulysse Ellian",
+     "voorzitter": false
+    },
+    {
+     "naam": "Dieke van Groningen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Peter de Groot",
+     "voorzitter": false
+    },
+    {
+     "naam": "Renate den Hollander",
+     "voorzitter": false
+    },
+    {
+     "naam": "Arend Kisteman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Daan de Kort",
+     "voorzitter": false
+    },
+    {
+     "naam": "Erik van der Maas",
+     "voorzitter": false
+    },
+    {
+     "naam": "Nicole Maes",
+     "voorzitter": false
+    },
+    {
+     "naam": "Claire Martens-America",
+     "voorzitter": false
+    },
+    {
+     "naam": "Wim Meulenkamp",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ingrid Michon-Derkzen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Alisha Müller",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jurgen Nobel",
+     "voorzitter": false
+    },
+    {
+     "naam": "Queeny Rajkowski",
+     "voorzitter": false
+    },
+    {
+     "naam": "Björn Schutz",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ruud Verkuijlen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hilde Wendel",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "PRO",
+   "naam": "Progressief Nederland",
+   "leden": [
+    {
+     "naam": "Jesse Klaver",
+     "voorzitter": true
+    },
+    {
+     "naam": "Fatihya Abdi",
+     "voorzitter": false
+    },
+    {
+     "naam": "Wimar Bolhuis",
+     "voorzitter": false
+    },
+    {
+     "naam": "Laura Bromet",
+     "voorzitter": false
+    },
+    {
+     "naam": "Julian Bushoff",
+     "voorzitter": false
+    },
+    {
+     "naam": "Habtamu de Hoop",
+     "voorzitter": false
+    },
+    {
+     "naam": "Barbara Kathmann",
+     "voorzitter": false
+    },
+    {
+     "naam": "Suzanne Kröger",
+     "voorzitter": false
+    },
+    {
+     "naam": "Tom van der Lee",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mohammed Mohandis",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marjolein Moorman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Songül Mutluer",
+     "voorzitter": false
+    },
+    {
+     "naam": "Sjoukje van Oosterhout",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mariëtte Patijn",
+     "voorzitter": false
+    },
+    {
+     "naam": "Kati Piri",
+     "voorzitter": false
+    },
+    {
+     "naam": "Luc Stultiens",
+     "voorzitter": false
+    },
+    {
+     "naam": "Mikal Tseggai",
+     "voorzitter": false
+    },
+    {
+     "naam": "Lisa Vliegenthart",
+     "voorzitter": false
+    },
+    {
+     "naam": "Lisa Westerveld",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ani Zalinyan",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "PVV",
+   "naam": "Partij voor de Vrijheid",
+   "leden": [
+    {
+     "naam": "Geert Wilders",
+     "voorzitter": true
+    },
+    {
+     "naam": "Maikel Boon",
+     "voorzitter": false
+    },
+    {
+     "naam": "Martin Bosma",
+     "voorzitter": false
+    },
+    {
+     "naam": "Tony van Dijck",
+     "voorzitter": false
+    },
+    {
+     "naam": "Emiel van Dijk",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marjolein Faber",
+     "voorzitter": false
+    },
+    {
+     "naam": "Dion Graus",
+     "voorzitter": false
+    },
+    {
+     "naam": "Chris Jansen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Alexander Kops",
+     "voorzitter": false
+    },
+    {
+     "naam": "Vicky Maeijer",
+     "voorzitter": false
+    },
+    {
+     "naam": "Rachel van Meetelen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jeremy Mooiman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Edgar Mulder",
+     "voorzitter": false
+    },
+    {
+     "naam": "Erwin Prickaertz",
+     "voorzitter": false
+    },
+    {
+     "naam": "Annette Raijer",
+     "voorzitter": false
+    },
+    {
+     "naam": "Raymond de Roon",
+     "voorzitter": false
+    },
+    {
+     "naam": "Sebastiaan Stöteler",
+     "voorzitter": false
+    },
+    {
+     "naam": "Elmar Vlottes",
+     "voorzitter": false
+    },
+    {
+     "naam": "Marina Vondeling",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "CDA",
+   "naam": "Christen-Democratisch Appèl",
+   "leden": [
+    {
+     "naam": "Henri Bontenbal",
+     "voorzitter": true
+    },
+    {
+     "naam": "Elles van Ark",
+     "voorzitter": false
+    },
+    {
+     "naam": "Etkin Armut",
+     "voorzitter": false
+    },
+    {
+     "naam": "Luciënne Boelsma-Hoekstra",
+     "voorzitter": false
+    },
+    {
+     "naam": "Tijs van den Brink",
+     "voorzitter": false
+    },
+    {
+     "naam": "Judith Bühler",
+     "voorzitter": false
+    },
+    {
+     "naam": "Inge van Dijk",
+     "voorzitter": false
+    },
+    {
+     "naam": "Sarath Hamstra",
+     "voorzitter": false
+    },
+    {
+     "naam": "Henk Jumelet",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jan Arie Koorevaar",
+     "voorzitter": false
+    },
+    {
+     "naam": "Harmen Krul",
+     "voorzitter": false
+    },
+    {
+     "naam": "Maes van Lanschot",
+     "voorzitter": false
+    },
+    {
+     "naam": "Joris Lohman",
+     "voorzitter": false
+    },
+    {
+     "naam": "André Poortman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hanneke Steen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jeltje Straatman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Eveline Tijmstra",
+     "voorzitter": false
+    },
+    {
+     "naam": "Jantine Zwinkels",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "JA21",
+   "naam": "JA21",
+   "leden": [
+    {
+     "naam": "Joost Eerdmans",
+     "voorzitter": true
+    },
+    {
+     "naam": "Daniël van den Berg",
+     "voorzitter": false
+    },
+    {
+     "naam": "Diederik Boomsma",
+     "voorzitter": false
+    },
+    {
+     "naam": "Simon Ceulemans",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ranjith Clemminck",
+     "voorzitter": false
+    },
+    {
+     "naam": "Ingrid Coenradie",
+     "voorzitter": false
+    },
+    {
+     "naam": "Maarten Goudzwaard",
+     "voorzitter": false
+    },
+    {
+     "naam": "Michiel Hoogeveen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Annabel Nanninga",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "FVD",
+   "naam": "Forum voor Democratie",
+   "leden": [
+    {
+     "naam": "Lidewij de Vos",
+     "voorzitter": true
+    },
+    {
+     "naam": "Ralf Dekker",
+     "voorzitter": false
+    },
+    {
+     "naam": "Peter van Duijvenvoorde",
+     "voorzitter": false
+    },
+    {
+     "naam": "Pepijn van Houwelingen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Gideon van Meijeren",
+     "voorzitter": false
+    },
+    {
+     "naam": "Tom Russcher",
+     "voorzitter": false
+    },
+    {
+     "naam": "Milan Schenk",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "Groep Markuszower",
+   "naam": "Groep Markuszower",
+   "leden": [
+    {
+     "naam": "Gidi Markuszower",
+     "voorzitter": true
+    },
+    {
+     "naam": "René Claassen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Hidde Heutink",
+     "voorzitter": false
+    },
+    {
+     "naam": "Annelotte Lammers",
+     "voorzitter": false
+    },
+    {
+     "naam": "Nicole Moinat",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "BBB",
+   "naam": "BoerBurgerBeweging",
+   "leden": [
+    {
+     "naam": "Henk Vermeer",
+     "voorzitter": true
+    },
+    {
+     "naam": "Caroline van der Plas",
+     "voorzitter": false
+    },
+    {
+     "naam": "Femke Wiersma",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "ChristenUnie",
+   "naam": "ChristenUnie",
+   "leden": [
+    {
+     "naam": "Mirjam Bikker",
+     "voorzitter": true
+    },
+    {
+     "naam": "Don Ceder",
+     "voorzitter": false
+    },
+    {
+     "naam": "Pieter Grinwis",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "DENK",
+   "naam": "DENK",
+   "leden": [
+    {
+     "naam": "Stephan van Baarle",
+     "voorzitter": true
+    },
+    {
+     "naam": "Ismail el Abassi",
+     "voorzitter": false
+    },
+    {
+     "naam": "Doğukan Ergin",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "Groep Keijzer",
+   "naam": "Groep Keijzer",
+   "leden": [
+    {
+     "naam": "Mona Keijzer",
+     "voorzitter": true
+    },
+    {
+     "naam": "Tamara ten Hove",
+     "voorzitter": false
+    },
+    {
+     "naam": "Shanna Schilder",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "PvdD",
+   "naam": "Partij voor de Dieren",
+   "leden": [
+    {
+     "naam": "Ines Kostić",
+     "voorzitter": true
+    },
+    {
+     "naam": "Debbie Mathijsen",
+     "voorzitter": false
+    },
+    {
+     "naam": "Esther Ouwehand",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "SP",
+   "naam": "Socialistische Partij",
+   "leden": [
+    {
+     "naam": "Jimmy Dijk",
+     "voorzitter": true
+    },
+    {
+     "naam": "Sandra Beckerman",
+     "voorzitter": false
+    },
+    {
+     "naam": "Sarah Dobbe",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "SGP",
+   "naam": "Staatkundig Gereformeerde Partij",
+   "leden": [
+    {
+     "naam": "Chris Stoffer",
+     "voorzitter": true
+    },
+    {
+     "naam": "Diederik van Dijk",
+     "voorzitter": false
+    },
+    {
+     "naam": "André Flach",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "50PLUS",
+   "naam": "50PLUS",
+   "leden": [
+    {
+     "naam": "Jan Struijs",
+     "voorzitter": true
+    },
+    {
+     "naam": "Corrie van Brenk",
+     "voorzitter": false
+    }
+   ]
+  },
+  {
+   "kort": "Volt",
+   "naam": "Volt",
+   "leden": [
+    {
+     "naam": "Laurens Dassen",
+     "voorzitter": true
+    }
+   ]
+  }
+ ]
+}

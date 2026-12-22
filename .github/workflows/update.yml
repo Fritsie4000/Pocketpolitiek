@@ -14,6 +14,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/update_data.py
+      - run: python scripts/zetels.py
+        continue-on-error: true
       - run: python scripts/nieuws.py
       - run: python scripts/debatdirect.py
         continue-on-error: true
