@@ -1548,15 +1548,17 @@ const CONTACT='';
 document.getElementById('c-mail').innerHTML=CONTACT?`<a class="knop on groot" href="mailto:${CONTACT}">Mail ${CONTACT}</a>`:'<b>Ons e-mailadres volgt binnenkort.</b>';
 const TEST=location.pathname.includes('/test'), DATA=TEST?'../data/':'data/';
 if(TEST) document.querySelector('.logo span').insertAdjacentHTML('beforeend',' <small class="testlabel">test</small>');
+// Altijd even vragen of er nieuwere gegevens zijn, anders mengt de browser oud en nieuw.
+const haalData=x=>fetch(DATA+x,{cache:'no-cache'});
 Promise.all([
-  fetch(DATA+'kamer.json').then(r=>r.json()),
-  fetch(DATA+'onderwerpen.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'terugkijken.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'zetels.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'werk.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'eerstekamer.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'profielen.json').then(r=>r.json()).catch(()=>null),
-  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>fetch(DATA+n+'.json').then(r=>r.json()))
+  haalData('kamer.json').then(r=>r.json()),
+  haalData('onderwerpen.json').then(r=>r.json()).catch(()=>null),
+  haalData('terugkijken.json').then(r=>r.json()).catch(()=>null),
+  haalData('zetels.json').then(r=>r.json()).catch(()=>null),
+  haalData('werk.json').then(r=>r.json()).catch(()=>null),
+  haalData('eerstekamer.json').then(r=>r.json()).catch(()=>null),
+  haalData('profielen.json').then(r=>r.json()).catch(()=>null),
+  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>haalData(n+'.json').then(r=>r.json()))
 ]).then(([d,o,tk,zz,wk,ee,pr,ar,mo,br,wa,st,arg])=>{
   archief=ar; moties=mo.stukken; brieven=br.stukken; waarom=wa.wetten; stemmen=st.wetten; argumenten=arg.wetten;
   profielen=pr;
