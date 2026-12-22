@@ -1,4 +1,4 @@
-"""Maakt data/werk.json: wat heeft de Kamer dit parlementaire jaar gedaan?
+"""Maakt data/werk.json: wat heeft de Kamer gedaan sinds het begin van het zomerreces van 2026?
 
 Per aangenomen wetsvoorstel: wanneer ingediend, hoeveel wijzigingsvoorstellen (amendementen)
 Kamerleden deden en hoeveel daarvan zijn aangenomen. Koppeling loopt via het stemmingsbesluit zelf.
@@ -8,7 +8,8 @@ from pathlib import Path
 
 BESTAND = Path(__file__).resolve().parent.parent / "data" / "werk.json"
 API = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
-SINDS = "2026-09-15T00:00:00Z"
+SINDS = "2026-07-02T22:00:00Z"  # begin van het zomerreces 2026
+BEGIN = "2026-07-03"
 DEBAT = "(startswith(Soort,'Plenair debat') or Soort eq 'Commissiedebat' or Soort eq 'Wetgevingsoverleg' or Soort eq 'Notaoverleg')"
 
 
@@ -41,7 +42,7 @@ def tel_amendementen(dossier):
 def main():
     wetten = {}
     for soort in ("Wetgeving", "Initiatiefwetgeving"):
-        rijen = haal("Besluit", filter=f"BesluitSoort eq 'Stemmen - aangenomen' and Verwijderd eq false and Agendapunt/Activiteit/Datum ge {SINDS} and Zaak/any(z: z/Soort eq '{soort}')",
+        rijen = haal("Besluit", filter=f"(BesluitSoort eq 'Stemmen - aangenomen' or BesluitSoort eq 'Stemmen - zonder stemming aannemen') and Verwijderd eq false and Agendapunt/Activiteit/Datum ge {SINDS} and Zaak/any(z: z/Soort eq '{soort}')",
                      expand="Zaak($expand=Kamerstukdossier),Agendapunt($select=Id;$expand=Activiteit($select=Datum))", top="250")["value"]
         for b in rijen:
             act = b["Agendapunt"]["Activiteit"]
@@ -60,7 +61,7 @@ def main():
         print("Geen wetten gevonden, oude data blijft staan")
         return
     debatten = haal("Activiteit", filter=f"Datum ge {SINDS} and Verwijderd eq false and Status eq 'Uitgevoerd' and {DEBAT}", count="true", top="1")["@odata.count"]
-    BESTAND.write_text(json.dumps({"bron": "Open data Tweede Kamer", "bijgewerkt": datetime.date.today().isoformat(), "sinds": SINDS[:10],
+    BESTAND.write_text(json.dumps({"bron": "Open data Tweede Kamer", "bijgewerkt": datetime.date.today().isoformat(), "sinds": BEGIN,
                                    "debatten": debatten, "wetten": lijst}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(lijst), "wetten,", debatten, "debatten")
 

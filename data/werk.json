@@ -1,8 +1,8 @@
 {
  "bron": "Open data Tweede Kamer",
  "bijgewerkt": "2026-12-22",
- "sinds": "2026-09-15",
- "debatten": 285,
+ "sinds": "2026-07-03",
+ "debatten": 343,
  "wetten": [
   {
    "nummer": "2026Z23895",
@@ -35,6 +35,16 @@
    "initiatief": false
   },
   {
+   "nummer": "2026Z03577",
+   "titel": "Wijziging van de Wet op het primair onderwijs, de Wet op de expertisecentra, de Wetvoortgezet onderwijs 2020 en de Wet register onderwijsdeelnemers in verband met dewettelijke borging van diverse verwerkingen van persoonsgegevens in het funderendonderwijs (Wet borging gegevensverwerkingen funderend onderwijs)",
+   "ingediend": "2026-02-20",
+   "aangenomen": "2026-12-17",
+   "dossier": 36903,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
    "nummer": "2025Z05643",
    "titel": "Wijziging van de Wet maatschappelijke ondersteuning 2015 teneinde gemeenten in staat te stellen voor meer voorzieningen een eigen bijdrage van de cliënt te vragen die afhankelijk is van zijn financiële draagkracht (Wet vervanging abonnementstarief Wmo 2015)",
    "ingediend": "2025-03-26",
@@ -61,6 +71,66 @@
    "aangenomen": "2026-12-08",
    "dossier": 36984,
    "wijzigingen_voorgesteld": 26,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z18068",
+   "titel": "Wijziging van de Wet op het financieel toezicht ter implementatie van Richtlijn (EU) 2025/2 met betrekking tot kapitaalvereisten voor verzekeraars (Implementatiewet wijzigingsrichtlijn solvabiliteit II 2027)",
+   "ingediend": "2026-09-07",
+   "aangenomen": "2026-12-03",
+   "dossier": 37007,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z17738",
+   "titel": "Regels over de uitvoering van nucleaire waarborgverdragen in de openbare lichamen Bonaire, Sint Eustatius en Saba (Uitvoeringswet nucleaire waarborgverdragen BES)",
+   "ingediend": "2026-09-02",
+   "aangenomen": "2026-12-03",
+   "dossier": 37005,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z21854",
+   "titel": "Wijziging van de Wet buitenlandse schepen en enkele andere wetten in verband met het creëren van bevoegdheden inzake buitenlandse schepen en schepen zonder nationaliteit gelet op enkele artikelen van het Verdrag van de Verenigde Naties inzake het recht van de zee",
+   "ingediend": "2026-10-09",
+   "aangenomen": "2026-11-26",
+   "dossier": 37038,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z17741",
+   "titel": "Goedkeuring van het op 4 december 2025 te Wenen tot stand gekomen Aanvullend Protocol bij de Overeenkomst tussen het Koninkrijk der Nederlanden en het Internationaal Atoomenergieagentschap inzake de toepassing van waarborgen met betrekking tot de Nederlandse Antillen in verband met het Verdrag inzake de niet-verspreiding van kernwapens en Aanvullend Protocol I bij het Verdrag tot verbod van kernwapens in Latijns-Amerika (Trb. 2026, 21 en Trb. 2026, 94) en de op 4 december 2025 te Wenen tot stand gekomen Briefwisseling houdende een verdrag tussen het Koninkrijk der Nederlanden en het Internationaal Atoomenergieagentschap (IAEA) inzake de wijziging van Protocol I bij de Overeenkomst tussen het Koninkrijk der Nederlanden en het IAEA inzake de toepassing van waarborgen met betrekking tot de Nederlandse Antillen in verband met het Verdrag inzake de niet-verspreiding van kernwapens en Aanvullend Protocol I bij het Verdrag tot verbod van kernwapens in Latijns-Amerika (Trb. 2026, 20 en Trb. 2026, 93)",
+   "ingediend": "2026-09-02",
+   "aangenomen": "2026-11-26",
+   "dossier": 37006,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z17472",
+   "titel": "Wijziging van de Kadasterwet in verband met het verduidelijken van de inschrijvingseisen van registerverklaringen, het regelen van een grondslag voor de geautomatiseerde verwerking van aktes, het regelen van de verplichting voor de bewaarder om voortaan stukken in te schrijven die gesteld zijn in een vreemde of de Friese taal en een aantal andere wijzigingen (Verzamelwijziging Kadasterwet)",
+   "ingediend": "2026-08-31",
+   "aangenomen": "2026-11-26",
+   "dossier": 37000,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z15860",
+   "titel": "Uitvoering van Verordening (EU) 2024/1252 van het Europees Parlement en de Raad van 11 april 2024 tot vaststelling van een kader om een veilige en duurzamevoorziening van kritieke grondstoffen te waarborgen, en tot wijziging van de Verordeningen (EU) nr. 168/2013, (EU) 2018/858, (EU) 2018/1724 en (EU) 2019/1020(Uitvoeringswet verordening kritieke grondstoffen)",
+   "ingediend": "2026-07-06",
+   "aangenomen": "2026-11-26",
+   "dossier": 36989,
+   "wijzigingen_voorgesteld": 0,
    "wijzigingen_aangenomen": 0,
    "initiatief": false
   },
@@ -115,6 +185,16 @@
    "initiatief": false
   },
   {
+   "nummer": "2026Z14225",
+   "titel": "Wijziging van wetten op het terrein van onderwijs, cultuur en wetenschap in verband met het repareren van wetstechnische en redactionele vergissingen en verschrijvingen (Reparatiewet OCW 20##)",
+   "ingediend": "2026-06-23",
+   "aangenomen": "2026-11-12",
+   "dossier": 36967,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
    "nummer": "2025Z18751",
    "titel": "Goedkeuring van het op 23 mei 2024 te Abidjan tot stand gekomen Verdrag inzake luchtdiensten tussen het Koninkrijk der Nederlanden en de Republiek Ivoorkust, met Bijlage (Trb. 2024, 68)",
    "ingediend": "2025-10-06",
@@ -161,6 +241,26 @@
    "aangenomen": "2026-10-27",
    "dossier": 36585,
    "wijzigingen_voorgesteld": 1,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z13170",
+   "titel": "Wijziging van de Wet op het financieel toezicht, de Faillissementswet en de Bankwet 1998 in verband met de implementatie van de richtlijn herstel en afwikkeling van verzekeraars (Implementatiewet herstel en afwikkeling verzekeraars)",
+   "ingediend": "2026-06-16",
+   "aangenomen": "2026-10-15",
+   "dossier": 36964,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z03982",
+   "titel": "Wijziging van de Boeken 6 en 7 van het Burgerlijk Wetboek en de Overgangswet nieuw Burgerlijk Wetboek ter implementatie van Richtlijn (EU) 2024/2853 van het Europees Parlement en de Raad van 23 oktober 2024 inzake aansprakelijkheid voor gebrekkige producten en tot intrekking van Richtlijn 85/374/EEG van de Raad (Implementatiewet richtlijn herziening productaansprakelijkheid)",
+   "ingediend": "2026-03-02",
+   "aangenomen": "2026-10-15",
+   "dossier": 36906,
+   "wijzigingen_voorgesteld": 0,
    "wijzigingen_aangenomen": 0,
    "initiatief": false
   },
@@ -265,6 +365,16 @@
    "initiatief": false
   },
   {
+   "nummer": "2012Z12697",
+   "titel": "Goedkeuring van enkele ministeriële regelingen tot aanpassing van wetten van Nederlands-Antilliaanse oorsprong voor de openbare lichamen Bonaire, Sint Eustatius en Saba (Tweede goedkeurings- en reparatiewet BES)",
+   "ingediend": "2012-06-22",
+   "aangenomen": "2026-09-24",
+   "dossier": 33315,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
    "nummer": "2026Z03557",
    "titel": "Wijziging van de Visserijwet 1963 in verband met de implementatie van Verordening (EU) 2023/2842 over visserijcontrole met betrekking tot de maximaal op te leggen bestuurlijke boete",
    "ingediend": "2026-02-20",
@@ -323,6 +433,76 @@
    "wijzigingen_voorgesteld": 6,
    "wijzigingen_aangenomen": 3,
    "initiatief": true
+  },
+  {
+   "nummer": "2026Z09170",
+   "titel": "Wijziging van enkele belastingwetten en enige andere wetten die betrekking hebben op de BES eilanden (Fiscale verzamelwet BES eilanden 2027)",
+   "ingediend": "2026-04-29",
+   "aangenomen": "2026-09-17",
+   "dossier": 36939,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z09142",
+   "titel": "Wijziging van de Wegenverkeerswet 1994 in verband met de structurele invoering van de mogelijkheid van digitale aanvraag van rijbewijzen (Wet digitale aanvraag rijbewijzen)",
+   "ingediend": "2026-04-29",
+   "aangenomen": "2026-09-17",
+   "dossier": 36937,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z08569",
+   "titel": "Wijziging van de Algemene wet inkomensafhankelijke regelingen en enkele andere wetten met het oog op het vereenvoudigen van het partnerbegrip voor toeslagen (Wet vereenvoudiging partnerbegrip toeslagen)",
+   "ingediend": "2026-04-21",
+   "aangenomen": "2026-09-17",
+   "dossier": 36932,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z06324",
+   "titel": "Wijziging van de Wet op de omzetbelasting 1968 in verband met een aanpassing van de bijzondere regelingen voor ondernemers die diensten verrichten voor andere dan ondernemers, of goederen op afstand verkopen, of bepaalde goederen binnenlands leveren (Wet implementatie Richtlijn btw in het digitale tijdperk – enkele btw-registratie)",
+   "ingediend": "2026-03-26",
+   "aangenomen": "2026-09-17",
+   "dossier": 36920,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z10816",
+   "titel": "Goedkeuring van het op 9 september 1998 te Farnborough tot stand gekomen Verdrag tussen de Regering van het Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland, de Regering van de Franse Republiek, de Regering van de Bondsrepubliek Duitsland en de Regering van de Italiaanse Republiek tot oprichting van een Gezamenlijke Organisatie voor Samenwerking op Defensie-materieelgebied (Organisation Conjointe de Coopération en matière d’Armement) OCCAR (Trb. 1999, 174 en Trb. 2024, 109) en het op 24 september 2004 te Parijs tot stand gekomen OCCAR-Beveiligingsverdrag tussen de Regering van de Franse Republiek, de Regering van de Bondsrepubliek Duitsland, de Regering van het Koninkrijk België, de Regering van de Italiaanse Republiek en de Regering van het Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland, zoals gewijzigd door het op 13 november 2025 te Parijs tot stand gekomen Verdrag tussen de Regering van de Franse Republiek, de Regering van de Bondsrepubliek Duitsland, de Regering van het Koninkrijk België, de Regering van de Italiaanse Republiek, de Regering van het Koninkrijk Spanje en de Regering van het Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland tot wijziging van het OCCAR-Beveiligingsverdrag (Trb. 2024, 31 en Trb. 2025, 95)",
+   "ingediend": "2026-05-26",
+   "aangenomen": "2026-09-10",
+   "dossier": 36952,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z22654",
+   "titel": "Uitvoering van Verordening (EU) 2024/2847 van het Europees Parlement en de Raad van 23 oktober 2024 betreffende horizontale cyberbeveiligingsvereisten voor producten met digitale elementen en tot wijziging van Verordeningen (EU) nr. 168/2013 en (EU) 2019/1020 en Richtlijn (EU) 2020/1828 (Uitvoeringswet verordening cyberweerbaarheid)",
+   "ingediend": "2025-12-22",
+   "aangenomen": "2026-09-10",
+   "dossier": 36875,
+   "wijzigingen_voorgesteld": 3,
+   "wijzigingen_aangenomen": 3,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z00285",
+   "titel": "Wijziging van de Wet milieubeheer en enkele andere wetten ter uitvoering van Verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen, ter gedeeltelijke implementatie van een daaraan gerelateerde richtlijn, ter aanvullende implementatie van Richtlijn (EU) 2018/851 van het Europees Parlement en de Raad van 30 mei 2018 tot wijziging van Richtlijn 2008/98/EG betreffende afvalstoffen en in verband met het opnemen van een grondslag voor de uitvoering van Verordening (EU) 2023/1542 van het Europees Parlement en de Raad van 12 juli 2023 inzake batterijen en afgedankte batterijen (Wet uitvoering EU-verordening overbrenging van afvalstoffen en implementatie enkele andere EU-rechtshandelingen)",
+   "ingediend": "2026-01-12",
+   "aangenomen": "2026-09-03",
+   "dossier": 36880,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
   }
  ]
 }

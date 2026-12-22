@@ -21,3 +21,9 @@ wijzigingen staat in Git.
 - Je verlaat de site nooit ongemerkt: elke link naar buiten heeft een pijltje, noemt de bestemming en opent een nieuw tabblad. Video's openen eerst op onze eigen site.
 - Argumenten voor en tegen: per wet evenveel aan beide kanten, uit de officiële debatverslagen, met partij erbij.
 - Stem mee: argumenten eerst zonder partijnaam. Geen stemadvies, geen score per partij, de keuze wordt niet bewaard.
+
+## 23 december 2026
+- Alles vanaf 3 juli 2026, het begin van het zomerreces. Ook wetten die zonder stemming zijn aangenomen (hamerstukken) tellen mee.
+- De homepage is gelaagd: eerst een zin over de week, dan een verhaal, dan hoogtepunten. Cijfers staan uitgeklapt eronder.
+- Zoeken gaat door de volledige tekst van moties, Kamerbrieven en toelichtingen bij wetten. Het zoekregister staat in kleine stukjes op de site, zonder betaalde dienst.
+- We zeggen coalitie als het om zetels gaat, en kabinet als het om ministers en staatssecretarissen gaat.

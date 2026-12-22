@@ -129,16 +129,16 @@ def haal_debatten():
 
 
 BESLUIT = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Besluit"
-# Parlementair jaar: begint op Prinsjesdag (derde dinsdag van september 2026).
-PARLEMENTAIR_JAAR_START = "2026-09-15T00:00:00Z"
+# Begin van het zomerreces 2026: 3 juli, Nederlandse tijd.
+BEGIN = "2026-07-02T22:00:00Z"
 
 
 def haal_besluiten(soort):
-    """Alle stemmingsbesluiten (aangenomen of verworpen) van het lopende parlementaire jaar."""
+    """Alle stemmingsbesluiten (aangenomen of verworpen) sinds BEGIN."""
     rijen, skip = [], 0
     while True:
         params = {
-            "$filter": f"BesluitSoort eq '{soort}' and Agendapunt/Activiteit/Datum ge {PARLEMENTAIR_JAAR_START} and Verwijderd eq false",
+            "$filter": f"BesluitSoort eq '{soort}' and Agendapunt/Activiteit/Datum ge {BEGIN} and Verwijderd eq false",
             "$orderby": "Id",
             "$top": "250",
             "$skip": str(skip),
@@ -166,10 +166,10 @@ def resultaten():
     Een agendapunt telt als verworpen alleen als er géén aangenomen besluit bij hoort.
     Anders gaat het om een verworpen amendement of motie binnen een voorstel dat wel is aangenomen.
     """
-    uit = {"sinds": PARLEMENTAIR_JAAR_START[:10]}
-    aangenomen_ids = set()
-    for sleutel, soort in (("aangenomen", "Stemmen - aangenomen"), ("verworpen", "Stemmen - verworpen")):
-        wetten, begrotingen, moties = {}, {}, set()
+    uit = {"sinds": "2026-07-03"}
+    aangenomen_ids, verzameld = set(), {}
+    for sleutel, soort in (("aangenomen", "Stemmen - aangenomen"), ("aangenomen", "Stemmen - zonder stemming aannemen"), ("verworpen", "Stemmen - verworpen")):
+        wetten, begrotingen, moties = verzameld.setdefault(sleutel, ({}, {}, set()))
         for b in haal_besluiten(soort):
             ap = b.get("Agendapunt") or {}
             act = ap.get("Activiteit") or {}

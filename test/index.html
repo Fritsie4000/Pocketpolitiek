@@ -566,6 +566,17 @@ button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
   .mini{display:block;height:17px;line-height:17px;padding:0 3px;border-radius:3px;font-size:11px;font-weight:600;letter-spacing:-.02em;text-align:left;white-space:nowrap;overflow:hidden;background:color-mix(in srgb,var(--k) 24%,var(--bg));box-shadow:inset 2px 0 0 var(--k);padding-left:5px}
   .cel .plus{font-size:11px;font-weight:600;color:var(--muted);line-height:15px}
 }
+.zonder{margin:0;padding:0 0 14px;font-size:14px;color:var(--muted)}
+.week-zin{margin:20px 0 0;font-size:clamp(19px,1.7vw,23px);line-height:1.45;letter-spacing:-.012em;color:var(--txt);max-width:760px;text-wrap:pretty}.tekstlink{border:0;background:none;padding:0;font:inherit;letter-spacing:inherit;color:var(--accent);cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.tekstlink:hover{text-decoration-thickness:2px}
+.week-lagen{margin-top:28px}.week-lagen .week-top{width:100%;flex-direction:row;align-items:center;gap:36px;padding:36px}.week-lagen .week-top .hoes{width:176px}.week-lagen .week-top>span:last-child{margin:0;max-width:680px}.week-lagen .week-top>span>b{font-size:clamp(25px,2.7vw,36px)}.week-u{font-size:17px}.week-lees{display:block;margin-top:16px;font-size:15px;font-weight:600;color:var(--accent)}
+.week-lagen .feiten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:14px}.week-lagen .feiten li{border-top:0;border-bottom:1px solid var(--line)}
+.week-hoe .telregel{margin:10px 0 26px}.week-hoe h3{font-size:16px;margin:0 0 6px}
+.gedaan-sub{margin:-16px 0 18px;color:var(--muted);font-size:15px}.gedaan-zin{margin:0 0 12px;font-size:18px;line-height:1.5;text-wrap:pretty}
+@media (max-width:900px){.week-lagen .week-top{flex-direction:column;align-items:flex-start;gap:20px;padding:22px}.week-lagen .week-top .hoes{width:96px}.week-lagen .feiten{grid-template-columns:minmax(0,1fr)}.week-zin{margin-top:16px}}
+/* rustig binnenkomen bij het scrollen */
+@media (prefers-reduced-motion:no-preference){.nog-niet{opacity:0;transform:translateY(18px)}.komt{transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1)}}
+.m-vraag{margin:0;padding:2px 0 2px 16px;border-left:3px solid var(--accent);font-size:16px;line-height:1.55;overflow-wrap:break-word}.m-heel{margin:16px 0 0}.m-heel p{margin:0 0 10px}
+.zoekt{color:var(--muted)}
 .laden{padding:12vh 0;font-size:18px;color:var(--muted)}
 @media (max-width:800px){
   #detail{inset:auto 0 0 0;width:100%;height:auto;min-height:60dvh;max-height:90dvh;border-radius:20px 20px 0 0;transform:translateY(100%);box-shadow:none}
@@ -632,7 +643,7 @@ button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
   <div class="zetels">
     <div class="z-boog"><svg id="z-svg" viewBox="0 0 400 214" role="img" aria-labelledby="z-stand"></svg>
       <div class="z-midden"><strong id="z-tel"></strong><span id="z-stand" aria-live="polite"></span></div>
-      <div class="z-knoppen"><button class="knop" data-zet="coalitie">Kabinet</button><button class="knop" data-zet="leeg">Wis alles</button></div>
+      <div class="z-knoppen"><button class="knop" data-zet="coalitie">Coalitie</button><button class="knop" data-zet="leeg">Wis alles</button></div>
     </div>
     <div><h2>Zoek een meerderheid</h2><p class="z-uitleg" id="z-uitleg"></p><div class="z-chips" id="z-chips"></div></div>
   </div>
@@ -708,10 +719,9 @@ button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 
 <div id="uitleg" class="paneel" style="display:none">
   <div class="over" id="over"><div><h1>Den Haag in je broekzak</h1>
-  <p>Pocketpolitiek is een AI-tool die ons helpt de politiek te blijven begrijpen. Op basis van openbare data van ons parlement kan Jan en alleman laagdrempelig volgen wat er in Den Haag gebeurt.</p>
   <p>Je huur, je zorg, de school om de hoek: Den Haag beslist erover mee. Maar wie heeft er na een volle dag nog tijd om dat allemaal te volgen?</p>
   <p>Daarom maken wij het klein genoeg voor je broekzak. In een paar minuten weet je wat er speelt, in gewone taal. In de trein, op de bank of in de rij bij de supermarkt.</p>
-  <p>Pocketpolitiek is niet-commercieel en geen website van de overheid.</p>
+  <p>We werken met de openbare gegevens van het parlement. AI helpt om die in gewone taal uit te leggen. Pocketpolitiek is niet-commercieel en geen website van de overheid.</p>
   </div><div class="muur" id="u-muur"></div></div>
   <section id="waaromwij" class="v-wij"><h2>Dit vind je hier</h2>
     <ul class="v-lijst"><li><b>Heldere uitleg</b><span>In gewone taal lees je wat een wet doet en waarom die er komt.</span></li><li><b>In jouw tempo</b><span>Kies je onderwerpen en zie in een paar minuten wat daar speelt.</span></li><li><b>Besluiten die blijven</b><span>We laten zien wat het land echt verandert, ook op de lange termijn.</span></li><li><b>Het werk van beide Kamers</b><span>Volg een wet van plan tot stemming, en zie welke partijen voor en tegen waren.</span></li><li><b>Altijd na te lezen</b><span>Elk stuk linkt naar de officiële bron. Waar AI schrijft, staat dat erbij.</span></li></ul>
@@ -738,6 +748,7 @@ button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
     <h3 id="d-titel" tabindex="-1"></h3>
     <p id="d-uitleg" class="d-kern"></p>
     <section id="d-video"></section>
+    <section id="d-tekst"></section>
     <section id="d-verband"></section>
     <section id="d-waarom" class="d-waarom"></section>
     <section id="d-kanten"></section>
@@ -956,7 +967,23 @@ function score(i){ const q=maakVraag(oZoek); if(!q.w.length) return 0;
   if(alle(q.w,t)) return 20;
   if(q.ookw){ if(alle(q.ookw,i.zt)) return 10; if(alle(q.ookw,t)) return 6; }
   if(q.midden&&alle(q.midden,t)) return 3;
+  if(i.type==='motie'&&motieTekst){ if(i.zm===undefined) i.zm=plat(motieTekst[i.nummer]); if(i.zm&&(alle(q.w,t+' '+i.zm)||q.ookw&&alle(q.ookw,t+' '+i.zm))) return 2; }
+  if(treffers[q.p]&&treffers[q.p].has(i.nummer)) return 2;
   return 0; }
+// De volledige tekst van alle moties is groot en wordt pas opgehaald als je zoekt of een motie opent.
+let motieTekst=null, motieHaal=null;
+function laadMoties(){ if(!motieHaal) motieHaal=haalData('motieteksten.json').then(r=>r.json()).then(x=>{ motieTekst=x; },()=>{ motieHaal=null; }); return motieHaal; }
+// Kamerstukken: een zoekregister in kleine stukjes, per maand en per beginletter. We halen alleen de letters op die je zoekt.
+const treffers={}, stukje={}; let register=null, regHaal=null;
+const haalStukje=pad=>stukje[pad]||(stukje[pad]=haalData('zoek/'+pad+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})));
+async function zoekTeksten(q){ if(treffers[q.p]) return false; const basis=q.woorden.filter(w=>w.length>2); if(!basis.length||basis.length<q.woorden.length&&!basis.some(w=>w.length>3)) return false;
+  if(!register){ if(!regHaal) regHaal=haalStukje('register').then(r=>{ register=r; }); await regHaal; }
+  const groep=basis.map(w=>[w,...(OOK.find(x=>x[0]===w)||[]).slice(1).map(plat).filter(x=>!x.includes(' ')&&x.length>2)]), set=new Set();
+  await Promise.all(Object.entries(register).map(async ([maand,lijst])=>{ let over=null;
+    for(const g of groep){ const nu=new Set(); for(const w of g){ const d=await haalStukje(maand+'/'+w[0]), begin=w.length<4||/^\d+$/.test(w)?null:stam(w); const voeg=x=>{ let n=0; for(const y of x.split('.')){ n+=parseInt(y,36); nu.add(n); } }; if(begin===null){ if(d[w]) voeg(d[w]); } else for(const k in d) if(k.startsWith(begin)) voeg(d[k]); }
+      over=over?new Set([...over].filter(n=>nu.has(n))):nu; if(!over.size) return; }
+    over.forEach(n=>set.add(lijst[n])); }));
+  treffers[q.p]=set; return set.size>0; }
 // Niets gevonden? Dan eerst kijken of het een typefout is, en anders wat er het dichtst bij komt.
 let woordTel=null;
 function afstand(a,b,max){ if(Math.abs(a.length-b.length)>max) return 9; let v=[], w=Array.from({length:b.length+1},(_,i)=>i), vv; for(let i=1;i<=a.length;i++){ vv=v; v=w; w=[i]; let laag=i; for(let j=1;j<=b.length;j++){ let x=Math.min(v[j]+1,w[j-1]+1,v[j-1]+(a[i-1]===b[j-1]?0:1)); if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) x=Math.min(x,vv[j-2]+1); w[j]=x; if(x<laag) laag=x; } if(laag>max) return 9; } return w[b.length]; }
@@ -968,7 +995,7 @@ function verbeter(w){ if(w.length<5||/\d/.test(w)) return w; if(!woordTel){ woor
 // "vuurwerkverbod" staat nergens, "vuurwerk" wel: neem het langste begin dat wel bestaat.
 function begin(w){ let b=''; for(const x of woordTel?woordTel.keys():[]) if(x.length>4&&x.length>b.length&&w.startsWith(x)&&w.length>x.length+2) b=x; return b; }
 function zoekStukken(){ const vind=()=>[...aangenomen,...items].map(i=>[score(i),i]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||b[1].key.localeCompare(a[1].key)).map(x=>x[1]);
-  maakVraag(oZoek); let h=vind(); if(h.length||mensen(oZoek).length||oZoek.trim().length<3) return h;
+  vraag={ruw:null}; maakVraag(oZoek); let h=vind(); if(h.length||mensen(oZoek).length||oZoek.trim().length<3) return h;
   const w=vraag.woorden, beter=w.map(verbeter), anders=(q,extra)=>{ vraag={ruw:null}; vraag={...maakVraag(q),...extra,ruw:oZoek}; return vind(); };
   if(beter.join(' ')!==w.join(' ')){ h=anders(beter.join(' '),{typ:beter.join(' ')}); if(h.length||mensen(oZoek).length) return h; }
   if(beter.length>1){ let top=[], naam=''; const delen=beter.length>2?beter.map((_,n)=>beter.filter((_,m)=>m!==n)):[]; for(const d of [...delen,...beter.map(x=>[x])]){ const l=anders(d.join(' '),{}); if(l.length&&(!top.length||(d.length===naam.split(' ').length&&l.length<top.length))){ top=l; naam=d.join(' '); } else if(top.length&&d.length<naam.split(' ').length) break; } if(top.length) return anders(naam,{deel:naam}); }
@@ -985,7 +1012,7 @@ const minHoes=m=>{const x=MIN_ICOON[m]; return Array.isArray(x)?hoes('overig',m,
 // Lange lijsten: eerst een paar, dan stap voor stap meer, en altijd weer terug.
 const LIJST={};
 const uit=i=>i.uitslag?`<em class="uit ${i.uitslag}">${hoofd(i.uitslag)}</em>`:'';
-function stuk(i){ const sub=[i.type==='motie'?onder(i):datumNl(i.key), i.type==='brief'||i.soort==='begroting'?'':i.type==='debat'?i.label:'', i.aantal?(i.aantal===1?'1 motie':i.aantal+' moties'):''].filter(Boolean).join(' · ');
+function stuk(i){ const sub=[i.type==='motie'?onder(i):datumNl(i.key), i.type==='brief'||i.soort==='begroting'?'':i.type==='debat'?i.label:'', i.aantal?(i.aantal===1?'1 motie':i.aantal+' moties'):'',oZoek&&score(i)===2?'gevonden in de tekst':''].filter(Boolean).join(' · ');
   return `<button class="stuk" ${i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${i.nr}"`}><span><b>${oZoek?merk(nette(i)):esc(nette(i))}</b><small>${esc(sub)}</small></span>${uit(i)}</button>`; }
 function lijstHtml(id){ const L=LIJST[id], l=L.filter?L.l.filter(i=>i.uitslag===L.filter):L.l, deelL=l.slice(0,L.n), f=L.vorm==='plaat', teken1=f?plaat:L.vorm==='wet'?wetrij:stuk;
   const knoppen=L.keuze?`<div class="k-chips keuze">${[['','Alle'],['aangenomen','Aangenomen'],['verworpen','Verworpen']].map(([k,t])=>`<button class="knop${L.filter===k?' on':''}" aria-pressed="${L.filter===k}" data-lfilter="${id}" data-w="${k}">${t} <i>${k?L.l.filter(i=>i.uitslag===k).length:L.l.length}</i></button>`).join('')}</div>`:'';
@@ -996,7 +1023,7 @@ function overzicht(past,terug){ // zelfde opbouw voor elk onderwerp en elk minis
   const nu=sleutel(vandaag), it=items.filter(past), nieuwst=(a,b)=>b.key.localeCompare(a.key), best=aangenomen.filter(past), van=t=>it.filter(i=>i.type===t).sort(nieuwst);
   const wet=van('wet'), voorstel=wet.filter(i=>i.soort!=='begroting'), geld=wet.filter(i=>i.soort==='begroting'), deb=van('debat'), kom=deb.filter(i=>i.key>=nu).reverse(), was=deb.filter(i=>i.key<nu), mot=van('motie'), brf=van('brief'), ja=mot.filter(i=>i.uitslag==='aangenomen').length;
   const tel=[[best.length,'wet door de Tweede Kamer','wetten door de Tweede Kamer'],[voorstel.length,'voorstel in behandeling','voorstellen in behandeling'],[ja,'motie aangenomen','moties aangenomen'],[kom.length,'debat gepland','debatten gepland']].filter(x=>x[0]);
-  return (tel.length?`<ul class="telregel">${tel.map(x=>`<li><b>${x[0]}</b>${x[0]===1?x[1]:x[2]}</li>`).join('')}</ul>`:'<p class="o-leeg">Hier ligt sinds september niets voor.</p>')+
+  return (tel.length?`<ul class="telregel">${tel.map(x=>`<li><b>${x[0]}</b>${x[0]===1?x[1]:x[2]}</li>`).join('')}</ul>`:'<p class="o-leeg">Hier ligt sinds juli niets voor.</p>')+
     vouw('Besloten door de Tweede Kamer',best.length,true,lijst('best',best,'wet'))+
     vouw('Nu in behandeling',voorstel.length,true,lijst('voorstel',voorstel,'plaat'))+
     vouw('Binnenkort in debat',kom.length,true,lijst('kom',kom,'plaat'))+
@@ -1005,7 +1032,7 @@ function overzicht(past,terug){ // zelfde opbouw voor elk onderwerp en elk minis
     vouw('Brieven van het kabinet',brf.length,false,lijst('brf',brf))+
     vouw('Eerdere debatten',was.length,false,lijst('was',was))+
     vouw('Terugkijken',terug.length,false,lijst('terug',terug,'plaat')); }
-const BRON=()=>`Alle stukken sinds 1 september 2026 uit de open data van de Tweede Kamer, bijgewerkt op ${datumNl(archief.bijgewerkt)}. De indeling gaat automatisch, een stuk kan bij meer onderwerpen staan. Titels van wetten zijn door AI geschreven en nog niet door een mens nagelezen.`;
+const BRON=()=>`Alle stukken sinds 3 juli 2026 uit de open data van de Tweede Kamer, bijgewerkt op ${datumNl(archief.bijgewerkt)}. De indeling gaat automatisch, een stuk kan bij meer onderwerpen staan. Titels van wetten zijn door AI geschreven en nog niet door een mens nagelezen.`;
 function tekenMinisterie(){
   const inhoud=document.getElementById('o-inhoud'); document.getElementById('o-toel').textContent=BRON();
   if(oZoek){ zoekPagina(inhoud); return; }
@@ -1018,10 +1045,12 @@ function tekenMinisterie(){
   inhoud.innerHTML=`<div class="topic-kop"><span class="hoes">${minHoes(mKeuze)}</span><h1 style="margin:0">${esc(mKeuze)}</h1></div>`+overzicht(i=>i.min===mKeuze,terugItems.filter(i=>i.min===mKeuze));
 }
 function zoekPagina(inhoud){
-  const h=zoekStukken(), q=maakVraag(oZoek), wie=mensen(oZoek), g=t=>h.filter(i=>i.type===t), n=h.length+wie.length;
+  const h=zoekStukken(), q=maakVraag(oZoek), wie=mensen(oZoek), eigen={...(()=>{ const v=vraag; vraag={ruw:null}; const e=maakVraag(oZoek); vraag=v; return e; })()}, bezig0=oZoek.trim().length>2&&(!motieTekst||!treffers[eigen.p]||!treffers[q.p]);
+  if(bezig0){ const v=oZoek; Promise.all([laadMoties(),zoekTeksten(eigen),zoekTeksten(q)]).then(([,a,b])=>{ treffers[eigen.p]=treffers[eigen.p]||new Set(); treffers[q.p]=treffers[q.p]||new Set(); if(oZoek===v&&tab==='onderwerpen'){ const y=scrollY, op=[...inhoud.querySelectorAll('details')].map(d=>d.open); zoekPagina(inhoud); scrollTo(0,y); } }); }
+  const g=t=>h.filter(i=>i.type===t), n=h.length+wie.length;
   const past=naam=>{ const t=plat(naam); return q.p.length>2&&(q.w.every(r=>r.test(t))); }, naar=[...onderwerpen.onderwerpen.filter(o=>o.id!=='overig'&&past(o.naam)).map(o=>`<button class="knop" data-topic="${o.id}">Onderwerp: ${esc(o.naam)}</button>`),...Object.keys(MIN_ICOON).filter(past).map(m=>`<button class="knop" data-mkeuze="${esc(m)}">Ministerie: ${esc(m)}</button>`)];
   inhoud.innerHTML='<h1>Zoekresultaten</h1>'+
-    (n?`<p class="sub" role="status">${n===1?'1 resultaat':n.toLocaleString('nl-NL')+' resultaten'} voor “${esc(q.typ||q.deel||oZoek)}”${q.typ?`. “${esc(oZoek)}” komt niet voor`:q.deel?`. Er is geen stuk over precies “${esc(oZoek)}”`:''}${q.ook?`. Ook gezocht op “${esc(q.ook)}”`:''}. De beste treffers staan bovenaan.</p>`:`<p class="sub" role="status">Niets gevonden voor “${esc(oZoek)}”.</p><p class="sub">Alle woorden moeten in een stuk voorkomen. Probeer er een minder. We doorzoeken alle stukken vanaf september 2026 en de namen van alle Kamerleden. Of kies een onderwerp:</p><div class="muur zoekmuur">${muur()}</div>`)+
+    (n?`<p class="sub" role="status">${n===1?'1 resultaat':n.toLocaleString('nl-NL')+' resultaten'} voor “${esc(q.typ||q.deel||oZoek)}”${q.typ?`. “${esc(oZoek)}” komt niet voor`:q.deel?`. Er is geen stuk over precies “${esc(oZoek)}”`:''}${q.ook?`. Ook gezocht op “${esc(q.ook)}”`:''}. De beste treffers staan bovenaan.${bezig0?' <span class="zoekt">We kijken ook in de teksten…</span>':''}</p>`:bezig0?`<p class="sub" role="status">We zoeken in alle teksten…</p>`:`<p class="sub" role="status">Niets gevonden voor “${esc(oZoek)}”.</p><p class="sub">Alle woorden moeten in een stuk voorkomen. Probeer er een minder. We doorzoeken alle wetten, moties en Kamerbrieven vanaf 3 juli 2026, ook de volledige tekst, en de namen van alle Kamerleden. Of kies een onderwerp:</p><div class="muur zoekmuur">${muur()}</div>`)+
     (naar.length?`<div class="k-chips zoeknaar">${naar.join('')}</div>`:'')+
     (wie.length?vouw('Mensen',wie.length,true,`<ul class="z-namen zoek-namen">${wie.map(x=>`<li>${x.link?`<a href="${x.link}" target="_blank" rel="noopener">${esc(x.naam)}</a>`:esc(x.naam)}<small>${esc(x.sub)}</small></li>`).join('')}</ul>`):'')+
     vouw('Wetten en begrotingen',g('wet').length,true,lijst('zw',g('wet')))+vouw('Debatten',g('debat').length,true,lijst('zd',g('debat')))+vouw('Moties',g('motie').length,true,lijst('zm',g('motie'),'',true))+vouw('Brieven van het kabinet',g('brief').length,true,lijst('zb',g('brief')));
@@ -1079,7 +1108,7 @@ const ICONEN=[
 ['scales',/jeugdbescherming|rechtsbescherming|arbitrage|strafhof/,'#17a3d6','#e4f8ff'],
 ['copyright',/auteursrecht|rechtenbeheer/,'#6b3fe0','#e6dcff'],
 ['cigarette-slash',/tabak|rookverbod/,'#d92d4b','#ffd9df'],
-['police-car',/openbare orde|politie|criminaliteit|veiligheid en justitie/,'#2f55ff','#dbe4ff'],
+['police-car',/openbare orde|politie(?!k)|criminaliteit|veiligheid en justitie/,'#2f55ff','#dbe4ff'],
 ['boat',/haven|maritiem|scheepvaart/,'#17a3d6','#e4f8ff'],
 ['dna',/soho|lichaamsmateriaal|stamcel|donor/,'#0f9d84','#d6fff4'],
 ['users-three',/gezinsuitkering|kinderbijslag|vrouwen/,'#ffd9b0','#6b2f0a'],
@@ -1152,7 +1181,7 @@ function weg(w){
   const link=e.link?`<a class="ek-knop" href="${e.link}" target="_blank" rel="noopener">Bekijk bij de Eerste Kamer</a>`:'';
   const s=[[1,'Ingediend bij de Tweede Kamer',datumNl(w.ingediend)],
     [1,'Tweede Kamer past aan',w.wijzigingen_voorgesteld?`${w.wijzigingen_voorgesteld} ${w.wijzigingen_voorgesteld===1?'wijziging':'wijzigingen'} voorgesteld, ${w.wijzigingen_aangenomen} aangenomen`:'Geen wijzigingen voorgesteld'],
-    [1,'Tweede Kamer stemt voor',datumNl(w.aangenomen)],
+    [1,(stemmen[w.dossier]||{}).z?'Tweede Kamer neemt aan zonder stemming':'Tweede Kamer stemt voor',datumNl(w.aangenomen)],
     ja?[1,'Eerste Kamer stemt voor',datumNl(e.datum)]:nee?[2,'Eerste Kamer stemt tegen',datumNl(e.datum)+'. Het voorstel gaat niet door.']:[0,'Nu bij de Eerste Kamer',e.volgende||'Nog geen datum bekend'],
     ...(nee?[]:[[0,'De wet gaat in',ja?(e.ingang||'De regering bepaalt de datum'):'Pas als ook de Eerste Kamer akkoord is']])];
   return `<ol class="weg">${s.map(x=>`<li class="${x[0]===1?'klaar':x[0]===2?'nee':''}"><b>${x[1]}</b><span>${x[2]}</span></li>`).join('')}</ol>${link}`;
@@ -1199,17 +1228,23 @@ function weekHtml(){
   const W=wekenMetDebat(); if(!W.length) return ''; if(!W.includes(weekStart)) weekStart=W[W.length-1];
   const n=W.indexOf(weekStart), eind=sleutel(plus(dag(weekStart),6)), nu=sleutel(vandaag), in7=k=>k>=weekStart&&k<=eind&&k<=nu, som=o=>Object.values(o).reduce((a,b)=>a+b,0), max=(l,f)=>l.slice().sort((a,b)=>f(b)-f(a))[0];
   const wet=aangenomen.filter(i=>in7(i.key)), eerste=aangenomen.filter(i=>beide(i)&&ekVan(i).datum&&in7(ekVan(i).datum)), deb=items.filter(i=>i.type==='debat'&&in7(i.key)), mot=items.filter(i=>i.type==='motie'&&in7(i.key)), nieuw=items.filter(i=>i.type==='wet'&&i.soort==='wet'&&in7(i.key)), kijk=terugItems.filter(i=>in7(i.key)), ja=mot.filter(i=>i.uitslag==='aangenomen').length;
-  const kop=max(wet,i=>i.w.wijzigingen_voorgesteld)||max(eerste,i=>i.w.wijzigingen_voorgesteld)||max(nieuw,i=>+i.key.replace(/-/g,'')), stand=i=>{const x=stemmen[i.k]; return x?[som(x.voor),som(x.tegen)]:null;};
+  const kop=max(wet,i=>i.w.wijzigingen_voorgesteld)||max(eerste,i=>i.w.wijzigingen_voorgesteld)||max(nieuw,i=>+i.key.replace(/-/g,'')), stand=i=>{const x=stemmen[i.k]; return x&&!x.z?[som(x.voor),som(x.tegen)]:null;};
   const krap=wet.concat(eerste).filter(i=>in7(i.key)&&stand(i)).sort((a,b)=>Math.abs(stand(a)[0]-stand(a)[1])-Math.abs(stand(b)[0]-stand(b)[1]))[0], lang=max(kijk,i=>i.lang), meest=max(deb.filter(i=>i.aantal),i=>i.aantal);
   const doel=i=>i.type==='terug'?`data-vid="${i.vid}"`:i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${i.nr}"`, feit=(l,i,t)=>{ return `<li><button class="feit" ${doel(i)}><span class="hoes">${hoesVan(i)}</span><span><small>${l}</small><b>${esc(nette(i))}</b><i>${t}</i></span></button></li>`; };
   const F=[]; if(krap&&krap!==kop) F.push(feit('Krapste stemming',krap,`${stand(krap)[0]} voor, ${stand(krap)[1]} tegen in de Tweede Kamer`)); if(lang) F.push(feit('Langste debat',lang,`${lang.duur}, met video`)); if(meest) F.push(feit('Meeste moties',meest,`${meest.aantal} moties ingediend`));
   const ekw=max(eerste.filter(i=>i!==kop),i=>i.w.wijzigingen_voorgesteld); if(ekw) F.push(feit('Goedgekeurd door de Eerste Kamer',ekw,eerste.length>1?`en ${eerste.length-1} ${eerste.length===2?'andere wet':'andere wetten'}`:'De wet kan nu in werking treden')); else if(nieuw.length&&nieuw[nieuw.length-1]!==kop) F.push(feit('Nieuw wetsvoorstel',nieuw[nieuw.length-1],nieuw.length>1?`en nog ${nieuw.length-1} ${nieuw.length===2?'ander voorstel':'andere voorstellen'}`:'Ingediend bij de Tweede Kamer'));
   const x=kop&&stand(kop), a=dag(weekStart), b=plus(a,4), per=(a.getMonth()===b.getMonth()?a.getDate():a.toLocaleDateString('nl-NL',{day:'numeric',month:'long'}))+' tot en met '+b.toLocaleDateString('nl-NL',{day:'numeric',month:'long'}), cur=weekStart===weekVan(nu);
   const cijf=[[deb.length,'debat','debatten'],[wet.length,'wet door de Tweede Kamer','wetten door de Tweede Kamer'],[eerste.length,'wet door de Eerste Kamer','wetten door de Eerste Kamer'],[ja,'motie aangenomen','moties aangenomen']].filter(c=>c[0]);
+  const T={}; deb.forEach(i=>{ const t=topicVan(i); if(t!=='overig') T[t]=(T[t]||0)+1; }); const druk=Object.keys(T).sort((a,b)=>T[b]-T[a]).slice(0,3), tn=t=>`<button class="tekstlink" data-topic="${t}">${esc(onderwerpen.onderwerpen.find(o=>o.id===t).naam.toLowerCase().replace(/\bai\b/,'AI'))}</button>`;
+  const zin=druk.length?`Kamerleden spraken ${cur?'':'die week '}het vaakst over ${druk.length>1?druk.slice(0,-1).map(tn).join(', ')+' en '+tn(druk[druk.length-1]):tn(druk[0])}.`:'';
   return `<div class="week-kop"><div><h2>${cur?'Deze week':n===W.length-1?'De laatste vergaderweek':'Terug in de tijd'}</h2><p>${per}</p></div><div><button class="schuif" data-week="${W[n-1]||''}" aria-label="Vorige week"${n?'':' disabled'}>&#8249;</button><button class="schuif" data-week="${W[n+1]||''}" aria-label="Volgende week"${n<W.length-1?'':' disabled'}>&#8250;</button></div></div>
-    <ul class="telregel">${cijf.map(c=>`<li><b>${c[0]}</b>${c[0]===1?c[1]:c[2]}</li>`).join('')}</ul>
-    <div class="week-raster">${kop?`<button class="week-top" ${doel(kop)}><span class="hoes">${hoesVan(kop)}</span><span><small>${wet.includes(kop)?'Grootste stap in de Tweede Kamer':eerste.includes(kop)?'Grootste stap in de Eerste Kamer':'Nieuw voorstel'}</small><b>${esc(nette(kop))}</b><span class="week-u">${esc(kop.uitleg)}</span>${x&&wet.includes(kop)?`<span class="stand"><i style="flex:${x[0]}"></i><i style="flex:${x[1]}"></i></span><span class="stand-t"><span><b>${x[0]}</b> voor</span><span><b>${x[1]}</b> tegen</span></span>`:''}</span></button>`:''}<ul class="feiten">${F.join('')}</ul></div>
-    <details class="week-hoe"><summary>Hoe kiezen we dit?</summary><p>Niet op mening, wel op vaste regels. De grootste stap is de aangenomen wet waarop Kamerleden de meeste wijzigingen voorstelden. Verder tonen we het kleinste verschil in stemmen, de langste video en het debat met de meeste moties. Alles komt uit de open data van de Tweede Kamer, de website van de Eerste Kamer en Debat Direct. Moties tellen mee in de week waarin ze zijn ingediend.</p></details>`; }
+    ${zin?`<p class="week-zin">${zin}</p>`:''}
+    <div class="week-lagen">${kop?`<button class="week-top" ${doel(kop)}><span class="hoes">${hoesVan(kop)}</span><span><small>${wet.includes(kop)?'Grootste stap in de Tweede Kamer':eerste.includes(kop)?'Grootste stap in de Eerste Kamer':'Nieuw voorstel'}</small><b>${esc(nette(kop))}</b><span class="week-u">${esc(kop.uitleg)}</span><span class="week-lees">${argumenten[kop.k]?'Lees waarom, en wat voor- en tegenstanders zeiden':'Lees wat er verandert en waarom'}</span></span></button>`:''}${F.length?`<ul class="feiten">${F.join('')}</ul>`:''}</div>
+    <details class="week-hoe"><summary>De week in cijfers</summary><ul class="telregel">${cijf.map(c=>`<li><b>${c[0]}</b>${c[0]===1?c[1]:c[2]}</li>`).join('')}</ul><h3>Hoe kiezen we wat hier staat?</h3><p>Niet op mening, wel op vaste regels. De grootste stap is de aangenomen wet waarop Kamerleden de meeste wijzigingen voorstelden. Verder tonen we het kleinste verschil in stemmen, de langste video en het debat met de meeste moties. Alles komt uit de open data van de Tweede Kamer, de website van de Eerste Kamer en Debat Direct. Moties tellen mee in de week waarin ze zijn ingediend.</p></details>`; }
+let kijker=null;
+function binnenkomen(el){ if(kijker) kijker.disconnect(); if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  kijker=new IntersectionObserver(l=>l.forEach(x=>{ if(x.isIntersecting||x.boundingClientRect.top<0){ x.target.classList.remove('nog-niet'); kijker.unobserve(x.target); setTimeout(()=>x.target.classList.remove('komt'),700); } }),{rootMargin:'0px 0px -6% 0px'});
+  el.querySelectorAll('.mee,.gedaan,.home .rij,.zij section').forEach(x=>{ if(x.getBoundingClientRect().top>innerHeight){ x.classList.add('komt','nog-niet'); kijker.observe(x); } }); }
 function tekenHome(inhoud,toel){
   const nu=sleutel(vandaag), nieuw=t=>items.filter(i=>i.type===t&&i.soort!=='begroting').sort((a,b)=>b.key.localeCompare(a.key)).slice(0,16);
   const debat=items.filter(i=>i.type==='debat'&&i.key>=nu).slice(0,16), r=data.resultaten, mijn=(interesses||[]).filter(t=>MUUR.includes(t)), eigen=mijn.length>0;
@@ -1218,7 +1253,7 @@ function tekenHome(inhoud,toel){
   const kand=aangenomen.filter(i=>!eigen||mijn.some(t=>hoortBij(i,t))), bron=kand.length?kand:aangenomen;
   const top=bron.slice().sort((a,b)=>b.w.wijzigingen_aangenomen-a.w.wijzigingen_aangenomen||b.key.localeCompare(a.key))[0];
   const som=werk?werk.wetten.reduce((s,w)=>s+w.wijzigingen_aangenomen,0):0;
-  const gedaan=werk&&top?`<section class="gedaan"><div><h2>Dit deed de Tweede Kamer sinds ${datumNl(werk.sinds)}</h2><dl class="cijfers"><div><dt>debatten gevoerd</dt><dd>${werk.debatten}</dd></div><div><dt>wetsvoorstellen aangenomen</dt><dd>${werk.wetten.length}</dd></div><div><dt>keer een wet aangepast</dt><dd>${som}</dd></div></dl>${ek?`<p class="ek-som">Daarna is de Eerste Kamer aan zet. Die keurde al <b>${aangenomen.filter(beide).length}</b> van deze ${werk.wetten.length} wetsvoorstellen goed.</p>`:''}</div>
+  const gedaan=werk&&top?`<section class="gedaan"><div><h2>Van plan naar wet</h2><p class="gedaan-sub">Sinds ${datumNl(werk.sinds)}</p><p class="gedaan-zin">De Tweede Kamer hield ${werk.debatten} debatten en nam ${werk.wetten.length} wetten aan. Onderweg pasten Kamerleden die wetten ${som} keer aan.</p>${ek?`<p class="gedaan-zin">De Eerste Kamer keurde er tot nu toe ${aangenomen.filter(beide).length} goed.</p>`:''}<button class="tekstknop" data-hoe="besluiten">Bekijk alle besluiten</button></div>
     <div class="licht"><button data-aan="${top.aan}"><span class="hoes">${hoesVan(top)}</span><span><small>Zo ging het bij</small><b>${esc(top.titel)}</b></span></button>${weg(top.w)}</div></section>`:'';
   const kop=eigen?`<div class="held-eigen"><h1>Jouw onderwerpen</h1><div class="k-chips">${mijn.map(t=>`<button class="knop" data-topic="${t}">${esc(naam(t))}</button>`).join('')}<button class="alles" data-kiezer>Aanpassen</button></div></div>`
     :`<div class="held"><div><h1>Den Haag in je broekzak</h1><p>Zie wat de Tweede en Eerste Kamer voor het land doen, in gewone taal.</p><button class="knop on groot" data-kiezer>Kies jouw onderwerpen</button></div><div class="muur">${muur()}</div></div>`;
@@ -1226,7 +1261,7 @@ function tekenHome(inhoud,toel){
       :`<section class="rij"><div class="rij-kop"><h2>${esc(naam(t))}</h2></div><p class="o-leeg">Hier ligt op dit moment niets voor in de gegevens die we ophalen.</p></section>`; }).join('');
   let zij=r?`<section><h3>Moties in de Tweede Kamer</h3><div class="stand"><i style="flex:${motieTel('aangenomen')}"></i><i style="flex:${motieTel('verworpen')}"></i></div><div class="stand-t"><span><b>${motieTel('aangenomen').toLocaleString('nl-NL')}</b> aangenomen</span><span><b>${motieTel('verworpen')}</b> verworpen</span></div><button class="tekstknop" data-tab="resultaten">Bekijk beide Kamers</button></section>`:'';
   zij+=`<section><h3>Post van het kabinet</h3>${nieuw('brief').slice(0,6).map(i=>`<button class="regel" data-id="${i.nr}"><span class="hoes">${hoesVan(i)}</span><span><b>${esc(i.titel)}</b><small>${esc(i.min)}</small></span></button>`).join('')}<button class="tekstknop" data-oweergave="ministerie">Bekijk per ministerie</button></section>`;
-  inhoud.innerHTML=route()+kop+sindsHtml()+`<section class="week" id="week">${weekHtml()}</section><section class="mee" id="mee">${meeHtml()}</section>`+(eigen?eigenRijen+gedaan:gedaan)+'<div class="home"><div>'+
+  inhoud.innerHTML=route()+kop+sindsHtml()+`<section class="week" id="week">${weekHtml()}</section><section class="mee" id="mee"></section>`+(eigen?eigenRijen+gedaan:gedaan)+'<div class="home"><div>'+
     rij('Door beide Kamers aangenomen',aangenomen.filter(beide).map(plaat).join(''))+
     rij('Nu bij de Eerste Kamer',aangenomen.filter(i=>!beide(i)).map(plaat).join(''))+
     rij('Nieuw bij de Tweede Kamer',nieuw('wet').map(plaat).join(''))+
@@ -1236,7 +1271,7 @@ function tekenHome(inhoud,toel){
     rij('Aangenomen moties',items.filter(i=>i.type==='motie'&&i.uitslag==='aangenomen').sort((a,b)=>b.key.localeCompare(a.key)).slice(0,16).map(plaat).join(''))+
     (eigen?'':'<section class="rij alleen-mobiel" id="per-onderwerp"></section>')+
     `</div><div class="zij">${zij}</div></div><button class="waarom-strook" data-tab="uitleg"><span><b>Over Pocketpolitiek</b><small>Waarom we dit maken, en wat we wel en niet kunnen.</small></span><i aria-hidden="true">&#8250;</i></button>`;
-  tekenPillen(); requestAnimationFrame(allePijlen);
+  document.getElementById('mee').innerHTML=meeHtml(); tekenPillen(); requestAnimationFrame(allePijlen); binnenkomen(inhoud);
   toel.textContent='Titels van wetten zijn door AI herschreven. Aangenomen wetten zijn vergeleken met de samenvatting van de Eerste Kamer, nog niet door een mens nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat grotendeels automatisch. Video’s staan op Debat Direct, de videodienst van de Tweede Kamer.';
 }
 function pijlen(r){ const b=r.querySelector('.baan'), k=r.querySelectorAll('[data-schuif]'); if(!b||k.length<2) return; const past=b.scrollWidth<=b.clientWidth+4;
@@ -1302,21 +1337,23 @@ function tekenResultaten(){
   tekenZetels();
   const r=data&&data.resultaten; if(!r) return;
   const sinds=datumNl(r.sinds);
-  document.getElementById('r-sub').textContent='Het parlementaire jaar 2026–2027, sinds '+sinds+'.';
+  document.getElementById('r-sub').textContent='Alles sinds '+sinds+', het begin van het zomerreces.';
   document.getElementById('r-tellers').innerHTML=
     `<div class="teller"><b>${aangenomen.length}</b><span>wetsvoorstellen aangenomen</span></div>`+
     `<div class="teller"><b>${uniek(r.aangenomen.begrotingen).length}</b><span>begrotingen aangenomen</span></div>`+
-    `<div class="teller"><b>${motieTel('aangenomen').toLocaleString('nl-NL')}</b><span>moties aangenomen, sinds 1 september</span></div>`+
-    `<div class="teller"><b>${motieTel('verworpen')}</b><span>moties verworpen, sinds 1 september</span></div>`;
+    `<div class="teller"><b>${motieTel('aangenomen').toLocaleString('nl-NL')}</b><span>moties aangenomen</span></div>`+
+    `<div class="teller"><b>${motieTel('verworpen')}</b><span>moties verworpen</span></div>`;
   document.getElementById('r-wetten').innerHTML=lijst('rw',aangenomen,'wet');
   document.getElementById('r-begrotingen').innerHTML=lijstRegels(r.aangenomen.begrotingen);
   const weg0=Object.values(stemmen).filter(x=>x.uitslag==='verworpen').length+r.verworpen.begrotingen.length, mv=items.filter(i=>i.type==='motie'&&i.uitslag==='verworpen').sort((a,b)=>b.key.localeCompare(a.key));
-  document.getElementById('r-verworpen').innerHTML=`<p class="r-uitleg">${weg0?`De Tweede Kamer verwierp ${weg0} ${weg0===1?'wet of begroting':'wetten of begrotingen'}.`:'De Tweede Kamer verwierp sinds 1 september geen enkele wet of begroting. Dat gebeurt weinig, want een voorstel zonder kans wordt vaak eerder aangepast of ingetrokken.'} Bij moties gaat het vaker mis: ${mv.length} kregen geen meerderheid.</p>`+lijst('rv',mv);
+  document.getElementById('r-verworpen').innerHTML=`<p class="r-uitleg">${weg0?`De Tweede Kamer verwierp ${weg0} ${weg0===1?'wet of begroting':'wetten of begrotingen'}.`:'De Tweede Kamer verwierp sinds 3 juli geen enkele wet of begroting. Dat gebeurt weinig, want een voorstel zonder kans wordt vaak eerder aangepast of ingetrokken.'} Bij moties gaat het vaker mis: ${mv.length} kregen geen meerderheid.</p>`+lijst('rv',mv);
 }
 
 function open(id){ toon(items[id]); }
 let detailNu=null;
 const ADVIES={'Ontraden':'Het kabinet raadde deze motie af.','Oordeel Kamer':'Het kabinet liet het oordeel aan de Tweede Kamer.','Ontijdig':'Het kabinet vond het te vroeg voor deze motie.','Overnemen':'Het kabinet neemt deze motie over.','Overgenomen':'Het kabinet neemt deze motie over.'};
+function motieHtml(i){ if(i.type!=='motie') return ''; const t=motieTekst&&motieTekst[i.nummer]; if(!t) return motieTekst?'':'<p class="klein" style="margin:0">Tekst laden…</p>'; const n=t.search(/\b(verzoekt|roept|spreekt|vraagt|draagt|nodigt|besluit|keurt|zegt)\b(?=[^;]*$|.*\b(regering|kabinet|Presidium|uit|minister|Minister|op)\b)/), k=n>=0?n:0, z=t.slice(k), delen=t.split(/;\s*/).filter(Boolean);
+  return `<h4>Dit vraagt de motie</h4><blockquote class="m-vraag">${esc(hoofd(z))}.</blockquote>`+(k>60?`<details class="wat m-heel"><summary>Lees de hele motie</summary>${delen.map(d=>`<p>${esc(hoofd(d))}.</p>`).join('')}</details>`:'')+'<small class="klein">Dit is de letterlijke tekst van de motie.</small>'; }
 function waaromHtml(i){
   if(i.type==='motie') return ADVIES[i.advies]?`<h4>Wat vindt het kabinet?</h4><p>${ADVIES[i.advies]}</p>`:'';
   if(i.type!=='wet'||i.soort==='begroting') return ''; const w=uitlegVan((i.k||'').split('-')[0]);
@@ -1324,8 +1361,8 @@ function waaromHtml(i){
   return `<h4>Waarom dit voorstel?</h4><p>${esc(w.w)}</p><small>${i.initiatief?'Dit is de uitleg van de indieners zelf':'Dit is de uitleg van de regering zelf'}, samengevat door AI.${w.doc?` <a href="https://www.tweedekamer.nl/kamerstukken/detail?id=${w.doc}&did=${w.doc}" target="_blank" rel="noopener">Lees de officiële toelichting</a>`:''}</small>`; }
 function wetrij(i){ const x=stemmen[i.k], som=o=>Object.values(o).reduce((a,b)=>a+b,0);
   return `<div class="wetrij"><button class="wetknop" data-aan="${i.aan}"><span class="hoes">${hoesVan(i)}</span><span><b>${esc(nette(i))}</b><small>${datumNl(i.key)} · ${beide(i)?'door beide Kamers aangenomen':'nu bij de Eerste Kamer'}</small></span></button>`+
-    (x?`<details class="stemvouw"><summary>Wie stemde voor en tegen? <i>${som(x.voor)} voor, ${som(x.tegen)} tegen</i></summary>${stemHtml(i,true)}</details>`:'')+`</div>`; }
-function stemHtml(i,kaal){ const x=stemmen[i.k]; if(!x) return ''; const som=o=>Object.values(o).reduce((a,b)=>a+b,0), v=som(x.voor), t=som(x.tegen), rij=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([f,n])=>`<span>${esc(f)} <i>${n}</i></span>`).join('');
+    (x&&x.z?'<p class="zonder">Aangenomen zonder stemming</p>':x?`<details class="stemvouw"><summary>Wie stemde voor en tegen? <i>${som(x.voor)} voor, ${som(x.tegen)} tegen</i></summary>${stemHtml(i,true)}</details>`:'')+`</div>`; }
+function stemHtml(i,kaal){ const x=stemmen[i.k]; if(!x) return ''; if(x.z) return `${kaal?'':'<h4>Zo besloot de Tweede Kamer</h4>'}<p class="s-hoe">Aangenomen zonder stemming. Geen enkele partij vroeg erom. <button class="tekstknop" data-hoe="stemmen">Hoe werkt dat?</button></p>`; const som=o=>Object.values(o).reduce((a,b)=>a+b,0), v=som(x.voor), t=som(x.tegen), rij=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([f,n])=>`<span>${esc(f)} <i>${n}</i></span>`).join('');
   return `${kaal?'':'<h4>Zo stemde de Tweede Kamer</h4>'}<p class="s-hoe">${x.h===undefined?'':x.h?'Hoofdelijk: elk Kamerlid stemde apart. ':'Per partij, met handen omhoog. '}<button class="tekstknop" data-hoe="stemmen">Hoe werkt dat?</button></p><div class="stand" role="img" aria-label="${v} voor, ${t} tegen"><i style="flex:${v}"></i><i style="flex:${t}"></i></div><dl class="stem"><div><dt><b>${v}</b> voor</dt><dd>${rij(x.voor)}</dd></div>${t?`<div><dt><b>${t}</b> tegen</dt><dd>${rij(x.tegen)}</dd></div>`:'<div><dt><b>0</b> tegen</dt><dd>Niemand stemde tegen.</dd></div>'}</dl>`; }
 // ---- Uitleg van woorden: op de pagina Parlement en in het venster.
 const BEGRIP={motie:['Wat is een motie?','Met een motie vraagt de Tweede Kamer het kabinet iets te doen of juist te laten. Het kabinet hoeft een aangenomen motie niet uit te voeren, maar moet dan wel uitleggen waarom.'],
@@ -1392,6 +1429,7 @@ function toon(i,stil){
   veld('d-status',i.w?(beide(i)?'Door beide Kamers aangenomen':'Door de Tweede Kamer aangenomen, nu bij de Eerste Kamer'):i.uitslag?hoofd(i.uitslag)+(i.type==='motie'?' door de Tweede Kamer':''):i.type==='motie'?'Nog niet over gestemd':i.soort==='wet'?'In behandeling bij de Tweede Kamer':i.type==='debat'?(i.key>=sleutel(vandaag)?'Gepland':'Geweest'):'');
   veld('d-uitleg',i.uitleg); veld('d-officieel',i.officieel&&i.officieel!==i.titel?i.officieel:'');
   const v=videoVan(i); el('d-video').innerHTML=v?`<a class="kijk" href="${v.url}" target="_blank" rel="noopener">Bekijk op Debat Direct</a>${v.duur?`<small class="klein">De video duurt ${v.duur}. Je gaat naar de videosite van de Tweede Kamer, in een nieuw tabblad.</small>`:'<small class="klein">Je gaat naar de videosite van de Tweede Kamer, in een nieuw tabblad.</small>'}`:'';
+  el('d-tekst').innerHTML=motieHtml(i); if(i.type==='motie'&&!motieTekst) laadMoties().then(()=>{ if(detailNu===i) el('d-tekst').innerHTML=motieHtml(i); });
   el('d-waarom').innerHTML=waaromHtml(i); el('d-kanten').innerHTML=kantenHtml(i); el('d-stem').innerHTML=i.soort==='wet'&&i.w?stemHtml(i):'';
   el('d-weg').innerHTML=i.w?`<h4 style="margin-bottom:16px">De weg van deze wet</h4>${weg(i.w)}`:''; el('d-verband').innerHTML=verbandHtml(i);
   const m=i.type==='debat'?items.filter(x=>x.type==='motie'&&x.debat===i.nummer).sort((a,b)=>(a.uitslag==='aangenomen'?0:1)-(b.uitslag==='aangenomen'?0:1)):[];
@@ -1423,7 +1461,8 @@ document.getElementById('d-terug').onclick=()=>achteruit(1);
 let meeGedaan=[], meeNu=null, meeKeuze='';
 try{ meeGedaan=JSON.parse(localStorage.getItem('pp-gedaan'))||[]; }catch(e){}
 const meeWetten=()=>aangenomen.filter(i=>argumenten[i.k]&&stemmen[i.k]);
-function meeKies(){ const l=meeWetten(), over=l.filter(i=>!meeGedaan.includes(i.k)), mijn=interesses||[]; if(!over.length) return null; return over.find(i=>mijn.some(t=>hoortBij(i,t)))||over[0]; }
+function weekKop(){ const b=document.querySelector('#week .week-top'); return b&&b.dataset.aan!==undefined?aangenomen[+b.dataset.aan]:null; }
+function meeKies(){ const l=meeWetten(), over=l.filter(i=>!meeGedaan.includes(i.k)), mijn=interesses||[]; if(!over.length) return null; const kop=weekKop(), rest=over.filter(i=>i!==kop&&i.key!==''), l2=rest.length?rest:over; return l2.find(i=>mijn.some(t=>hoortBij(i,t)))||l2[0]; }
 function meeHtml(){ const alle=meeWetten(); if(!alle.length) return ''; if(!meeNu) meeNu=meeKies(); const i=meeNu, n=alle.filter(x=>meeGedaan.includes(x.k)).length, kop=`<div class="mee-kop"><h2>Stem mee</h2><span>${n} van ${alle.length} wetten gedaan</span></div>`;
   if(!i) return kop+`<p>Je hebt over alle wetten gestemd. Zodra er nieuwe zijn uitgezocht, staan ze hier.</p><button class="knop" data-mee="opnieuw">Begin opnieuw</button>`;
   const a=argumenten[i.k], x=stemmen[i.k], som=o=>Object.values(o).reduce((p,q)=>p+q,0), v=som(x.voor), t=som(x.tegen);

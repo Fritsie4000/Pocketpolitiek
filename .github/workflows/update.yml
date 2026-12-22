@@ -24,6 +24,12 @@ jobs:
         continue-on-error: true
       - run: python scripts/archief.py
         continue-on-error: true
+      - name: Tekst van nieuwe moties
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          python scripts/motietekst.py
+          python scripts/zoekindex.py
+        continue-on-error: true
       - name: Commit als er iets gewijzigd is
         run: |
           git config user.name "kamerdata-bot"

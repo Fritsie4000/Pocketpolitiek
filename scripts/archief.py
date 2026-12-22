@@ -1,4 +1,4 @@
-"""Maakt het volledige archief sinds september 2026 uit de open data van de Tweede Kamer (CC0).
+"""Maakt het volledige archief sinds 3 juli 2026 uit de open data van de Tweede Kamer (CC0).
 
 data/archief.json  wetsvoorstellen, begrotingen, verdragen, nota's en debatten
 data/moties.json   alle moties met uitslag
@@ -13,7 +13,9 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 API = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
-SINDS = "2026-09-01T00:00:00Z"
+# Het begin van het zomerreces 2026: 3 juli, Nederlandse tijd.
+SINDS = "2026-07-02T22:00:00Z"
+BEGIN = "2026-07-03"
 GEEN = "Geen ministerie gekoppeld"
 
 # Begrotingshoofdstuk -> ministerie
@@ -177,7 +179,7 @@ def main():
     acts = haal("Activiteit", debatf, "$select=Nummer,Soort,Onderwerp,Datum,Status,Besloten,Voortouwnaam&$expand=ActiviteitActor($select=Functie,Relatie)")
     controle["Debatten"] = [len({a["Nummer"] for a in acts}), tel("Activiteit", debatf)]
 
-    vroeger = haal("Activiteit", f"Verwijderd eq false and Datum ge 2025-09-01T00:00:00Z and Datum lt {SINDS} and (Soort eq 'Commissiedebat' or Soort eq 'Wetgevingsoverleg' or Soort eq 'Notaoverleg')", "$select=Nummer,Soort,Onderwerp,Datum,Status")
+    vroeger = haal("Activiteit", f"Verwijderd eq false and Datum ge 2025-07-01T00:00:00Z and Datum lt {SINDS} and (Soort eq 'Commissiedebat' or Soort eq 'Wetgevingsoverleg' or Soort eq 'Notaoverleg')", "$select=Nummer,Soort,Onderwerp,Datum,Status")
     voorganger, los = koppel_tweeminuten(acts, [a for a in acts if not a["Soort"].startswith("Plenair")] + vroeger)
     vervolg = {c["Nummer"]: n for n, c in voorganger.items()}
     print("Tweeminutendebatten gekoppeld:", len(voorganger), "| niet gevonden:", los)
@@ -348,7 +350,7 @@ def main():
 
     # 2. Hoe stemden de fracties over wetten?
     stemmen = {}
-    besl = haal("Besluit", f"Verwijderd eq false and Agendapunt/Activiteit/Datum ge {SINDS} and (BesluitSoort eq 'Stemmen - aangenomen' or BesluitSoort eq 'Stemmen - verworpen') and Zaak/any(z: z/Soort eq 'Wetgeving' or z/Soort eq 'Initiatiefwetgeving')",
+    besl = haal("Besluit", f"Verwijderd eq false and Agendapunt/Activiteit/Datum ge {SINDS} and (BesluitSoort eq 'Stemmen - aangenomen' or BesluitSoort eq 'Stemmen - verworpen' or BesluitSoort eq 'Stemmen - zonder stemming aannemen') and Zaak/any(z: z/Soort eq 'Wetgeving' or z/Soort eq 'Initiatiefwetgeving')",
                 "$select=Id,BesluitSoort,StemmingsSoort&$expand=Zaak($select=Nummer,Soort;$expand=Kamerstukdossier($select=Nummer),ZaakActor($select=Functie,Relatie)),Stemming($select=ActorNaam,ActorFractie,FractieGrootte,Soort)")
     for b in besl:
         voor, tegen = {}, {}
@@ -359,7 +361,9 @@ def main():
                 continue
             doel[f] = doel.get(f, 0) + 1 if b["StemmingsSoort"] == "Hoofdelijk" else s["FractieGrootte"]
         for z in b["Zaak"]:
-            if z["Soort"] in ("Wetgeving", "Initiatiefwetgeving") and z["Kamerstukdossier"] and (voor or tegen):
+            if z["Soort"] in ("Wetgeving", "Initiatiefwetgeving") and z["Kamerstukdossier"] and "zonder" in b["BesluitSoort"]:
+                stemmen.setdefault(str(z["Kamerstukdossier"][0]["Nummer"]), {"voor": {}, "tegen": {}, "uitslag": "aangenomen", "m": indiener_min(z), "z": True})
+            elif z["Soort"] in ("Wetgeving", "Initiatiefwetgeving") and z["Kamerstukdossier"] and (voor or tegen):
                 stemmen[str(z["Kamerstukdossier"][0]["Nummer"])] = {"voor": voor, "tegen": tegen, "uitslag": "aangenomen" if "aangenomen" in b["BesluitSoort"] else "verworpen", "m": indiener_min(z), "h": b["StemmingsSoort"] == "Hoofdelijk"}
 
     # 3. Videos van Debat Direct horen bij dezelfde onderwerpen en ministeries.
@@ -377,7 +381,7 @@ def main():
     if fout or not moties:
         print("LET OP: aantallen kloppen niet voor", fout, "- oude data blijft staan")
         sys.exit(1)
-    kop = {"bron": "Open data Tweede Kamer (CC0)", "bijgewerkt": datetime.date.today().isoformat(), "sinds": SINDS[:10]}
+    kop = {"bron": "Open data Tweede Kamer (CC0)", "bijgewerkt": datetime.date.today().isoformat(), "sinds": BEGIN}
     for naam, lijst in (("archief", archief), ("moties", moties), ("brieven", brieven)):
         lijst.sort(key=lambda x: (x["d"], x["n"]), reverse=True)
         extra = {"controle": controle} if naam == "archief" else {}
