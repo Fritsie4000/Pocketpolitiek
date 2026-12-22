@@ -335,6 +335,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .rij .rij-kop .schuif.klap{display:block!important;flex:none}
 @media (prefers-reduced-motion:reduce){details>summary::after,.klap::before{transition:none}}
 .maand.vijf .cel:nth-child(7n){border-right:1px solid var(--line)}.maand.vijf .cel:nth-child(5n){border-right:0}
+.dag .blok{width:calc(100% - 12px)}#ministeries label{overflow-wrap:anywhere;hyphens:auto}
 .kamerkeuze{display:flex;gap:8px;margin:0 0 18px}.kamerkeuze .knop{padding:10px 18px;font-size:15px}
 .weg li.nee::before{background:#ff6b6b;border-color:#ff6b6b}
 .weg a{display:block;color:var(--accent);margin-top:3px;font-weight:600}
@@ -672,7 +673,7 @@ function kop(){
 }
 
 function tekenWeek(){
-  const s=maandag(anker), g=document.getElementById('grid'), DAGEN=dagen(s); g.style.gridTemplateColumns=`repeat(${DAGEN.length},1fr)`;
+  const s=maandag(anker), g=document.getElementById('grid'), DAGEN=dagen(s); g.style.gridTemplateColumns=`repeat(${DAGEN.length},minmax(0,1fr))`;
   let h='';
   for(const x of DAGEN){
     const lijst=opDag(x), isV=sleutel(x)===sleutel(vandaag);
@@ -683,7 +684,7 @@ function tekenWeek(){
 
 function tekenMaand(){
   const eerste=new Date(anker.getFullYear(),anker.getMonth(),1);
-  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},1fr)`; m.classList.toggle('vijf',MAAND.length===30);
+  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},minmax(0,1fr))`; m.classList.toggle('vijf',MAAND.length===30);
   let h='';
   for(const x of MAAND){
     const lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth(), isV=sleutel(x)===sleutel(vandaag);
@@ -695,7 +696,7 @@ function tekenMaand(){
 
 function tekenMaandMobiel(){
   const eerste=new Date(anker.getFullYear(),anker.getMonth(),1);
-  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},1fr)`; m.classList.toggle('vijf',MAAND.length===30);
+  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},minmax(0,1fr))`; m.classList.toggle('vijf',MAAND.length===30);
   let h='';
   for(const x of MAAND){
     const lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth();
@@ -768,6 +769,7 @@ const WETTEN_PLAIN=[
  {m:"Wet codificatie uitvoering internationale gezinsuitkeringen",t:"Regels voor gezinsuitkeringen over de grens, in één wet",u:"Bundelt de regels voor gezinsuitkeringen bij internationale situaties."},
  {m:"Wijziging van de Wet overige OCW-subsidies",t:"Meer ruimte voor subsidie aan onderwijsvoorzieningen",u:"Onderwijsinstellingen kunnen vaker subsidie krijgen voor een onderwijsvoorziening."},
  {m:"Wijziging van het voorstel van wet tot Wijziging van de Vreemdelingenwet 2000 in verband met de implementatie van richtlijn (EU) 2021/1883",t:"Vreemdelingenwet aangepast voor een Europese richtlijn",u:"Past de Vreemdelingenwet aan op een Europese richtlijn over arbeidsmigratie."},
+ {m:"Goedkeuring van de op 30 juni 2019 te Hanoi tot stand gekomen Investeringsbeschermingsovereenkomst",t:"Investeringsverdrag tussen de EU en Vietnam",u:"Nederland moet dit verdrag over de bescherming van investeringen nog goedkeuren."},
  {m:"Goedkeuring van de op 19 oktober 2018 te Brussel tot stand gekomen Investeringsbeschermingsovereenkomst",t:"Investeringsverdrag tussen de EU en Singapore",u:"Nederland moet dit verdrag over de bescherming van investeringen nog goedkeuren."},
  {m:"Wijziging van de Wet maatschappelijke ondersteuning 2015 teneinde gemeenten",t:"Eigen bijdrage voor Wmo-hulp hangt vaker af van je inkomen en vermogen",u:"Gemeenten mogen voor meer voorzieningen een eigen bijdrage vragen die past bij iemands financiële situatie."},
  {m:"Regels over de marktordening van het aanbod van voorzieningen op verzorgingsplaatsen",t:"Nieuwe regels voor tanken, laden en eten langs de snelweg",u:"Gaat over wie voorzieningen mag aanbieden op verzorgingsplaatsen langs de weg."},
