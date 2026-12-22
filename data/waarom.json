@@ -1,0 +1,657 @@
+{
+"uitleg": "Titel (t), kern (u) en reden (w) per dossier. Geschreven door AI op basis van de memorie van toelichting (doc). Leeg = nog niet uitgezocht.",
+"bijgewerkt": "2026-12-22",
+"wetten": {
+"37052": {
+"w": "De regering wil dat vergunningen voor boeren, bouwers en bedrijven stap voor stap weer mogelijk worden en dat de natuur herstelt. Daarom komen er doelen voor de uitstoot per sector, met een programma om die te halen.",
+"doc": "2026D55160"
+},
+"36976": {
+"w": "De eerste vergunningen voor laadstations langs de snelweg lopen in 2028 af en moeten opnieuw worden verdeeld. Die werden eerder verloot.",
+"doc": "2026D33677"
+},
+"36972": {
+"w": "De Tweede Kamer had de toets zelf aan een eerdere wet toegevoegd. De regering ontraadde dat, omdat de gevolgen voor de uitvoering en voor bedrijven niet waren te overzien.",
+"doc": "2026D32634"
+},
+"36713": {
+"w": "Door het vaste lage tarief vroegen meer mensen hulp aan, vooral met een midden- of hoger inkomen. Dat leidde tot hogere kosten en soms wachtlijsten bij gemeenten. De regering wil de hulp overeind houden voor wie het niet zelf kan regelen.",
+"doc": "2025D13004"
+},
+"36995": {
+"w": "Een vorig kabinet besloot te bezuinigen om de overheidsfinanciën op orde te houden. Een deel van het geld gaat naar het onderwijs, waar daardoor minder wordt bezuinigd.",
+"doc": "2026D36576"
+},
+"36984": {
+"w": "De bevoegdheid zou op 1 maart 2027 vervallen. De regering wil mensen die zich in het buitenland aansloten bij een terroristische organisatie blijvend kunnen weren.",
+"doc": "2026D34883"
+},
+"37053": {
+"w": "In de Eerste Kamer was te weinig steun voor het eerdere plan, waarbij je ook belasting betaalt over winst die alleen op papier bestaat. De regering wil bovendien beleggen voor de lange termijn aantrekkelijker maken.",
+"doc": "2026D55228"
+},
+"37025": {
+"w": "Landen maakten nieuwe afspraken over een minimumbelasting voor grote bedrijven. Die moet voorkomen dat bedrijven winst verschuiven naar landen met lage belastingen.",
+"doc": "2026D43352"
+},
+"37024": {
+"w": "Start-ups groeien in Nederland minder goed door dan in landen als Zweden en Frankrijk. Met aandelen kunnen ze schaars talent makkelijker aantrekken.",
+"doc": "2026D43330"
+},
+"37023": {
+"w": "Belastingregels moeten elk jaar worden bijgewerkt. Dit pakket sluit onbedoeld gebruik uit en verhelpt knelpunten, zoals bij de heffing op fossiele auto's van de zaak.",
+"doc": "2026D43289"
+},
+"37022": {
+"w": "Elk jaar past de regering de belastingen aan op de begroting. Met dit pakket wil zij de koopkracht evenwichtig verdelen en het stelsel eenvoudiger maken. Zo verdwijnt de aftrek van specifieke zorgkosten.",
+"doc": "2026D43301"
+},
+"36700": {
+"w": "33 Tweede Kamerleden vroegen om een apart besluit over dit verdrag. Zonder zo'n verzoek kan een verdrag stilzwijgend worden goedgekeurd.",
+"doc": "2025D43601"
+},
+"36634": {
+"w": "42 Tweede Kamerleden vroegen om een apart besluit over dit verdrag. Zonder zo'n verzoek kan een verdrag stilzwijgend worden goedgekeurd.",
+"doc": "2024D49933"
+},
+"36876": {
+"w": "Nederland moet een Europese richtlijn uit 2024 invoeren. De meeste regels bestonden al. Nieuw is onder meer een straf voor wie met opzet producten verkoopt die op grote schaal schadelijke stoffen uitstoten.",
+"doc": "2025D54087"
+},
+"36586": {
+"w": "Rijden onder invloed is een groot gevaar in het verkeer. In 2023 werden ruim 22.000 bestuurders betrapt op alcohol en ruim 17.000 op drugs.",
+"doc": "2024D28333"
+},
+"36585": {
+"w": "Veel geweld wordt gepleegd onder invloed van alcohol. Met een meter is beter te controleren of iemand zich aan een alcoholverbod houdt.",
+"doc": "2024D28108"
+},
+"36918": {
+"w": "De tijdelijke wet zou op 1 maart 2027 aflopen. De regering vindt de maatregelen nodig om de nationale veiligheid te beschermen en jihadisme tegen te gaan.",
+"doc": "2026D13470"
+},
+"35985": {
+"w": "Overheden gebruikten vaak een uitzondering om toch met bedrijven te concurreren, en legden dat beperkt uit. Dat bleek uit een evaluatie.",
+"doc": "2021D48570"
+},
+"36947": {
+"w": "Nederland wil in 2050 klimaatneutraal zijn. Een deel van de energie zal dan nog uit gas komen, en dat moet schoon gas zijn.",
+"doc": "2026D23927"
+},
+"36938": {
+"w": "De belastingwetten hebben elk jaar onderhoud nodig. Dit pakket bundelt losse aanpassingen, bijvoorbeeld over pensioenen en betaalbare koopwoningen.",
+"doc": "2026D20529"
+},
+"36924": {
+"w": "Nederland moet een nieuwe Europese richtlijn over krediet invoeren. De regering voegt daar zelf een verbod voor minderjarigen aan toe.",
+"doc": "2026D15852"
+},
+"36922": {
+"w": "Studenten van het leenstelsel kregen geen basisbeurs. De regering vindt de tegemoetkoming die zij eerder kregen te laag.",
+"doc": "2026D15766"
+},
+"36835": {
+"w": "Nederland moet een aangescherpte Europese richtlijn tegen mensenhandel invoeren.",
+"doc": "2025D44056"
+},
+"36702": {
+"w": "Zorgverleners wisselen steeds vaker digitaal gegevens uit, maar loggen vaak niet veilig genoeg in.",
+"doc": "2025D09314"
+},
+"36655": {
+"w": "De Maatschappelijke Raad Schiphol volgt twee eerdere overleggroepen op. De regering wil die raad een vaste plek in de wet geven.",
+"doc": "2024D44374"
+},
+"36799": {
+"w": "Onderzoeken laten zien dat de burger in de sociale zekerheid meer centraal moet staan. Instanties mogen nu niet altijd uit zichzelf hulp aanbieden.",
+"doc": "2025D36778"
+},
+"36899": {
+"w": "De Europese regels voor controle op de visserij zijn aangescherpt. De maximale boete in Nederland moest daarop worden aangepast.",
+"doc": "2026D08097"
+},
+"36892": {
+"w": "Bestuurders van gemeenten en provincies beslissen over steeds meer geld en schaarse ruimte. Regels over hun financiële belangen stonden nog niet in de wet.",
+"doc": "2026D05366"
+},
+"36889": {
+"w": "Archieven zijn openbaar, maar bevatten vaak persoonsgegevens. Daardoor mogen ze nu niet zomaar online, ook niet als het belang groot is.",
+"doc": "2026D04303"
+},
+"36879": {
+"w": "Nederland moet nieuwe Europese regels voor de luchtkwaliteit uiterlijk 11 december 2026 invoeren.",
+"doc": "2026D00685"
+},
+"36832": {
+"w": "Beroepen met risicovolle handelingen worden wettelijk geregeld om patiënten te beschermen. De opleiding voor medisch hulpverleners voldoet nu aan de eisen.",
+"doc": "2025D43583"
+},
+"36774": {
+"w": "De toezichthouder kijkt nu alleen naar overnames boven een bepaalde omzet. Volgens de indiener kunnen ook kleinere overnames zorgen voor hogere prijzen en slechtere kwaliteit.",
+"doc": "2026D18190"
+},
+"36875": {
+"w": "Nederland moet een Europese verordening uitvoeren.",
+"t": "Europese veiligheidseisen voor digitale producten",
+"u": "Regelt het toezicht op Europese regels voor de veiligheid van producten met software.",
+"k": [
+"digitalisering-ai",
+"economie-inkomen"
+],
+"i": "cpu"
+},
+"37051": {
+"w": "De rechtspraak heeft al langer te weinig rechters.",
+"t": "Rechters mogen na hun zeventigste blijven invallen",
+"u": "Rechters kunnen tot hun 73e als plaatsvervanger werken.",
+"k": [
+"veiligheid",
+"werk"
+],
+"i": "scales",
+"doc": "2026D54848"
+},
+"37097": {
+"w": "Bijna 20.000 mensen per jaar overlijden in Nederland door roken. De regering wil dat kinderen vanaf 2040 rookvrij opgroeien.",
+"t": "Rookverbod ook buiten bij speeltuinen en kinderopvang",
+"u": "Het verbod gold al binnen. Nu komen ook de buitenterreinen van beheerde speeltuinen, kinderboerderijen en kindercentra erbij.",
+"k": [
+"zorg",
+"samenleven"
+],
+"i": "cigarette-slash",
+"doc": "2026D66041"
+},
+"37085": {
+"w": "Mensen met een beperking moeten op gelijke voet mee kunnen doen, ook als ze ouder zijn of in deeltijd studeren.",
+"t": "Hulpmiddelen voor onderwijs ook voor mensen boven de 30",
+"u": "Studenten met een beperking kunnen vaker een voorziening krijgen, ook bij deeltijdonderwijs.",
+"k": [
+"onderwijs",
+"zorg"
+],
+"i": "wheelchair",
+"doc": "2026D62259"
+},
+"37047": {
+"w": "Landen spraken in 2024 af beter samen te werken bij uitbraken van ziekten die de grens over gaan.",
+"t": "Nieuwe internationale afspraken over uitbraken van ziekten",
+"u": "Keurt wijzigingen goed van de gezondheidsregels van de Wereldgezondheidsorganisatie.",
+"k": [
+"zorg",
+"buitenland"
+],
+"i": "syringe",
+"doc": "2026D53218"
+},
+"37039": {
+"w": "Werkzoekenden en werkgevers lopen nu vast tussen verschillende organisaties.",
+"t": "Eén duidelijke plek voor hulp bij werk en scholing",
+"u": "Gemeenten, UWV en andere partijen gaan beter samenwerken.",
+"k": [
+"werk"
+],
+"i": "hard-hat",
+"doc": "2026D50286"
+},
+"37093": {
+"w": "Broers en zussen hebben nu geen vast recht op vergoeding, terwijl hun verdriet groot kan zijn.",
+"t": "Vergoeding voor verdriet ook voor broers en zussen",
+"u": "Broers en zussen krijgen recht op affectieschade als een naaste ernstig gewond raakt of overlijdt door toedoen van een ander.",
+"k": [
+"veiligheid",
+"samenleven"
+],
+"i": "hand-heart",
+"doc": "2026D64402"
+},
+"37036": {
+"w": "De burgerschapsopdracht was voor het mbo te vaag en gold nog niet voor het volwassenenonderwijs.",
+"t": "Duidelijkere regels voor burgerschapsles op het mbo",
+"u": "Scholen moeten ook zorgen voor een cultuur die past bij de democratische rechtsstaat.",
+"k": [
+"onderwijs"
+],
+"i": "books",
+"doc": "2026D49731"
+},
+"37098": {
+"w": "Uit onderzoek blijkt dat ouders en kinderen bij een uithuisplaatsing te weinig rechtsbescherming hebben, bijvoorbeeld door slordige rapporten en een gebrek aan juridische hulp.",
+"t": "Betere bescherming van kinderen en ouders bij uithuisplaatsing",
+"u": "De rechten van ouders en kinderen worden sterker als de jeugdbescherming ingrijpt.",
+"k": [
+"zorg",
+"veiligheid"
+],
+"i": "scales",
+"doc": "2026D66440"
+},
+"37042": {
+"w": "Wetten over werk en uitkeringen moeten regelmatig worden bijgewerkt.",
+"t": "Verzameling kleinere wijzigingen over werk en uitkeringen",
+"u": "Gaat bijvoorbeeld over de nabestaandenuitkering en de wezenuitkering.",
+"k": [
+"werk"
+],
+"i": "briefcase",
+"doc": "2026D52157"
+},
+"37103": {
+"w": "Ouders krijgen nu een hoog en onzeker voorschot, dat ze soms moeten terugbetalen. Die ingewikkelde regeling speelde een rol in het toeslagenschandaal.",
+"t": "Nieuw systeem voor het betalen van kinderopvang",
+"u": "De kinderopvangtoeslag wordt vervangen door een andere manier van betalen.",
+"k": [
+"werk",
+"economie-inkomen"
+],
+"i": "baby",
+"doc": "2026D67116"
+},
+"37049": {
+"w": "Steeds meer leerlingen hebben moeite met taal en rekenen. De regering wil dat zij les krijgen van goed opgeleide docenten.",
+"t": "Eisen aan mbo-docenten taal, rekenen en burgerschap",
+"u": "Docenten moeten aantonen dat ze bekwaam zijn in hun vak en in lesgeven.",
+"k": [
+"onderwijs"
+],
+"i": "books",
+"doc": "2026D53487"
+},
+"37034": {
+"w": "Gedupeerde ouders moeten weten hoelang ze nog hulp kunnen aanvragen.",
+"t": "Einddatum voor extra hulp aan gedupeerden van het toeslagenschandaal",
+"u": "Gedupeerden moeten zich uiterlijk 31 augustus 2027 melden voor brede ondersteuning.",
+"k": [
+"politiek-bestuur",
+"economie-inkomen"
+],
+"i": "hand-heart",
+"doc": "2026D49589"
+},
+"37068": {
+"w": "Nederland moet een Europese richtlijn over crimineel vermogen invoeren.",
+"t": "Crimineel geld en bezit makkelijker afpakken",
+"u": "Afpakken kan straks in bepaalde gevallen ook zonder veroordeling.",
+"k": [
+"veiligheid"
+],
+"i": "police-car",
+"doc": "2026D58477"
+},
+"37055": {
+"w": "Zorginstanties mogen sommige gegevens nu niet gebruiken, ook als dat nodig is om een eigen bijdrage goed te berekenen.",
+"t": "Duidelijkere regels voor gegevens in de zorg",
+"u": "Legt in de wet vast welke persoonsgegevens zorginstanties mogen gebruiken.",
+"k": [
+"zorg",
+"digitalisering-ai"
+],
+"i": "cpu",
+"doc": "2026D55751"
+},
+"37105": {
+"w": "De regering wil dat bedrijven over en weer makkelijker investeren.",
+"t": "Investeringsverdrag tussen de EU en Vietnam",
+"u": "Beschermt investeringen van bedrijven in elkaars land. Beide Kamers moeten het verdrag goedkeuren.",
+"k": [
+"buitenland",
+"economie-inkomen"
+],
+"i": "handshake",
+"doc": "2026D68547"
+},
+"37104": {
+"w": "De regering wil dat bedrijven over en weer makkelijker investeren.",
+"t": "Investeringsverdrag tussen de EU en Singapore",
+"u": "Beschermt investeringen van bedrijven in elkaars land. Beide Kamers moeten het verdrag goedkeuren.",
+"k": [
+"buitenland",
+"economie-inkomen"
+],
+"i": "handshake",
+"doc": "2026D68530"
+},
+"37079": {
+"w": "Er mag geen twijfel zijn of provincies deze kosten in rekening mogen brengen.",
+"t": "Provincies mogen kosten rekenen bij energieprojecten",
+"u": "Geeft provincies een duidelijke basis in de wet voor leges bij besluiten over energieprojecten.",
+"k": [
+"klimaat",
+"wonen"
+],
+"i": "lightning",
+"doc": "2026D60243"
+},
+"37102": {
+"w": "De regering vindt dat de zorgtoeslag bedoeld is voor mensen met een laag of middeninkomen, niet voor wie veel vermogen heeft.",
+"t": "Minder zorgtoeslag voor mensen met vermogen",
+"u": "De grens voor het vermogen dat je mag hebben, gaat omlaag.",
+"k": [
+"zorg",
+"economie-inkomen"
+],
+"i": "heartbeat",
+"doc": "2026D67098"
+},
+"37038": {
+"w": "Bepaalde afspraken uit het internationale zeerecht waren nog niet uitgewerkt in de Nederlandse wet.",
+"t": "Nederland kan optreden tegen buitenlandse schepen op zee",
+"u": "Geldt ook voor schepen die onder geen enkele vlag varen.",
+"k": [
+"verkeer",
+"veiligheid"
+],
+"i": "boat",
+"doc": "2026D50267"
+},
+"37037": {
+"w": "Woningcorporaties en huurders hebben duidelijkheid nodig over de huren tot 2035.",
+"t": "Huren en bouwen: afspraken met corporaties tot 2035",
+"u": "Regelt hoeveel de huur maximaal omhoog mag. Voor zeer zuinige woningen geldt een hogere huurgrens.",
+"k": [
+"wonen"
+],
+"i": "house-line",
+"doc": "2026D50251"
+},
+"37043": {
+"w": "De tekst van het verdrag was al jaren klaar, maar het is nog niet goedgekeurd.",
+"t": "Grensverdrag op zee met Saint Kitts en Nevis",
+"u": "Legt de grens op zee vast tussen het Koninkrijk en Saint Kitts en Nevis.",
+"k": [
+"buitenland"
+],
+"i": "island",
+"doc": "2026D52179"
+},
+"37007": {
+"w": "Nederland moet een Europese richtlijn over het toezicht op verzekeraars invoeren.",
+"t": "Europese eisen aan het kapitaal van verzekeraars",
+"u": "Kleine en eenvoudige verzekeraars krijgen lichtere regels.",
+"k": [
+"economie-inkomen"
+],
+"i": "coins",
+"doc": "2026D41262"
+},
+"37078": {
+"w": "In oude wetten staan fouten en onduidelijke of omslachtige procedures.",
+"t": "Eenvoudigere regels bij Justitie en Veiligheid",
+"u": "Zo mag de oprichtingsakte van een nv straks in het Engels.",
+"k": [
+"veiligheid"
+],
+"i": "scales",
+"doc": "2026D60174"
+},
+"37081": {
+"w": "Nederland moet Europese normen voor organen voor gelijke behandeling invoeren.",
+"t": "Meer bevoegdheden voor organen tegen ongelijke behandeling",
+"u": "Bestaande organen krijgen er taken bij om discriminatie tegen te gaan.",
+"k": [
+"samenleven",
+"werk"
+],
+"i": "scales",
+"doc": "2026D60859"
+},
+"37032": {
+"w": "Leden van het parlement vroegen om een apart besluit over dit verdrag.",
+"t": "Verdrag over de waarde van cultureel erfgoed",
+"u": "Keurt een verdrag van de Raad van Europa uit 2005 goed.",
+"k": [
+"samenleven",
+"buitenland"
+],
+"i": "bank",
+"doc": "2026D58145"
+},
+"37065": {
+"w": "Op Bonaire, Sint Eustatius en Saba zijn te weinig betaalbare huizen. Woningstichtingen betalen daar een hoge rente.",
+"t": "Woningcorporaties ook op Bonaire, Sint Eustatius en Saba",
+"u": "Woningstichtingen op de eilanden kunnen toetreden tot het stelsel van corporaties.",
+"k": [
+"wonen",
+"politiek-bestuur"
+],
+"i": "island",
+"doc": "2026D58199"
+},
+"37006": {
+"w": "Dit is een uitwerking van internationale afspraken tegen de verspreiding van kernwapens.",
+"t": "Extra afspraken met het Internationaal Atoomenergieagentschap",
+"u": "Gaat over controle op nucleair materiaal in het Caribische deel van het Koninkrijk.",
+"k": [
+"buitenland",
+"klimaat"
+],
+"i": "atom",
+"doc": "2026D40571"
+},
+"37005": {
+"w": "Er is nog geen wet om nucleair materiaal op de eilanden te kunnen opsporen en controleren.",
+"t": "Controle op nucleair materiaal in Caribisch Nederland",
+"u": "Wie nucleair materiaal of bepaalde ertsen heeft, moet dat melden.",
+"k": [
+"klimaat",
+"politiek-bestuur"
+],
+"i": "atom",
+"doc": "2026D40556"
+},
+"37086": {
+"w": "Er komen steeds meer producten van lichaamsmateriaal, waarvoor de oude regels niet goed pasten.",
+"t": "Europese regels voor bloed, weefsel en cellen",
+"u": "Donoren en ontvangers krijgen betere bescherming.",
+"k": [
+"zorg"
+],
+"i": "dna",
+"doc": "2026D62766"
+},
+"37084": {
+"w": "De regeling voor criminelen die getuigen in ruil voor strafkorting werkt niet goed genoeg.",
+"t": "Ruimere regeling voor kroongetuigen",
+"u": "Moet helpen bij de aanpak van georganiseerde misdaad.",
+"k": [
+"veiligheid"
+],
+"i": "police-car",
+"doc": "2026D62146"
+},
+"37056": {
+"w": "De gemeenten vroegen er zelf om, na onderzoek naar hun samenwerking.",
+"t": "Best en Oirschot worden één gemeente",
+"u": "De beoogde datum is 1 januari 2028.",
+"k": [
+"politiek-bestuur"
+],
+"i": "bank",
+"doc": "2026D56454"
+},
+"37075": {
+"w": "Nederland moet nieuwe Europese regels tegen witwassen en het betalen van terrorisme invoeren.",
+"t": "Europese regels tegen witwassen",
+"u": "Vervangt de huidige Nederlandse witwaswet.",
+"k": [
+"veiligheid",
+"economie-inkomen"
+],
+"i": "coins",
+"doc": "2026D59726"
+},
+"37077": {
+"w": "In de praktijk blijken sommige termijnen en procedures in de Omgevingswet projecten te vertragen.",
+"t": "Verbeteringen in de Omgevingswet",
+"u": "Past termijnen en procedures aan voor projecten in de leefomgeving.",
+"k": [
+"wonen",
+"politiek-bestuur"
+],
+"i": "tree",
+"doc": "2026D60115"
+},
+"37090": {
+"w": "Oproepen tot rellen verspreiden zich steeds vaker via internet. De politie mist daar nu duidelijke bevoegdheden voor.",
+"t": "Politie mag online informatie verzamelen bij dreigende rellen",
+"u": "Dat gebeurt onder verantwoordelijkheid van de burgemeester.",
+"k": [
+"veiligheid",
+"digitalisering-ai"
+],
+"i": "police-car",
+"doc": "2026D63811"
+},
+"37009": {
+"w": "Voor sommige uitkeringen aan gemeenten ontbreekt nog een basis in de wet.",
+"t": "Wettelijke basis voor geld van Justitie aan gemeenten",
+"u": "Het ministerie kan gemeenten zo geld geven voor een bepaald doel.",
+"k": [
+"veiligheid",
+"politiek-bestuur"
+],
+"i": "currency-eur",
+"doc": "2026D43097"
+},
+"37048": {
+"w": "Nederland moet nieuwe Europese regels over afval invoeren.",
+"t": "Producenten vaker verantwoordelijk voor hun afval",
+"u": "Online platforms moeten controleren of verkopers zich aan de regels houden.",
+"k": [
+"klimaat",
+"digitalisering-ai"
+],
+"i": "plant",
+"doc": "2026D53206"
+},
+"37089": {
+"w": "Uit de tweede evaluatie van de wet bleek dat de regels doelmatiger kunnen.",
+"t": "Aanpassing van de regels voor topinkomens",
+"u": "De regels voor hoge salarissen bij de overheid en publieke instellingen worden bijgesteld.",
+"k": [
+"politiek-bestuur",
+"economie-inkomen"
+],
+"i": "coins",
+"doc": "2026D63782"
+},
+"37010": {
+"w": "De regering vindt het verbod te ver gaan, omdat burgers volgens de Grondwet het recht hebben zich verkiesbaar te stellen.",
+"t": "Rechters mogen in de gemeenteraad blijven zitten",
+"u": "De Tweede Kamer had dat eerder verboden. Dit voorstel haalt dat verbod weer weg.",
+"k": [
+"veiligheid",
+"politiek-bestuur"
+],
+"i": "scales",
+"doc": "2026D43118"
+},
+"37087": {
+"w": "De manier waarop de SVB dit nu uitvoert, heeft nog geen basis in de wet.",
+"t": "Kindgeld voor gezinnen in meer dan één land",
+"u": "Legt vast hoe kindgebonden budget en kinderopvangtoeslag dan worden uitbetaald.",
+"k": [
+"economie-inkomen",
+"werk"
+],
+"i": "users-three",
+"doc": "2026D62838"
+},
+"37083": {
+"w": "Nederland moet Europese regels uitvoeren voor crises, zoals een pandemie.",
+"t": "Europese regels om de handel bij een crisis draaiende te houden",
+"u": "Goederen, diensten en werknemers moeten ook dan de grens over kunnen.",
+"k": [
+"economie-inkomen",
+"buitenland"
+],
+"i": "factory",
+"doc": "2026D61894"
+},
+"37091": {
+"w": "Nederland moet een Europese richtlijn over controle op schepen invoeren.",
+"t": "Strengere controle op buitenlandse schepen in havens",
+"u": "Past de Nederlandse wet aan op nieuwe Europese regels.",
+"k": [
+"verkeer"
+],
+"i": "boat",
+"doc": "2026D64037"
+},
+"37033": {
+"w": "Leegstand is een hardnekkig probleem en gemeenten willen meer mogelijkheden om er iets aan te doen.",
+"t": "Gemeenten kunnen leegstand beter aanpakken",
+"u": "De vergunning voor tijdelijke verhuur geldt straks maximaal twee jaar in plaats van vijf.",
+"k": [
+"wonen"
+],
+"i": "buildings",
+"doc": "2026D48948"
+},
+"37099": {
+"w": "De Europese regels over het innen van geld voor makers moeten beter in de wet komen.",
+"t": "Toezicht op organisaties die geld innen voor makers",
+"u": "Gaat over organisaties die auteursrechten beheren, bijvoorbeeld voor muziek.",
+"k": [
+"samenleven",
+"economie-inkomen"
+],
+"i": "copyright",
+"doc": "2026D66534"
+},
+"37072": {
+"w": "De regering wil het maken van de begroting moderner maken. De Tweede Kamer vroeg ook om een andere benoeming bij de Algemene Rekenkamer.",
+"t": "Andere regels voor de begroting en de Algemene Rekenkamer",
+"u": "Wijzigt hoe de begroting tot stand komt en hoe leden van de Rekenkamer worden benoemd.",
+"k": [
+"politiek-bestuur",
+"economie-inkomen"
+],
+"i": "calendar-check",
+"doc": "2026D59198"
+},
+"37095": {
+"w": "De indieners vinden dat je het Nederlanderschap door zeer ernstige daden moet kunnen verliezen.",
+"t": "Nederlanderschap intrekken bij meer misdrijven",
+"u": "Een voorstel van de Kamerleden Lammers en Schilder. Nederland zou daarvoor ook een verdrag moeten opzeggen.",
+"k": [
+"migratie-integratie",
+"veiligheid"
+],
+"i": "identification-card",
+"doc": "2026D64818"
+},
+"37014": {
+"w": "De indieners willen tegengaan dat ideologische of religieuze praktijken in de openbare ruimte doorgaan voor een demonstratie.",
+"t": "Strengere regels voor demonstraties en religieuze uitingen",
+"u": "Een voorstel van de Kamerleden Keijzer en Schilder om de Wet openbare manifestaties te wijzigen.",
+"k": [
+"veiligheid",
+"samenleven"
+],
+"i": "megaphone",
+"doc": "2026D44166"
+},
+"37101": {
+"w": "De indiener vindt dat te veel verplichte soorten woningen het bouwen vertragen.",
+"t": "Minder regels over welk soort woningen je moet bouwen",
+"u": "Een voorstel van Kamerlid Claassen. Alleen het aandeel sociale huur blijft verplicht.",
+"k": [
+"wonen"
+],
+"i": "buildings",
+"doc": "2026D67076"
+},
+"37027": {
+"w": "De indiener vindt dat abortus als zorg geregeld moet zijn. Volgens haar toelichting heeft de plek in het strafrecht geen nut.",
+"t": "Abortus uit het Wetboek van Strafrecht",
+"u": "Een voorstel van Kamerlid Vliegenthart om de regels uit 1984 te vernieuwen.",
+"k": [
+"zorg",
+"veiligheid"
+],
+"i": "heartbeat",
+"doc": "2026D46587"
+}
+}
+}

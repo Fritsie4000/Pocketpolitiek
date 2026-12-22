@@ -22,6 +22,8 @@ jobs:
         continue-on-error: true
       - run: python scripts/debatdirect.py
         continue-on-error: true
+      - run: python scripts/archief.py
+        continue-on-error: true
       - name: Commit als er iets gewijzigd is
         run: |
           git config user.name "kamerdata-bot"

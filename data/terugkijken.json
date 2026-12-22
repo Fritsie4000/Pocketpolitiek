@@ -9,7 +9,12 @@
    "duur": "06:44:56",
    "categorie": "bestuur",
    "start": "2026-12-17T15:02:27+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-17/bestuur/plenaire-zaal/energiearmoede-15-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-17/bestuur/plenaire-zaal/energiearmoede-15-00",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "klimaat",
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie",
@@ -18,7 +23,11 @@
    "duur": "00:34:22",
    "categorie": "landbouw",
    "start": "2026-12-17T14:28:05+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-17/landbouw/plenaire-zaal/spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-14-28"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-17/landbouw/plenaire-zaal/spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-14-28",
+   "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "o": [
+    "landbouw"
+   ]
   },
   {
    "titel": "Spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie",
@@ -27,7 +36,11 @@
    "duur": "03:55:24",
    "categorie": "landbouw",
    "start": "2026-12-17T10:15:49+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-17/landbouw/plenaire-zaal/spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-10-18"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-17/landbouw/plenaire-zaal/spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-10-18",
+   "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "o": [
+    "landbouw"
+   ]
   },
   {
    "titel": "Aruba, Curaçao en Sint-Maarten",
@@ -36,7 +49,11 @@
    "duur": "02:17:58",
    "categorie": "koninkrijksrelaties",
    "start": "2026-12-16T15:01:22+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/koninkrijksrelaties/troelstrazaal/aruba-curacao-en-sint-maarten-15-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/koninkrijksrelaties/troelstrazaal/aruba-curacao-en-sint-maarten-15-00",
+   "m": "Binnenlandse Zaken en Koninkrijksrelaties",
+   "o": [
+    "politiek-bestuur"
+   ]
   },
   {
    "titel": "Gevolgen AI voor het concurrentievermogen en de nationale veiligheid",
@@ -45,7 +62,13 @@
    "duur": "03:21:34",
    "categorie": "economie",
    "start": "2026-12-16T15:00:14+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/economie/wttewaall-van-stoetwegenzaal/gevolgen-ai-voor-het-concurrentievermogen-en-de-nationale-veiligheid-15-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/economie/wttewaall-van-stoetwegenzaal/gevolgen-ai-voor-het-concurrentievermogen-en-de-nationale-veiligheid-15-00",
+   "m": "Economische Zaken en Klimaat",
+   "o": [
+    "digitalisering-ai",
+    "veiligheid",
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie)",
@@ -54,7 +77,12 @@
    "duur": "11:54:28",
    "categorie": "landbouw-natuur-voedselkwaliteit",
    "start": "2026-12-16T14:04:49+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/landbouw-natuur-voedselkwaliteit/plenaire-zaal/wijziging-van-de-omgevingswet-spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-14-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/landbouw-natuur-voedselkwaliteit/plenaire-zaal/wijziging-van-de-omgevingswet-spoedwet-vervangen-omgevingswaarden-stikstofdepositie-door-omgevingswaarden-stikstofemissie-14-00",
+   "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "o": [
+    "politiek-bestuur",
+    "landbouw"
+   ]
   },
   {
    "titel": "Publieke gezondheidszorg / pandemische paraatheid (incl. PAIS)",
@@ -63,7 +91,11 @@
    "duur": "05:33:34",
    "categorie": "zorg-gezondheid",
    "start": "2026-12-16T13:31:07+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/thorbeckezaal/publieke-gezondheidszorg-pandemische-paraatheid-incl-pais-13-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/thorbeckezaal/publieke-gezondheidszorg-pandemische-paraatheid-incl-pais-13-30",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "zorg"
+   ]
   },
   {
    "titel": "Verkeersveiligheid",
@@ -72,7 +104,11 @@
    "duur": "03:30:30",
    "categorie": "infrastructuur-waterstaat",
    "start": "2026-12-16T13:01:38+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/infrastructuur-waterstaat/groen-van-prinstererzaal/verkeersveiligheid-13-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/infrastructuur-waterstaat/groen-van-prinstererzaal/verkeersveiligheid-13-00",
+   "m": "Infrastructuur en Waterstaat",
+   "o": [
+    "verkeer"
+   ]
   },
   {
    "titel": "Drugspreventie/verslavingszorg",
@@ -81,7 +117,12 @@
    "duur": "02:28:21",
    "categorie": "zorg-gezondheid",
    "start": "2026-12-16T11:35:09+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-drugspreventie-verslavingszorg-cd-26-11-11-50"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-drugspreventie-verslavingszorg-cd-26-11-11-50",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "veiligheid",
+    "zorg"
+   ]
   },
   {
    "titel": "Toekomstbestendig Stelsel Geneesmiddelen",
@@ -90,7 +131,11 @@
    "duur": "00:32:59",
    "categorie": "zorg-gezondheid",
    "start": "2026-12-16T11:02:08+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-toekomstbestendig-stelsel-geneesmiddelen-29-477-nr-995-11-20"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-toekomstbestendig-stelsel-geneesmiddelen-29-477-nr-995-11-20",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "zorg"
+   ]
   },
   {
    "titel": "Jongeren over stamceldonatie",
@@ -99,7 +144,11 @@
    "duur": "00:04:55",
    "categorie": "zorg-gezondheid",
    "start": "2026-12-16T10:54:51+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-jongeren-over-stamceldonatie-28140-129-11-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-jongeren-over-stamceldonatie-28140-129-11-00",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "zorg"
+   ]
   },
   {
    "titel": "Beleidsreactie op de evaluatie Wet ambulancezorgvoorzieningen",
@@ -108,7 +157,11 @@
    "duur": "00:09:11",
    "categorie": "zorg-gezondheid",
    "start": "2026-12-16T10:45:38+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-beleidsreactie-op-de-evaluatie-wet-ambulancezorgvoorzieningen-35-471-nr-45-10-45"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/zorg-gezondheid/plenaire-zaal/tweeminutendebat-beleidsreactie-op-de-evaluatie-wet-ambulancezorgvoorzieningen-35-471-nr-45-10-45",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "zorg"
+   ]
   },
   {
    "titel": "Participatiewet",
@@ -117,7 +170,11 @@
    "duur": "00:30:18",
    "categorie": "sociale-zaken-werk",
    "start": "2026-12-16T10:15:20+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/sociale-zaken-werk/plenaire-zaal/tweeminutendebat-participatiewet-cd-25-11-10-15"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/sociale-zaken-werk/plenaire-zaal/tweeminutendebat-participatiewet-cd-25-11-10-15",
+   "m": "Sociale Zaken en Werkgelegenheid",
+   "o": [
+    "werk"
+   ]
   },
   {
    "titel": "Sociale media en kinderrechten",
@@ -126,7 +183,11 @@
    "duur": "04:19:40",
    "categorie": "digitale-zaken",
    "start": "2026-12-16T10:02:08+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/digitale-zaken/troelstrazaal/sociale-media-en-kinderrechten-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-16/digitale-zaken/troelstrazaal/sociale-media-en-kinderrechten-10-00",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "digitalisering-ai"
+   ]
   },
   {
    "titel": "Wet voorzieningen verzorgingsplaatsen",
@@ -135,7 +196,11 @@
    "duur": "06:16:11",
    "categorie": "ruimte-en-infrastructuur",
    "start": "2026-12-15T17:51:46+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-15/ruimte-en-infrastructuur/plenaire-zaal/wet-voorzieningen-verzorgingsplaatsen-17-15"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-15/ruimte-en-infrastructuur/plenaire-zaal/wet-voorzieningen-verzorgingsplaatsen-17-15",
+   "m": "Infrastructuur en Waterstaat",
+   "o": [
+    "verkeer"
+   ]
   },
   {
    "titel": "Vreemdelingen- en asielbeleid",
@@ -144,7 +209,11 @@
    "duur": "00:41:36",
    "categorie": "migratie-en-integratie",
    "start": "2026-12-15T17:10:10+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-15/migratie-en-integratie/plenaire-zaal/vreemdelingen-en-asielbeleid-16-50"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-15/migratie-en-integratie/plenaire-zaal/vreemdelingen-en-asielbeleid-16-50",
+   "m": "Asiel en Migratie",
+   "o": [
+    "migratie-integratie"
+   ]
   },
   {
    "titel": "Regulier verblijf",
@@ -153,7 +222,11 @@
    "duur": "00:19:38",
    "categorie": "migratie-en-integratie",
    "start": "2026-12-15T16:50:32+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-15/migratie-en-integratie/plenaire-zaal/regulier-verblijf-16-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-15/migratie-en-integratie/plenaire-zaal/regulier-verblijf-16-30",
+   "m": "Asiel en Migratie",
+   "o": [
+    "migratie-integratie"
+   ]
   },
   {
    "titel": "Wetgevingsoverleg over de novelle schrappen arbeidsmarkttoets voor de Europese blauwe kaart",
@@ -162,7 +235,12 @@
    "duur": "02:43:34",
    "categorie": "internationaal",
    "start": "2026-12-14T16:30:15+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-14/internationaal/thorbeckezaal/wetgevingsoverleg-over-de-novelle-europese-blauwe-kaart-kamerstuk-36972-16-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-14/internationaal/thorbeckezaal/wetgevingsoverleg-over-de-novelle-europese-blauwe-kaart-kamerstuk-36972-16-30",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "werk",
+    "buitenland"
+   ]
   },
   {
    "titel": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne organisatie en financiën, evenals regels met betrekking tot het toezicht en het...",
@@ -171,7 +249,11 @@
    "duur": "06:36:55",
    "categorie": "bestuur",
    "start": "2026-12-14T10:00:50+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-14/bestuur/troelstrazaal/wet-op-de-politieke-partijen-antwoord-1e-termijn-2e-termijn-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-14/bestuur/troelstrazaal/wet-op-de-politieke-partijen-antwoord-1e-termijn-2e-termijn-10-00",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "politiek-bestuur"
+   ]
   },
   {
    "titel": "Wet vervanging abonnementstarief Wmo 2015",
@@ -180,7 +262,11 @@
    "duur": "07:44:33",
    "categorie": "bestuur",
    "start": "2026-12-10T17:15:35+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/bestuur/plenaire-zaal/wijziging-van-de-wet-maatschappelijke-ondersteuning-2015-teneinde-gemeenten-in-staat-te-stellen-voor-meer-voorzieningen-een-eigen-bijdrage-van-de-client-te-vragen-die-afhankelijk-is-van-zijn-15-20"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/bestuur/plenaire-zaal/wijziging-van-de-wet-maatschappelijke-ondersteuning-2015-teneinde-gemeenten-in-staat-te-stellen-voor-meer-voorzieningen-een-eigen-bijdrage-van-de-client-te-vragen-die-afhankelijk-is-van-zijn-15-20",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "zorg"
+   ]
   },
   {
    "titel": "Europese top d.d. 17-18 december 2026",
@@ -189,7 +275,11 @@
    "duur": "01:37:24",
    "categorie": "internationaal",
    "start": "2026-12-10T13:56:36+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/europese-top-van-17-en-18-december-2026-14-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/europese-top-van-17-en-18-december-2026-14-00",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "buitenland"
+   ]
   },
   {
    "titel": "Europese top d.d. 17-18 december 2026",
@@ -198,7 +288,11 @@
    "duur": "02:34:45",
    "categorie": "internationaal",
    "start": "2026-12-10T11:17:55+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/europese-top-van-17-en-18-december-2026-10-40"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/europese-top-van-17-en-18-december-2026-10-40",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "buitenland"
+   ]
   },
   {
    "titel": "Raad Buitenlandse Zaken d.d. 14 december 2026",
@@ -207,7 +301,11 @@
    "duur": "00:26:12",
    "categorie": "internationaal",
    "start": "2026-12-10T10:51:43+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/onder-voorbehoud-raad-buitenlandse-zaken-dd-14-december-2026-10-40"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/onder-voorbehoud-raad-buitenlandse-zaken-dd-14-december-2026-10-40",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "buitenland"
+   ]
   },
   {
    "titel": "Landbouw- en Visserijraad d.d. 14-15 december 2026",
@@ -216,7 +314,12 @@
    "duur": "00:36:37",
    "categorie": "internationaal",
    "start": "2026-12-10T10:15:06+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/onder-voorbehoud-landbouw-en-visserijraad-dd-14-en-15-december-2026-10-17"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/internationaal/plenaire-zaal/onder-voorbehoud-landbouw-en-visserijraad-dd-14-en-15-december-2026-10-17",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "landbouw",
+    "buitenland"
+   ]
   },
   {
    "titel": "Digitale autonomie",
@@ -225,7 +328,12 @@
    "duur": "03:17:18",
    "categorie": "binnenlandse-zaken",
    "start": "2026-12-10T09:34:14+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/binnenlandse-zaken/klompezaal/digitale-autonomie-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/binnenlandse-zaken/klompezaal/digitale-autonomie-10-00",
+   "m": "Binnenlandse Zaken en Koninkrijksrelaties",
+   "o": [
+    "digitalisering-ai",
+    "politiek-bestuur"
+   ]
   },
   {
    "titel": "Vreemdelingen- en asielbeleid",
@@ -234,7 +342,12 @@
    "duur": "03:19:12",
    "categorie": "justitie-veiligheid",
    "start": "2026-12-10T09:31:07+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/justitie-veiligheid/troelstrazaal/vreemdelingen-en-asielbeleid-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-10/justitie-veiligheid/troelstrazaal/vreemdelingen-en-asielbeleid-10-00",
+   "m": "Justitie en Veiligheid",
+   "o": [
+    "migratie-integratie",
+    "veiligheid"
+   ]
   },
   {
    "titel": "Najaarsnota 2026",
@@ -243,7 +356,11 @@
    "duur": "04:53:27",
    "categorie": "financien",
    "start": "2026-12-09T16:46:02+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/financien/plenaire-zaal/najaarsnota-2026-37060-1-16-45"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/financien/plenaire-zaal/najaarsnota-2026-37060-1-16-45",
+   "m": "Financiën",
+   "o": [
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Eurogroep/Ecofin-Raad d.d. 10 en 11 december 2026",
@@ -252,7 +369,11 @@
    "duur": "00:10:20",
    "categorie": "financien",
    "start": "2026-12-09T16:35:42+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/financien/plenaire-zaal/tweeminutendebat-eurogroep-ecofinraad-dd-10-en-11-december-2026-cd-3-12-16-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/financien/plenaire-zaal/tweeminutendebat-eurogroep-ecofinraad-dd-10-en-11-december-2026-cd-3-12-16-30",
+   "m": "Financiën",
+   "o": [
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Natuur",
@@ -261,7 +382,11 @@
    "duur": "04:16:42",
    "categorie": "landbouw-natuur-voedselkwaliteit",
    "start": "2026-12-09T14:01:04+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/landbouw-natuur-voedselkwaliteit/troelstrazaal/natuur-14-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/landbouw-natuur-voedselkwaliteit/troelstrazaal/natuur-14-00",
+   "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "o": [
+    "landbouw"
+   ]
   },
   {
    "titel": "Arbeidsmigratie",
@@ -270,7 +395,12 @@
    "duur": "03:40:53",
    "categorie": "sociale-zaken-werk",
    "start": "2026-12-09T14:00:33+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/sociale-zaken-werk/groen-van-prinstererzaal/arbeidsmigratie-14-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/sociale-zaken-werk/groen-van-prinstererzaal/arbeidsmigratie-14-00",
+   "m": "Sociale Zaken en Werkgelegenheid",
+   "o": [
+    "migratie-integratie",
+    "werk"
+   ]
   },
   {
    "titel": "VN-verdrag Handicap",
@@ -279,7 +409,12 @@
    "duur": "02:46:02",
    "categorie": "zorg-en-gezondheid",
    "start": "2026-12-09T13:49:40+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/zorg-en-gezondheid/plenaire-zaal/vn-verdrag-handicap-13-45"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/zorg-en-gezondheid/plenaire-zaal/vn-verdrag-handicap-13-45",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "buitenland",
+    "zorg"
+   ]
   },
   {
    "titel": "VN-verdrag Handicap",
@@ -288,7 +423,12 @@
    "duur": "02:15:11",
    "categorie": "zorg-en-gezondheid",
    "start": "2026-12-09T11:30:01+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/zorg-en-gezondheid/plenaire-zaal/vn-verdrag-handicap-11-10"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/zorg-en-gezondheid/plenaire-zaal/vn-verdrag-handicap-11-10",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "buitenland",
+    "zorg"
+   ]
   },
   {
    "titel": "Dakloosheid",
@@ -297,7 +437,11 @@
    "duur": "00:55:08",
    "categorie": "huisvesting",
    "start": "2026-12-09T10:34:53+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/huisvesting/plenaire-zaal/tweeminutendebat-dakloosheid-cd-11-11-10-40"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/huisvesting/plenaire-zaal/tweeminutendebat-dakloosheid-cd-11-11-10-40",
+   "m": "Volkshuisvesting en Ruimtelijke Ordening",
+   "o": [
+    "wonen"
+   ]
   },
   {
    "titel": "Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026",
@@ -306,7 +450,11 @@
    "duur": "00:18:18",
    "categorie": "overig",
    "start": "2026-12-09T10:16:35+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/overig/plenaire-zaal/onder-voorbehoud-tweeminutendebat-energieraad-formeel-dd-10-december-2026-en-klimaatonderwerpen-milieuraad-formeel-dd-11-december-2026-cd-8-12-10-15"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/overig/plenaire-zaal/onder-voorbehoud-tweeminutendebat-energieraad-formeel-dd-10-december-2026-en-klimaatonderwerpen-milieuraad-formeel-dd-11-december-2026-cd-8-12-10-15",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "klimaat"
+   ]
   },
   {
    "titel": "Zeden en (on)veiligheid van vrouwen",
@@ -315,7 +463,11 @@
    "duur": "03:03:57",
    "categorie": "justitie-veiligheid",
    "start": "2026-12-09T10:00:51+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/justitie-veiligheid/troelstrazaal/zeden-en-onveiligheid-van-vrouwen-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/justitie-veiligheid/troelstrazaal/zeden-en-onveiligheid-van-vrouwen-10-00",
+   "m": "Justitie en Veiligheid",
+   "o": [
+    "veiligheid"
+   ]
   },
   {
    "titel": "Spoorveiligheid en ERTMS",
@@ -324,7 +476,11 @@
    "duur": "03:11:06",
    "categorie": "infrastructuur-waterstaat",
    "start": "2026-12-09T10:00:50+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/infrastructuur-waterstaat/suze-groenewegzaal/spoorveiligheid-en-ertms-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/infrastructuur-waterstaat/suze-groenewegzaal/spoorveiligheid-en-ertms-10-00",
+   "m": "Infrastructuur en Waterstaat",
+   "o": [
+    "verkeer"
+   ]
   },
   {
    "titel": "Mbo, onderwijskwaliteit en studiefinanciering",
@@ -333,7 +489,11 @@
    "duur": "03:30:50",
    "categorie": "onderwijs-cultuur-wetenschap",
    "start": "2026-12-09T10:00:10+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/onderwijs-cultuur-wetenschap/thorbeckezaal/mbo-onderwijskwaliteit-en-studiefinanciering-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-09/onderwijs-cultuur-wetenschap/thorbeckezaal/mbo-onderwijskwaliteit-en-studiefinanciering-10-00",
+   "m": "Onderwijs, Cultuur en Wetenschap",
+   "o": [
+    "onderwijs"
+   ]
   },
   {
    "titel": "Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026",
@@ -342,7 +502,11 @@
    "duur": "02:20:09",
    "categorie": "klimaat",
    "start": "2026-12-08T18:03:57+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-08/klimaat/groen-van-prinstererzaal/energieraad-formeel-dd-10-december-2026-en-klimaatonderwerpen-milieuraad-formeel-dd-11-december-2026-18-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-08/klimaat/groen-van-prinstererzaal/energieraad-formeel-dd-10-december-2026-en-klimaatonderwerpen-milieuraad-formeel-dd-11-december-2026-18-00",
+   "m": "Klimaat en Groene Groei",
+   "o": [
+    "klimaat"
+   ]
   },
   {
    "titel": "Begroting Justitie en Veiligheid 2027",
@@ -351,7 +515,11 @@
    "duur": "05:22:32",
    "categorie": "financien",
    "start": "2026-12-08T16:37:07+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-08/financien/plenaire-zaal/begroting-justitie-en-veiligheid-37020-vi-voortzetting-16-35"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-08/financien/plenaire-zaal/begroting-justitie-en-veiligheid-37020-vi-voortzetting-16-35",
+   "m": "Financiën",
+   "o": [
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Milieuraad d.d. 11 december 2026",
@@ -360,7 +528,12 @@
    "duur": "00:21:02",
    "categorie": "natuur-en-milieu",
    "start": "2026-12-08T16:16:05+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-08/natuur-en-milieu/plenaire-zaal/onder-voorbehoud-tweeminutendebat-milieuraad-dd-11-december-2026-2026z26018-16-15"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-08/natuur-en-milieu/plenaire-zaal/onder-voorbehoud-tweeminutendebat-milieuraad-dd-11-december-2026-2026z26018-16-15",
+   "m": "Infrastructuur en Waterstaat",
+   "o": [
+    "klimaat",
+    "verkeer"
+   ]
   },
   {
    "titel": "Regels voor financiering, transparantie en toezicht politieke partijen (1e termijn Kamer)",
@@ -369,7 +542,11 @@
    "duur": "07:44:22",
    "categorie": "binnenlandse-zaken",
    "start": "2026-12-07T14:01:15+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-07/binnenlandse-zaken/thorbeckezaal/regels-voor-financiering-transparantie-en-toezicht-politieke-partijen-1e-termijn-kamer-14-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-07/binnenlandse-zaken/thorbeckezaal/regels-voor-financiering-transparantie-en-toezicht-politieke-partijen-1e-termijn-kamer-14-00",
+   "m": "Binnenlandse Zaken en Koninkrijksrelaties",
+   "o": [
+    "politiek-bestuur"
+   ]
   },
   {
    "titel": "Postennet",
@@ -378,7 +555,11 @@
    "duur": "02:35:21",
    "categorie": "internationaal",
    "start": "2026-12-07T10:05:21+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-07/internationaal/troelstrazaal/wetgevingsoverleg-postennet-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-07/internationaal/troelstrazaal/wetgevingsoverleg-postennet-10-00",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "buitenland"
+   ]
   },
   {
    "titel": "Meerjarenprogramma Infrastructuur, Ruimte en Transport (MIRT)",
@@ -387,7 +568,11 @@
    "duur": "07:29:04",
    "categorie": "infrastructuur-waterstaat",
    "start": "2026-12-07T10:02:25+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-07/infrastructuur-waterstaat/groen-van-prinstererzaal/meerjarenprogramma-infrastructuur-ruimte-en-transport-mirt-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-07/infrastructuur-waterstaat/groen-van-prinstererzaal/meerjarenprogramma-infrastructuur-ruimte-en-transport-mirt-10-00",
+   "m": "Infrastructuur en Waterstaat",
+   "o": [
+    "verkeer"
+   ]
   },
   {
    "titel": "Artikel 100-brief inzake een Nederlandse bijdrage aan ASPIDES",
@@ -396,7 +581,11 @@
    "duur": "00:50:55",
    "categorie": "overig",
    "start": "2026-12-03T22:27:29+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/artikel-100-brief-inzake-een-nederlandse-bijdrage-aan-aspides-korte-plenaire-afronding-23-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/artikel-100-brief-inzake-een-nederlandse-bijdrage-aan-aspides-korte-plenaire-afronding-23-00",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "defensie"
+   ]
   },
   {
    "titel": "Artikel 100-brief Nederlandse bijdrage aan ASPIDES",
@@ -405,7 +594,12 @@
    "duur": "01:58:11",
    "categorie": "internationaal",
    "start": "2026-12-03T16:31:05+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/internationaal/wttewaall-van-stoetwegenzaal/artikel-100-brief-nederlandse-bijdrage-aan-aspides-16-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/internationaal/wttewaall-van-stoetwegenzaal/artikel-100-brief-nederlandse-bijdrage-aan-aspides-16-30",
+   "m": "Buitenlandse Zaken",
+   "o": [
+    "defensie",
+    "buitenland"
+   ]
   },
   {
    "titel": "Begroting Sociale Zaken en Werkgelegenheid 2027",
@@ -414,7 +608,11 @@
    "duur": "06:43:02",
    "categorie": "overig",
    "start": "2026-12-03T15:44:27+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-37020-xv-voortzetting-15-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-37020-xv-voortzetting-15-30",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "werk"
+   ]
   },
   {
    "titel": "Begroting Volkshuisvesting en Ruimtelijke Ordening 2027",
@@ -423,7 +621,11 @@
    "duur": "01:26:39",
    "categorie": "overig",
    "start": "2026-12-03T14:17:48+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-volkshuisvesting-en-ruimtelijke-ordening-2027-voortzettting-13-55"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-volkshuisvesting-en-ruimtelijke-ordening-2027-voortzettting-13-55",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "wonen"
+   ]
   },
   {
    "titel": "Spoor",
@@ -432,7 +634,11 @@
    "duur": "03:41:32",
    "categorie": "infrastructuur-waterstaat",
    "start": "2026-12-03T13:00:56+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/infrastructuur-waterstaat/suze-groenewegzaal/spoor-13-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/infrastructuur-waterstaat/suze-groenewegzaal/spoor-13-00",
+   "m": "Infrastructuur en Waterstaat",
+   "o": [
+    "verkeer"
+   ]
   },
   {
    "titel": "Begroting Volkshuisvesting en Ruimtelijke Ordening 2027",
@@ -441,7 +647,11 @@
    "duur": "03:59:28",
    "categorie": "overig",
    "start": "2026-12-03T10:15:50+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-volkshuisvesting-en-ruimtelijke-ordening-37020-xxii-voortzettting-10-16"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-volkshuisvesting-en-ruimtelijke-ordening-37020-xxii-voortzettting-10-16",
+   "m": "Geen ministerie gekoppeld",
+   "o": [
+    "wonen"
+   ]
   },
   {
    "titel": "Leveringszekerheid",
@@ -450,7 +660,11 @@
    "duur": "04:04:19",
    "categorie": "klimaat",
    "start": "2026-12-03T10:02:44+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/klimaat/thorbeckezaal/leveringszekerheid-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/klimaat/thorbeckezaal/leveringszekerheid-10-00",
+   "m": "Klimaat en Groene Groei",
+   "o": [
+    "klimaat"
+   ]
   },
   {
    "titel": "Eurogroep/Ecofin-Raad d.d. 10 en 11 december 2026",
@@ -459,7 +673,11 @@
    "duur": "02:32:57",
    "categorie": "financien",
    "start": "2026-12-03T10:01:10+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/financien/troelstrazaal/eurogroep-ecofinraad-dd-10-en-vrijdag-11-december-2026-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/financien/troelstrazaal/eurogroep-ecofinraad-dd-10-en-vrijdag-11-december-2026-10-00",
+   "m": "Financiën",
+   "o": [
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Voorstel van wet van het lid Ouwehand tot wijziging van de Wet dieren en de Wet op de economische delicten in verband met het uitfaseren van de bio-industrie en het waarborgen van een dierwaardige...",
@@ -468,7 +686,12 @@
    "duur": "02:50:52",
    "categorie": "landbouw-natuur-voedselkwaliteit",
    "start": "2026-12-02T18:31:32+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/landbouw-natuur-voedselkwaliteit/plenaire-zaal/voorstel-van-wet-van-het-lid-ouwehand-tot-wijziging-van-de-wet-dieren-en-de-wet-op-de-economische-delicten-in-verband-met-het-uitfaseren-van-de-bio-industrie-en-het-waarborgen-van-een-dierwaardige-18-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/landbouw-natuur-voedselkwaliteit/plenaire-zaal/voorstel-van-wet-van-het-lid-ouwehand-tot-wijziging-van-de-wet-dieren-en-de-wet-op-de-economische-delicten-in-verband-met-het-uitfaseren-van-de-bio-industrie-en-het-waarborgen-van-een-dierwaardige-18-30",
+   "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+   "o": [
+    "landbouw",
+    "economie-inkomen"
+   ]
   },
   {
    "titel": "Begroting Sociale Zaken en Werkgelegenheid 2027 1TK",
@@ -477,7 +700,11 @@
    "duur": "03:57:36",
    "categorie": "sociale-zaken-werk",
    "start": "2026-12-02T13:32:24+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/sociale-zaken-werk/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-2027-1tk-13-45"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/sociale-zaken-werk/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-2027-1tk-13-45",
+   "m": "Sociale Zaken en Werkgelegenheid",
+   "o": [
+    "werk"
+   ]
   },
   {
    "titel": "Langdurige zorg",
@@ -486,7 +713,11 @@
    "duur": "04:46:12",
    "categorie": "zorg-gezondheid",
    "start": "2026-12-02T13:32:08+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/zorg-gezondheid/thorbeckezaal/langdurige-zorg-13-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/zorg-gezondheid/thorbeckezaal/langdurige-zorg-13-30",
+   "m": "Volksgezondheid, Welzijn en Sport",
+   "o": [
+    "zorg"
+   ]
   },
   {
    "titel": "Onderwijskwaliteit, curriculum en basisvaardigheden",
@@ -495,7 +726,11 @@
    "duur": "04:29:05",
    "categorie": "onderwijs-cultuur-wetenschap",
    "start": "2026-12-02T13:00:35+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/onderwijs-cultuur-wetenschap/troelstrazaal/onderwijskwaliteit-curriculum-en-basisvaardigheden-13-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/onderwijs-cultuur-wetenschap/troelstrazaal/onderwijskwaliteit-curriculum-en-basisvaardigheden-13-00",
+   "m": "Onderwijs, Cultuur en Wetenschap",
+   "o": [
+    "onderwijs"
+   ]
   },
   {
    "titel": "Begroting Sociale Zaken en Werkgelegenheid 2027 1TK",
@@ -504,7 +739,11 @@
    "duur": "03:14:17",
    "categorie": "sociale-zaken-werk",
    "start": "2026-12-02T10:16:58+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/sociale-zaken-werk/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-37020-xv-1tk-10-30"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/sociale-zaken-werk/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-37020-xv-1tk-10-30",
+   "m": "Sociale Zaken en Werkgelegenheid",
+   "o": [
+    "werk"
+   ]
   },
   {
    "titel": "JBZ-Raad in Brussel d.d. 3 en 4 december 2026",
@@ -513,7 +752,11 @@
    "duur": "01:58:03",
    "categorie": "justitie-veiligheid",
    "start": "2026-12-02T10:03:10+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/justitie-veiligheid/groen-van-prinstererzaal/jbz-raad-in-brussel-op-3-en-4-december-2026-10-00"
+   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/justitie-veiligheid/groen-van-prinstererzaal/jbz-raad-in-brussel-op-3-en-4-december-2026-10-00",
+   "m": "Justitie en Veiligheid",
+   "o": [
+    "veiligheid"
+   ]
   }
  ],
  "links": {

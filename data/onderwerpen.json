@@ -225,7 +225,7 @@
   },
   {
    "id": "samenleven",
-   "naam": "Samenleven",
+   "naam": "Samenleving, cultuur en sport",
    "items": []
   },
   {
@@ -250,7 +250,7 @@
   },
   {
    "id": "klimaat",
-   "naam": "Klimaat",
+   "naam": "Klimaat en energie",
    "items": []
   },
   {
@@ -1571,6 +1571,16 @@
   {
    "id": "digitalisering-ai",
    "naam": "Digitalisering en AI",
+   "items": []
+  },
+  {
+   "id": "verkeer",
+   "naam": "Verkeer en water",
+   "items": []
+  },
+  {
+   "id": "veiligheid",
+   "naam": "Veiligheid en justitie",
    "items": []
   },
   {
