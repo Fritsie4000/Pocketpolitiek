@@ -1,0 +1,1577 @@
+{
+ "bron": "Onderwerpen gebaseerd op onderzoek van het Sociaal en Cultureel Planbureau (SCP) naar wat mensen belangrijk vinden. De volgorde volgt niet de exacte ranglijst van één meting.",
+ "status": "Buitenland en Wonen: eerste versie. Titels en uitleg zijn geschreven op basis van de officiële titel, niet van de tekst. Nog niet nagelezen.",
+ "onderwerpen": [
+  {
+   "id": "migratie-integratie",
+   "naam": "Migratie en integratie",
+   "items": []
+  },
+  {
+   "id": "wonen",
+   "naam": "Wonen",
+   "items": [
+    {
+     "type": "wet",
+     "nummer": "2026Z21841",
+     "datum": "2026-10-09",
+     "titel_nl": "Huurregels en huurtoeslag: nieuwe afspraken over wonen tot 2035",
+     "uitleg_nl": "Dit wetsvoorstel past de Woningwet, de huurprijsregels en de huurtoeslag aan op de nationale afspraken over wonen voor 2025 tot 2035.",
+     "titel_officieel": "Wijziging van de Woningwet, de Uitvoeringswet huurprijzen woonruimte en de Wet op de huurtoeslag in verband met de nationale prestatieafspraken 2025-2035",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z21841",
+     "uitkomst": ""
+    },
+    {
+     "type": "wet",
+     "nummer": "2026Z25175",
+     "datum": "2026-11-16",
+     "titel_nl": "Woningcorporaties ook mogelijk op Bonaire, Sint Eustatius en Saba",
+     "uitleg_nl": "Instellingen op de Caribische delen van Nederland kunnen straks worden toegelaten als woningcorporatie.",
+     "titel_officieel": "Wijziging van de Woningwet en de Wet op het overleg huurders verhuurder in verband met het kunnen toelaten van instellingen tot het stelsel van woningcorporaties op Bonaire, Sint Eustatius en Saba (Woningwet BES)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z25175",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A09121",
+     "datum": "2027-02-01",
+     "titel_nl": "Regels voor hospitaverhuur worden aangepast",
+     "uitleg_nl": "Hospitaverhuur is wonen met een ander in diens huis. Dit debat gaat over aangepaste regels daarvoor in het Burgerlijk Wetboek.",
+     "titel_officieel": "Wijziging van Boek 7 van het Burgerlijk Wetboek en enkele andere wetten in verband met de aanpassing van de regeling van hospitaverhuur en enkele andere wijzigingen (36992)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A09121",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27235",
+     "datum": "2026-12-03",
+     "titel_nl": "Gemeenten mogen verkoop van sociale huur niet extra beperken",
+     "uitleg_nl": "De motie vraagt gemeenten geen extra beperkingen of voorwaarden op te leggen als corporaties sociale huurwoningen verkopen.",
+     "titel_officieel": "Motie over erop inzetten dat gemeenten geen aanvullende beperkingen of voorwaarden opleggen bij de verkoop van sociale huurwoningen door woningcorporaties",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27235",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z19746",
+     "datum": "2026-09-23",
+     "titel_nl": "Geen inkomensafhankelijke huurverhoging",
+     "uitleg_nl": "De motie vraagt de regering de inkomensafhankelijke huurverhoging niet in te voeren.",
+     "titel_officieel": "Motie over de inkomensafhankelijke huurverhoging niet invoeren",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z19746",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z22514",
+     "datum": "2026-10-15",
+     "titel_nl": "Recreatiewoningen: regel tegen permanent bewonen alsnog invoeren",
+     "uitleg_nl": "De motie wil alsnog een regel invoeren die permanente bewoning van recreatiewoningen tegengaat.",
+     "titel_officieel": "Motie over de instructieregel permanente bewoning recreatiewoningen alsnog invoeren",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z22514",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z19589",
+     "datum": "2026-09-22",
+     "titel_nl": "Funderingsrisico bekend maken bij elke woning te koop",
+     "uitleg_nl": "Bij iedere woning die te koop wordt aangeboden moet het risico op een slechte fundering kenbaar zijn.",
+     "titel_officieel": "Motie over garanderen dat het funderingsrisico kenbaar wordt gemaakt bij iedere woning die te koop wordt aangeboden",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z19589",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z19591",
+     "datum": "2026-09-22",
+     "titel_nl": "Staat van de fundering pas openbaar maken na goed onderzoek",
+     "uitleg_nl": "De motie wil dat de staat van de fundering van een woning pas openbaar wordt gemaakt als de kwaliteit voldoende is vastgesteld.",
+     "titel_officieel": "Motie over de staat van de fundering van een woning pas openbaar maken als de kwaliteit voldoende is vastgesteld",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z19591",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z19590",
+     "datum": "2026-09-22",
+     "titel_nl": "Woningrisico's uitbreiden met droogte, hitte en bodemdaling",
+     "uitleg_nl": "Het risicoprofiel van een woning moet ook droogte, wateroverlast, bodemdaling en hitte omvatten.",
+     "titel_officieel": "Motie over het risicoprofiel van de woning verbreden tot droogte, wateroverlast, bodemdaling en hitte",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z19590",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z19593",
+     "datum": "2026-09-22",
+     "titel_nl": "Nieuwe woningen om bestaande gebouwen op te knappen",
+     "uitleg_nl": "De motie vraagt een landelijk kader om de opbrengst van nieuwe woningbouw te gebruiken voor herstel en verbetering van bestaande gebouwen.",
+     "titel_officieel": "Motie over een landelijk toepasbaar kader om de ontwikkelwaarde van woningtoevoeging te benutten voor noodzakelijk herstel en verbetering van bestaande gebouwen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z19593",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27236",
+     "datum": "2026-12-03",
+     "titel_nl": "Voorrang voor woningbouw in Oss bij vrijvallend geld",
+     "uitleg_nl": "De motie vraagt voorrang voor een woningbouwlocatie in Oss als er geld vrijvalt uit de WoMo-middelen.",
+     "titel_officieel": "Motie over het met voorrang aanmerken van de woningbouwlocatie in Oss voor eventuele vrijval vanuit de WoMo-middelen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27236",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27259",
+     "datum": "2026-12-03",
+     "titel_nl": "Wooncoöperaties ook op de Caribische eilanden mogelijk maken",
+     "uitleg_nl": "De motie vraagt wooncoöperaties op te nemen in de Woningwet BES, zodat ze op de BES-eilanden kunnen bestaan.",
+     "titel_officieel": "Motie over de wooncoöperatie voor de BES-eilanden opnemen in de Woningwet BES",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27259",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27255",
+     "datum": "2026-12-03",
+     "titel_nl": "Goed verhuurderschap ook handhaven bij grote verhuurders",
+     "uitleg_nl": "De motie vraagt een landelijke aanpak om de Wet goed verhuurderschap te handhaven bij verhuurders die in meerdere gemeenten actief zijn.",
+     "titel_officieel": "Motie over een landelijke aanpak om de Wet goed verhuurderschap te handhaven bij verhuurders die in meerdere gemeenten actief zijn",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27255",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27258",
+     "datum": "2026-12-03",
+     "titel_nl": "Onderhoudsplan verplicht in goed verhuurderschap",
+     "uitleg_nl": "Een meerjarig onderhoudsplan moet onderdeel worden van de basisnorm in de Wet goed verhuurderschap.",
+     "titel_officieel": "Motie over een meerjarig onderhoudsplan onderdeel maken van de landelijke basisnorm in de Wet goed verhuurderschap",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27258",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27227",
+     "datum": "2026-12-03",
+     "titel_nl": "Meer geld voor grote woningbouwlocaties",
+     "uitleg_nl": "De motie vraagt te onderzoeken hoe het aandeel middelen voor grootschalige woningbouwlocaties de komende jaren kan stijgen.",
+     "titel_officieel": "Motie over bezien op welke wijze het aandeel middelen voor grootschalige woningbouwlocaties de komende jaren kan stijgen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27227",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27244",
+     "datum": "2026-12-03",
+     "titel_nl": "Verhuurbemiddelaars moeten discriminatie melden",
+     "uitleg_nl": "Verhuurbemiddelaars moeten een melding doen als verhuurders discriminerende verzoeken doen.",
+     "titel_officieel": "Motie over een meldplicht voor verhuurbemiddelaars die discriminerende verzoeken van verhuurders ontvangen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27244",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27933",
+     "datum": "2026-12-09",
+     "titel_nl": "Slachtoffers van huiselijk geweld krijgen sociale huur zonder onterechte eisen",
+     "uitleg_nl": "Bij de toewijzing van sociale huurwoningen aan slachtoffers van huiselijk geweld moeten onterechte eisen direct stoppen.",
+     "titel_officieel": "Motie over per direct stoppen met onterechte eisen bij toewijzing van sociale huurwoning aan slachtoffers van huiselijk geweld",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27933",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27929",
+     "datum": "2026-12-09",
+     "titel_nl": "Wonen eerst: concrete doelen en geoormerkt geld voor opvang",
+     "uitleg_nl": "Wonen moet het uitgangspunt van de maatschappelijke opvang worden, met concrete tussendoelen en geld dat daarvoor is bestemd.",
+     "titel_officieel": "Motie over wonen leidend maken, concrete tussendoelen afspreken en NAD-middelen geoormerkt inzetten",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27929",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27931",
+     "datum": "2026-12-09",
+     "titel_nl": "Startmotor Wonen Eerst Jongeren verder uitbreiden",
+     "uitleg_nl": "De motie vraagt een plan om de Startmotor Wonen Eerst Jongeren verder op te schalen.",
+     "titel_officieel": "Motie over een plan voor de verdere opschaling van de Startmotor Wonen Eerst Jongeren",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27931",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27934",
+     "datum": "2026-12-09",
+     "titel_nl": "Wonen Eerst Jongeren ook in meer gemeenten",
+     "uitleg_nl": "De motie vraagt te bekijken hoe de Startmotor Wonen Eerst Jongeren kan worden voortgezet en naar meer gemeenten kan worden uitgebreid.",
+     "titel_officieel": "Motie over bezien hoe de Startmotor Wonen Eerst Jongeren voortgezet en uitgebreid kan worden naar meer gemeenten",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27934",
+     "uitkomst": ""
+    }
+   ]
+  },
+  {
+   "id": "zorg",
+   "naam": "Zorg",
+   "items": []
+  },
+  {
+   "id": "politiek-bestuur",
+   "naam": "Politiek en bestuur",
+   "items": []
+  },
+  {
+   "id": "samenleven",
+   "naam": "Samenleven",
+   "items": []
+  },
+  {
+   "id": "economie-inkomen",
+   "naam": "Economie en inkomen",
+   "items": []
+  },
+  {
+   "id": "werk",
+   "naam": "Werk",
+   "items": []
+  },
+  {
+   "id": "onderwijs",
+   "naam": "Onderwijs",
+   "items": []
+  },
+  {
+   "id": "klimaat",
+   "naam": "Klimaat",
+   "items": []
+  },
+  {
+   "id": "buitenland",
+   "naam": "Buitenland",
+   "items": [
+    {
+     "type": "wet",
+     "nummer": "2026Z22662",
+     "datum": "2026-10-20",
+     "titel_nl": "Grensverdrag op zee met Sint Kitts en Nevis",
+     "uitleg_nl": "Het verdrag legt de grens op zee vast tussen het Koninkrijk en Saint Kitts en Nevis.",
+     "titel_officieel": "Goedkeuring van het op 4 april 2024 te Basseterre, Saint Kitts en Nevis, tot stand gekomen Verdrag tussen het Koninkrijk der Nederlanden en de Federatie van Saint Kitts en Nevis inzake maritieme afbakening",
+     "uitkomst": "nog niet gestemd",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z22662"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08121",
+     "datum": "2026-12-10",
+     "titel_nl": "Debat over de Europese top van december",
+     "uitleg_nl": "Debat in de Kamer over de bijeenkomst van EU-regeringsleiders van 17 en 18 december 2026.",
+     "titel_officieel": "Debat over de Europese top van 17 en 18 december 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08121"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A09627",
+     "datum": "2027-01-18",
+     "titel_nl": "Debat over de Europese top van januari",
+     "uitleg_nl": "Debat in de Kamer over de bijeenkomst van EU-regeringsleiders van 21 en 22 januari 2027.",
+     "titel_officieel": "Debat over de Europese top van 21 en 22 januari 2027",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A09627"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A01079",
+     "datum": "2026-10-08",
+     "titel_nl": "Overleg over de EU-ministers van Buitenlandse Zaken, oktober",
+     "uitleg_nl": "Commissiedebat voorafgaand aan de Raad Buitenlandse Zaken van 12 oktober 2026, de vergadering van EU-ministers van Buitenlandse Zaken.",
+     "titel_officieel": "Raad Buitenlandse Zaken 12 oktober 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A01079"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A04449",
+     "datum": "2026-11-05",
+     "titel_nl": "Overleg over de EU-ministers van Buitenlandse Zaken, november",
+     "uitleg_nl": "Commissiedebat voorafgaand aan de Raad Buitenlandse Zaken van 16 november 2026, de vergadering van EU-ministers van Buitenlandse Zaken.",
+     "titel_officieel": "Raad Buitenlandse Zaken 16 november 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A04449"
+    },
+    {
+     "type": "debat",
+     "nummer": "2025A00453",
+     "datum": "2027-02-17",
+     "titel_nl": "Desinformatie en buitenlandse beïnvloeding",
+     "uitleg_nl": "Debat over desinformatie en over pogingen van andere landen om Nederland te beïnvloeden.",
+     "titel_officieel": "Desinformatie en buitenlandse beïnvloeding",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2025A00453"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A05118",
+     "datum": "2026-10-14",
+     "titel_nl": "Ongewenste inmenging door andere landen",
+     "uitleg_nl": "Debat over ongewenste inmenging door andere landen in Nederland.",
+     "titel_officieel": "Ongewenste buitenlandse inmenging",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A05118"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27590",
+     "datum": "2026-12-07",
+     "titel_nl": "Motie over de Nederlandse ambassade in Israël",
+     "uitleg_nl": "Vraagt de Nederlandse ambassade in Israël naar Jeruzalem te verplaatsen.",
+     "titel_officieel": "Motie",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27590&did=2026D63908",
+     "debat": "2026A07207"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28192",
+     "datum": "2026-12-10",
+     "titel_nl": "Motie over versterking van AI-diplomatie",
+     "uitleg_nl": "Vraagt het ministerie van Buitenlandse Zaken de diplomatie rond AI te versterken.",
+     "titel_officieel": "Motie",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28192&did=2026D65274",
+     "debat": "2026A08121"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28193",
+     "datum": "2026-12-10",
+     "titel_nl": "Motie over digitale onafhankelijkheid van het Strafhof",
+     "uitleg_nl": "Wil dat het Internationaal Strafhof zijn digitale diensten volledig bij Europese aanbieders haalt.",
+     "titel_officieel": "Motie",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28193&did=2026D65275",
+     "debat": "2026A08121"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28194",
+     "datum": "2026-12-10",
+     "titel_nl": "Motie over sancties bij blokkade van hulp voor Gaza",
+     "uitleg_nl": "Wil sancties tegen personen en organisaties die humanitaire hulp voor Gaza blokkeren.",
+     "titel_officieel": "Motie",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28194&did=2026D65276",
+     "debat": "2026A08121"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28197",
+     "datum": "2026-12-10",
+     "titel_nl": "Motie over een overgangsperiode bij EU-uitbreiding",
+     "uitleg_nl": "Vraagt bij toekomstige EU-toetredingsonderhandelingen een overgangsperiode van minstens vijftien jaar met waarborgen te bepleiten.",
+     "titel_officieel": "Motie",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28197&did=2026D65279",
+     "debat": "2026A08121"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28133",
+     "datum": "2026-12-10",
+     "titel_nl": "Motie over meer politieke druk op Israël",
+     "uitleg_nl": "Vraagt om te blijven pleiten voor meer politieke druk op Israël, onder meer met sancties en handelsmaatregelen.",
+     "titel_officieel": "Motie",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28133&did=2026D65135",
+     "debat": "2026A09350"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28120",
+     "datum": "2026-12-10",
+     "titel_nl": "Motie over meer humanitaire hulp naar Gaza",
+     "uitleg_nl": "Vraagt om druk op de nieuwe Israëlische regering te blijven uitoefenen, zodat meer humanitaire hulp Gaza bereikt.",
+     "titel_officieel": "Motie",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28120&did=2026D65111",
+     "debat": "2026A09350"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A07207",
+     "datum": "2026-12-07",
+     "titel_nl": "Debat over het postennet van Buitenlandse Zaken",
+     "uitleg_nl": "Wetgevingsoverleg over het postennet, het geheel van Nederlandse ambassades en consulaten.",
+     "titel_officieel": "Wetgevingsoverleg Postennet",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A07207"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A09350",
+     "datum": "2026-12-10",
+     "titel_nl": "Tweeminutendebat over de EU-ministers van Buitenlandse Zaken",
+     "uitleg_nl": "Korte afsluitende debat na de Raad Buitenlandse Zaken van 14 december 2026, met moties.",
+     "titel_officieel": "Tweeminutendebat Raad Buitenlandse Zaken d.d. 14 december 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A09350"
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08536",
+     "datum": "2027-05-20",
+     "titel_nl": "Raad Buitenlandse Zaken Handel van 27 mei 2027",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Raad Buitenlandse Zaken Handel van 27 mei 2027",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08536",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08534",
+     "datum": "2027-03-03",
+     "titel_nl": "Raad Buitenlandse Zaken Ontwikkeling van 11 maart 2027",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Raad Buitenlandse Zaken Ontwikkeling van 11 maart 2027",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08534",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A05501",
+     "datum": "2027-02-11",
+     "titel_nl": "Onderwijs, economische groei, handel en werkgelegenheid in OS-beleid",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Onderwijs, economische groei, handel en werkgelegenheid in OS-beleid",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A05501",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08699",
+     "datum": "2027-01-20",
+     "titel_nl": "Informele Raad Buitenlandse Zaken Handel van 8-9 februari 2027",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Informele Raad Buitenlandse Zaken Handel van 8-9 februari 2027",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08699",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08636",
+     "datum": "2026-11-26",
+     "titel_nl": "Begroting Buitenlandse Handel en Ontwikkelingssamenwerking (voortzetting)",
+     "uitleg_nl": "Wetgeving",
+     "titel_officieel": "Begroting Buitenlandse Handel en Ontwikkelingssamenwerking (voortzetting)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08636",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A05410",
+     "datum": "2026-11-24",
+     "titel_nl": "Begroting Buitenlandse Handel en Ontwikkelingssamenwerking",
+     "uitleg_nl": "Wetgeving",
+     "titel_officieel": "Begroting Buitenlandse Handel en Ontwikkelingssamenwerking (1e TK)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A05410",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A04516",
+     "datum": "2026-11-19",
+     "titel_nl": "Raad Buitenlandse Zaken Handel van 30 november 2026",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Raad Buitenlandse Zaken Handel van 30 november 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A04516",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A05351",
+     "datum": "2026-11-19",
+     "titel_nl": "Raad Buitenlandse Zaken Ontwikkeling van 1 december 2026 (omgezet in een schriftelijk overleg)",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Raad Buitenlandse Zaken Ontwikkeling van 1 december 2026 (omgezet in een schriftelijk overleg)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A05351",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A05348",
+     "datum": "2026-10-08",
+     "titel_nl": "Informele Raad Buitenlandse Zaken Handel van 22 en 23 oktober 2026",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Informele Raad Buitenlandse Zaken Handel van 22 en 23 oktober 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A05348",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A04515",
+     "datum": "2026-10-01",
+     "titel_nl": "Informele Raad Buitenlandse Zaken Ontwikkeling van 8 en 9 oktober 2026",
+     "uitleg_nl": "Commissiedebat",
+     "titel_officieel": "Informele Raad Buitenlandse Zaken Ontwikkeling van 8 en 9 oktober 2026",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A04515",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08824",
+     "datum": "2026-12-01",
+     "titel_nl": "Stemmingen",
+     "uitleg_nl": "Stemmingen",
+     "titel_officieel": "Stemmingen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08824",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A09500",
+     "datum": "2026-12-17",
+     "titel_nl": "Aansluitend schorsing, na de schorsing STEMMINGEN (over alle resterende onderwerpen)",
+     "uitleg_nl": "Stemmingen",
+     "titel_officieel": "Aansluitend schorsing (60 minuten), na de schorsing STEMMINGEN (over alle resterende onderwerpen)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A09500",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08156",
+     "datum": "2026-11-10",
+     "titel_nl": "Stemmingen",
+     "uitleg_nl": "Stemmingen",
+     "titel_officieel": "Stemmingen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08156",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A07265",
+     "datum": "2026-10-06",
+     "titel_nl": "Stemmingen",
+     "uitleg_nl": "Stemmingen",
+     "titel_officieel": "Stemmingen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A07265",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A06679",
+     "datum": "2026-10-01",
+     "titel_nl": "Tweeminutendebat Internationale arbitrageprocedure aangespannen door Petrogas",
+     "uitleg_nl": "Tweeminutendebat",
+     "titel_officieel": "Tweeminutendebat Internationale arbitrageprocedure aangespannen door Petrogas (36800-XVII-76)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A06679",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A04663",
+     "datum": "2026-10-01",
+     "titel_nl": "Tweeminutendebat Bestrijding conflict-gerelateerd seksueel geweld",
+     "uitleg_nl": "Tweeminutendebat",
+     "titel_officieel": "Tweeminutendebat Bestrijding conflict-gerelateerd seksueel geweld (CD 28/5)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A04663",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A06861",
+     "datum": "2026-10-05",
+     "titel_nl": "Begrotingsonderdeel Handel",
+     "uitleg_nl": "Wetgevingsoverleg",
+     "titel_officieel": "Begrotingsonderdeel Handel",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A06861",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A09198",
+     "datum": "2026-12-10",
+     "titel_nl": "Aansluitend aan het debat over de Europese top: STEMMINGEN (over alle begrotingen, over moties ingediend bij het Tweeminutendebat Landbouw- en Visserijraad en over moties ingediend bij het Tweeminutendebat Raad Buitenlandse Zaken)",
+     "uitleg_nl": "Stemmingen",
+     "titel_officieel": "Aansluitend aan het debat over de Europese top: STEMMINGEN (over alle begrotingen, over moties ingediend bij het Tweeminutendebat Landbouw- en Visserijraad en over moties ingediend bij het Tweeminutendebat Raad Buitenlandse Zaken)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A09198",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A06467",
+     "datum": "2026-10-01",
+     "titel_nl": "Tweeminutendebat Beleidsbrief Buitenlandse Zaken",
+     "uitleg_nl": "Tweeminutendebat",
+     "titel_officieel": "Tweeminutendebat Beleidsbrief Buitenlandse Zaken (CD 9/9)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A06467",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A08128",
+     "datum": "2026-11-05",
+     "titel_nl": "Begrotingsonderdeel Vrouwenrechten voortzetting (voortzetting van 4 november; tweede termijn)",
+     "uitleg_nl": "Wetgevingsoverleg",
+     "titel_officieel": "Begrotingsonderdeel Vrouwenrechten voortzetting (voortzetting van 4 november; tweede termijn)",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A08128",
+     "uitkomst": ""
+    },
+    {
+     "type": "debat",
+     "nummer": "2026A09087",
+     "datum": "2026-12-08",
+     "titel_nl": "Stemmingen",
+     "uitleg_nl": "Stemmingen",
+     "titel_officieel": "Stemmingen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026A09087",
+     "uitkomst": ""
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20816",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over aandringen op objectief en onafhankelijk onderzoek naar de dood van hulpverleners",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Van Baarle over aandringen op objectief en onafhankelijk onderzoek naar de dood van hulpverleners",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20816&did=2026D47986",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20822",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ouderschapsprogramma's",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ouderschapsprogramma's",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20822&did=2026D47992",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20842",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over een geïntegreerde aanpak tegen conflictgerelateerd seksueel geweld binnen internationale hulpprogramma's",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Maes c.s. over een geïntegreerde aanpak tegen conflictgerelateerd seksueel geweld binnen internationale hulpprogramma's",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20842&did=2026D48013",
+     "debat": "2026A04663"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26437",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over geen ruimere uitleg bij de Wivo van de verplichtingen vanuit de CSDDD",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Hoogeveen en Maes over geen ruimere uitleg bij de Wivo van de verplichtingen vanuit de CSDDD",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26437&did=2026D61207",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24311",
+     "datum": "2026-11-10",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z24311",
+     "debat": "2026A08156"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26471",
+     "datum": "2026-11-26",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z26471",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26457",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de actuele veiligheids- en mensenrechtensituatie in Rwanda evalueren in het kader van de migratieafspraken",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dassen en Ceder over de actuele veiligheids- en mensenrechtensituatie in Rwanda evalueren in het kader van de migratieafspraken",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26457&did=2026D61231",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24174",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over structurele hulp en diplomatieke inzet voor vrouwen in Afghanistan",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dobbe over structurele hulp en diplomatieke inzet voor vrouwen in Afghanistan",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24174&did=2026D55838",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26428",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de taakstelling van de minister van Buitenlandse Handel en Ontwikkelingssamenwerking zo spoedig mogelijk opheffen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid De Roon over de taakstelling van de minister van Buitenlandse Handel en Ontwikkelingssamenwerking zo spoedig mogelijk opheffen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26428&did=2026D61197",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26447",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over het oordeel van het Internationaal Gerechtshof inzake genocide op de Rohingya erkennen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle c.s. over het oordeel van het Internationaal Gerechtshof inzake genocide op de Rohingya erkennen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26447&did=2026D61221",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21076",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over de digitale agenda voor Buitenlandse Handel en Ontwikkelingssamenwerking actualiseren in het licht van Al",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Lohman en Zwinkels over de digitale agenda voor Buitenlandse Handel en Ontwikkelingssamenwerking actualiseren in het licht van Al",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21076&did=2026D48616",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26933",
+     "datum": "2026-12-01",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z26933",
+     "debat": "2026A08824"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20815",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over bij de Israëlische regering aandringen op het toelaten van journalisten, internationale waarnemers en onderzoekers in Gaza",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Van Baarle over bij de Israëlische regering aandringen op het toelaten van journalisten, internationale waarnemers en onderzoekers in Gaza",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20815&did=2026D47985",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28097",
+     "datum": "2026-12-10",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28097",
+     "debat": "2026A09198"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26422",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over bij de Voorjaarsnota de norm van 0,7% als ankerpunt nemen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger c.s. over bij de Voorjaarsnota de norm van 0,7% als ankerpunt nemen",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26422&did=2026D61190",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26433",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over een plan om visumverlening te versnellen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Maes c.s. over een plan om visumverlening te versnellen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26433&did=2026D61203",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21071",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over de evaluatie van de Europese Dualuseverordening benutten om binnen de EU aan te sturen op harmonisatie van exportcontrole",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Bamenga c.s. over de evaluatie van de Europese Dualuseverordening benutten om binnen de EU aan te sturen op harmonisatie van exportcontrole",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21071&did=2026D48603",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28934",
+     "datum": "2026-12-17",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28934",
+     "debat": "2026A09500"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24176",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over extra inspanningen om te voorkomen dat vrouwenorganisaties hun werk moeten stoppen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dobbe over extra inspanningen om te voorkomen dat vrouwenorganisaties hun werk moeten stoppen",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24176&did=2026D55840",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20855",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over alle resterende bilaterale investeringsverdragen met ISDS-bepalingen zo spoedig mogelijk opzeggen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Kostić en Teunissen over alle resterende bilaterale investeringsverdragen met ISDS-bepalingen zo spoedig mogelijk opzeggen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20855&did=2026D48026",
+     "debat": "2026A06679"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20854",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over het bilaterale investeringsverdrag tussen Nederland en Oman opzeggen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Kostić en Teunissen over het bilaterale investeringsverdrag tussen Nederland en Oman opzeggen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20854&did=2026D48025",
+     "debat": "2026A06679"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26418",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over 4 miljoen euro noodhulp voor Sudan vrijmaken",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger c.s. over 4 miljoen euro noodhulp voor Sudan vrijmaken",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26418&did=2026D61185",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21022",
+     "datum": "2026-10-06",
+     "titel_nl": "Doen waar Nederland goed in is - Strategie voor Buitenlandse Handel en Ontwikkelingssamenwerking",
+     "uitleg_nl": "",
+     "titel_officieel": "Doen waar Nederland goed in is - Strategie voor Buitenlandse Handel en Ontwikkelingssamenwerking",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z21022",
+     "debat": "2026A07265"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26459",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over in Europees verband pleiten voor een breder instrumentarium van opties om te reageren op buitenlandse handelsagressie",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dassen en Lohman over in Europees verband pleiten voor een breder instrumentarium van opties om te reageren op buitenlandse handelsagressie",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26459&did=2026D61233",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24172",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over de juridische bescherming van vrouwen en vrouwenrechtenorganisaties structureel verankeren binnen de programmering op veiligheid en rechtsorde",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Bamenga en Kröger over de juridische bescherming van vrouwen en vrouwenrechtenorganisaties structureel verankeren binnen de programmering op veiligheid en rechtsorde",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24172&did=2026D55835",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26452",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over het niet naleven van het vredesplan van oktober 2025 door Israël veroordelen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dobbe c.s. over het niet naleven van het vredesplan van oktober 2025 door Israël veroordelen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26452&did=2026D61226",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26921",
+     "datum": "2026-12-01",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z26921",
+     "debat": "2026A08824"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21024",
+     "datum": "2026-10-06",
+     "titel_nl": "Doen waar Nederland goed in is - Strategie voor Buitenlandse Handel en Ontwikkelingssamenwerking",
+     "uitleg_nl": "",
+     "titel_officieel": "Doen waar Nederland goed in is - Strategie voor Buitenlandse Handel en Ontwikkelingssamenwerking",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z21024",
+     "debat": "2026A07265"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24173",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over verkennen hoe steun voor vrouwenrechten voor de lange termijn kan worden verankerd in het Nederlandse buitenlandbeleid",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dobbe over verkennen hoe steun voor vrouwenrechten voor de lange termijn kan worden verankerd in het Nederlandse buitenlandbeleid",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24173&did=2026D55836",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20823",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over niet minder medische evacués uit Gaza helpen dan de regering-Schoof",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle c.s. over niet minder medische evacués uit Gaza helpen dan de regering-Schoof",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20823&did=2026D47993",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26431",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over ruimte voor samenwerking en kennisuitwisseling op gemeenteniveau bij de steun aan Oekraïne",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Maes c.s. over ruimte voor samenwerking en kennisuitwisseling op gemeenteniveau bij de steun aan Oekraïne",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26431&did=2026D61201",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26436",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over uitspreken dat de MATCH Act in zijn huidige vorm onacceptabel is",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Hoogeveen c.s. over uitspreken dat de MATCH Act in zijn huidige vorm onacceptabel is",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26436&did=2026D61206",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20821",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over de uitwerking van de Dutch Diamondbenadering betrekken bij de reactie op het AlV-briefadvies",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Stoffer c.s. over de uitwerking van de Dutch Diamondbenadering betrekken bij de reactie op het AlV-briefadvies",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20821&did=2026D47991",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26450",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de inzet voor humanitaire hulp in Afghanistan komend jaar op minimaal hetzelfde niveau continueren en waar mogelijk opvoeren",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle over de inzet voor humanitaire hulp in Afghanistan komend jaar op minimaal hetzelfde niveau continueren en waar mogelijk opvoeren",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26450&did=2026D61224",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z28089",
+     "datum": "2026-12-10",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z28089",
+     "debat": null
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20853",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over iSDS onderdeel maken van de vergaderagenda van de tweede conferentie over de afbouw van fossiele brandstoffen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger c.s. over ISDS onderdeel maken van de vergaderagenda van de tweede conferentie over de afbouw van fossiele brandstoffen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20853&did=2026D48024",
+     "debat": "2026A06679"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26438",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de mogelijkheden voor verdere handels- en investeringsafspraken met Taiwan bevorderen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Hoogeveen over de mogelijkheden voor verdere handels- en investeringsafspraken met Taiwan bevorderen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26438&did=2026D61209",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20817",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over pleiten voor een minimumbestedingspercentage van 50% van ODA-bestedingen aan de least developed countries",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Van Baarle over pleiten voor een minimumbestedingspercentage van 50% van ODA-bestedingen aan de least developed countries",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20817&did=2026D47987",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20843",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over bezien hoe Nederlandse forensische expertise kan bijdragen aan training van Oekraïense artsen, onderzoekers en aanklagers",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Maes en Bamenga over bezien hoe Nederlandse forensische expertise kan bijdragen aan training van Oekraïense artsen, onderzoekers en aanklagers",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20843&did=2026D48014",
+     "debat": "2026A04663"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21073",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over de integratie van Invest International in de nationale investeringsinstelling expliciet benutten om regeldruk voor ondernemers te schrappen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Hoogeveen over de integratie van Invest International in de nationale investeringsinstelling expliciet benutten om regeldruk voor ondernemers te schrappen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21073&did=2026D48607",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26448",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de voorlichting aan Nederlandse bedrijven over zakendoen in of met Myanmar aanscherpen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle over de voorlichting aan Nederlandse bedrijven over zakendoen in of met Myanmar aanscherpen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26448&did=2026D61222",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26423",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over inventariseren hoe niet-militaire middelen voor Oekraïne meer bilateraal en flexibeler kunnen worden ingezet",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Diederik van Dijk en Maes over inventariseren hoe niet-militaire middelen voor Oekraïne meer bilateraal en flexibeler kunnen worden ingezet",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26423&did=2026D61191",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20824",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over een sanctiepakket tegen Israël voor het geval Israel niet of onvoldoende blijft meewerken aan medische evacuaties uit Gaza",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle over een sanctiepakket tegen Israël voor het geval Israel niet of onvoldoende blijft meewerken aan medische evacuaties uit Gaza",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20824&did=2026D47994",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26432",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over 3 miljoen extra beschikbaar stellen voor de versterking van onafhankelijke journalistiek",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Maes en Kröger over 3 miljoen extra beschikbaar stellen voor de versterking van onafhankelijke journalistiek",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26432&did=2026D61202",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26424",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de rol van maatschappelijke organisaties borgen bij de verdere uitwerking van partnerschappen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Diederik van Dijk over de rol van maatschappelijke organisaties borgen bij de verdere uitwerking van partnerschappen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26424&did=2026D61192",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26451",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over mogelijk maken dat ernstig gewonde of zieke kinderen uit Gaza aangemeld worden voor evacuatie",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dobbe c.s. over mogelijk maken dat ernstig gewonde of zieke kinderen uit Gaza aangemeld worden voor evacuatie",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26451&did=2026D61225",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20819",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over binnen de Europese kopgroep het optrekken van handelsbarrières zo veel mogelijk voorkomen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Hoogeveen over binnen de Europese kopgroep het optrekken van handelsbarrières zo veel mogelijk voorkomen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20819&did=2026D47989",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26449",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de inzet voor humanitaire hulp in Jemen komend jaar op minimaal hetzelfde niveau continueren en waar mogelijk opvoeren",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle over de inzet voor humanitaire hulp in Jemen komend jaar op minimaal hetzelfde niveau continueren en waar mogelijk opvoeren",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26449&did=2026D61223",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21070",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over het initiatief nemen voor gezamenlijke Europese handelsmissies gericht op strategische sectoren en gekoppeld aan concrete projecten binnen Global Gateway",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Bamenga c.s. over het initiatief nemen voor gezamenlijke Europese handelsmissies gericht op strategische sectoren en gekoppeld aan concrete projecten binnen Global Gateway",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21070&did=2026D48602",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z27654",
+     "datum": "2026-12-08",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z27654",
+     "debat": "2026A09087"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20840",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over extra ondersteuning voor vrouwen en slachtoffers van seksueel geweld in oorlogsgebieden",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Kröger over extra ondersteuning voor vrouwen en slachtoffers van seksueel geweld in oorlogsgebieden",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20840&did=2026D48011",
+     "debat": "2026A04663"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26458",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over in de onderhandelingen over het MFK inzetten op het niet verder korten van het budget voor Global Europe",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dassen en Van Ark over in de onderhandelingen over het MFK inzetten op het niet verder korten van het budget voor Global Europe",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26458&did=2026D61232",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21069",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over de ambitie om de internationale ecologische voetafdruk van de Nederlandse consumptie uiterlijk in 2050 te halveren uitwerken in een meetbaar reductiepad",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Kröger en Bromet over de ambitie om de internationale ecologische voetafdruk van de Nederlandse consumptie uiterlijk in 2050 te halveren uitwerken in een meetbaar reductiepad",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21069&did=2026D48601",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26414",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over termen als \"antirechtenbeweging\" of \"antigenderbeweging\" zo definiëren dat die zien op bewegingen die actief de democratische rechtsstaat ondermijnen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Ceder over termen als \"antirechtenbeweging\" of \"antigenderbeweging\" zo definiëren dat die zien op bewegingen die actief de democratische rechtsstaat ondermijnen",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26414&did=2026D61179",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20818",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over een geïntegreerde 4D-strategie ter versterking van de internationale rechtsorde, democratie en mondiale stabiliteit",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Ark c.s. over een geïntegreerde 4D-strategie ter versterking van de internationale rechtsorde, democratie en mondiale stabiliteit",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20818&did=2026D47988",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21075",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over maatregelen om de strategische afhankelijkheden van Europa op het gebied van kritieke grondstoffen aantoonbaar te verminderen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Maes en Lohman over maatregelen om de strategische afhankelijkheden van Europa op het gebied van kritieke grondstoffen aantoonbaar te verminderen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21075&did=2026D48613",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26420",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over het NIMD meerjarig versterken en nauw betrekken bij de internationale inzet voor democratische waarden",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger c.s. over het NIMD meerjarig versterken en nauw betrekken bij de internationale inzet voor democratische waarden",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26420&did=2026D61188",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26411",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over zich ervoor inzetten dat de TFFF bijdraagt aan de bescherming van bossen en de rechten van inheemse bevolkingsgroepen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Ceder c.s. over zich ervoor inzetten dat de TFFF bijdraagt aan de bescherming van bossen en de rechten van inheemse bevolkingsgroepen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26411&did=2026D61174",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26453",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over onafhankelijk onderzoek naar het handelen van Destinus in Oekraïne",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Van Baarle over onafhankelijk onderzoek naar het handelen van Destinus in Oekraïne",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26453&did=2026D61227",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20825",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over de volledige regering-Netanyahu tot persona non grata verklaren",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle over de volledige regering-Netanyahu tot persona non grata verklaren",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20825&did=2026D47995",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20814",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over niet minder uitgeven aan medische zorg voor kinderen uit Gaza dan de regering-Schoof",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dobbe c.s. over niet minder uitgeven aan medische zorg voor kinderen uit Gaza dan de regering-Schoof",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20814&did=2026D47984",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26441",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over een gesprek met de Syrische autoriteiten over een integrale aanpak voor ontmijning en landbouw",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Ark c.s. over een gesprek met de Syrische autoriteiten over een integrale aanpak voor ontmijning en landbouw",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26441&did=2026D61213",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26430",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over inventariseren hoe de drempels kunnen worden verlaagd voor Nederlandse bedrijven die in Oekraïne actief willen zijn",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Maes c.s. over inventariseren hoe de drempels kunnen worden verlaagd voor Nederlandse bedrijven die in Oekraïne actief willen zijn",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26430&did=2026D61200",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20820",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over de economische kern van handelsakkoorden niet afhankelijk maken van aanvullende maatschappelijke beleidsdoelstellingen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Hoogeveen over de economische kern van handelsakkoorden niet afhankelijk maken van aanvullende maatschappelijke beleidsdoelstellingen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20820&did=2026D47990",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21072",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over in de Wivo geen verplichtingen opnemen die verder gaan dan de CSDDD vereist",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Hoogeveen over in de Wivo geen verplichtingen opnemen die verder gaan dan de CSDDD vereist",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21072&did=2026D48605",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26427",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over het voortouw nemen bij de internationale strafbaarstelling van genderapartheid",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Bamenga c.s. over het voortouw nemen bij de internationale strafbaarstelling van genderapartheid",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26427&did=2026D61196",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z21074",
+     "datum": "2026-10-05",
+     "titel_nl": "Motie over barrières voor defensie-export wegnemen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Maes en Bamenga over barrières voor defensie-export wegnemen",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z21074&did=2026D48610",
+     "debat": "2026A06861"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20839",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over in beeld brengen wat ontbreekt om vluchtelingenkampen in Tsjaad veiliger te maken",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Kröger over in beeld brengen wat ontbreekt om vluchtelingenkampen in Tsjaad veiliger te maken",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20839&did=2026D48010",
+     "debat": "2026A04663"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24170",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over de digitale veiligheid van vrouwen wereldwijd versterken",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger over de digitale veiligheid van vrouwen wereldwijd versterken",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24170&did=2026D55832",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26421",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over in subsidiekaders borgen dat maatschappelijke organisaties voldoende ruimte krijgen binnen de Dutch Diamond",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Kröger en Van Ark over in subsidiekaders borgen dat maatschappelijke organisaties voldoende ruimte krijgen binnen de Dutch Diamond",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26421&did=2026D61189",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26426",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over bij de Europese Commissie aandringen op een publieke afwijzing van de extraterritoriale bepalingen van de MATCH Act",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Bamenga c.s. over bij de Europese Commissie aandringen op een publieke afwijzing van de extraterritoriale bepalingen van de MATCH Act",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26426&did=2026D61195",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26445",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over 10 miljoen euro voor een humanitair winternoodpakket voor Gaza",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle c.s. over 10 miljoen euro voor een humanitair winternoodpakket voor Gaza",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26445&did=2026D61218",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20813",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over in individuele gevallen kinderen uit Gaza de mogelijkheid bieden voor behandeling in Nederlandse ziekenhuizen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger c.s. over in individuele gevallen kinderen uit Gaza de mogelijkheid bieden voor behandeling in Nederlandse ziekenhuizen",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20813&did=2026D47983",
+     "debat": "2026A06467"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26456",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de KEY-middelen ook bestemmen voor studiebeurzen voor opleidingen in strategisch belangrijke sectoren voor studenten uit ontwikkelingslanden",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dassen en Kröger over de KEY-middelen ook bestemmen voor studiebeurzen voor opleidingen in strategisch belangrijke sectoren voor studenten uit ontwikkelingslanden",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26456&did=2026D61230",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26461",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van goederen uit de Westelijke Jordaanoever",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van goederen uit de Westelijke Jordaanoever",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26461&did=2026D61235",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26446",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de regionale capaciteit versterken om ernstig zieke en gewonde Palestijnen uit Gaza met spoed behandeld te laten worden",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Baarle c.s. over de regionale capaciteit versterken om ernstig zieke en gewonde Palestijnen uit Gaza met spoed behandeld te laten worden",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26446&did=2026D61219",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26410",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over streven naar 0,2% van het bni voor de minst ontwikkelde landen",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Ceder en Kröger over streven naar 0,2% van het bni voor de minst ontwikkelde landen",
+     "uitkomst": "",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26410&did=2026D61173",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20844",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over onderzoeken of er meer middelen kunnen worden ingezet tegen conflictgerelateerd seksueel geweld",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Stoffer over onderzoeken of er meer middelen kunnen worden ingezet tegen conflictgerelateerd seksueel geweld",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20844&did=2026D48015",
+     "debat": "2026A04663"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24171",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over stoppen met diplomatiek verkeer met de taliban dat kan leiden tot legitimering en normalisering van hun genderapartheidsregime",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Kröger over stoppen met diplomatiek verkeer met de taliban dat kan leiden tot legitimering en normalisering van hun genderapartheidsregime",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24171&did=2026D55833",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26440",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over onderzoek naar het in lijn brengen van het subsidie-instrumentarium voor maatschappelijke organisaties en bedrijven met het AIV-advies over internationale samenwerking",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Van Ark c.s. over onderzoek naar het in lijn brengen van het subsidie-instrumentarium voor maatschappelijke organisaties en bedrijven met het AIV-advies over internationale samenwerking",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26440&did=2026D61212",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26460",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over mensen uit terugkeerhubs terughalen wanneer hun rechten niet worden gewaarborgd",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Dassen over mensen uit terugkeerhubs terughalen wanneer hun rechten niet worden gewaarborgd",
+     "uitkomst": "verworpen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26460&did=2026D61234",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26442",
+     "datum": "2026-11-26",
+     "titel_nl": "Motie over de inzet op voedselzekerheid bundelen in grotere en langjarige ketenprogramma's",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van het lid Lohman c.s. over de inzet op voedselzekerheid bundelen in grotere en langjarige ketenprogramma's",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26442&did=2026D61214",
+     "debat": "2026A08636"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z24175",
+     "datum": "2026-11-05",
+     "titel_nl": "Motie over een plan van aanpak maken tegen de financiers van de antirechtenbeweging",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Dobbe en Kröger over een plan van aanpak maken tegen de financiers van de antirechtenbeweging",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z24175&did=2026D55839",
+     "debat": "2026A08128"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z20841",
+     "datum": "2026-10-01",
+     "titel_nl": "Motie over de beschikbaarheid van abortuszorg en noodanticonceptie waarborgen in conflictgebieden",
+     "uitleg_nl": "",
+     "titel_officieel": "Motie van de leden Kröger en Vliegenthart over de beschikbaarheid van abortuszorg en noodanticonceptie waarborgen in conflictgebieden",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z20841&did=2026D48012",
+     "debat": "2026A04663"
+    },
+    {
+     "type": "motie",
+     "nummer": "2026Z26664",
+     "datum": "2026-12-01",
+     "titel_nl": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitleg_nl": "",
+     "titel_officieel": "Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027",
+     "uitkomst": "aangenomen",
+     "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z26664",
+     "debat": "2026A08824"
+    }
+   ]
+  },
+  {
+   "id": "defensie",
+   "naam": "Defensie",
+   "items": []
+  },
+  {
+   "id": "digitalisering-ai",
+   "naam": "Digitalisering en AI",
+   "items": []
+  },
+  {
+   "id": "overig",
+   "naam": "Andere belangrijke onderwerpen",
+   "items": []
+  }
+ ]
+}

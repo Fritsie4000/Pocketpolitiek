@@ -1,112 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket Politiek – wat gebeurt er in de Tweede en Eerste Kamer?</title>
-<meta name="claude:search" content="Begrijpelijk overzicht van nieuwe wetsvoorstellen, Kamerbrieven en moties uit de Tweede Kamer, met links naar de officiële bronnen. Voor burgers die willen zien wat er in het parlement gebeurt. Andere namen: Pocket Politiek, Kamerwijzer, parlementair volgsysteem.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocket Politiek</title>
+<meta name="description" content="Pocket Politiek legt in gewone taal uit wat er in de Tweede en Eerste Kamer gebeurt. Binnenkort online.">
 <style>
-:root{--bg:#f6f4ef;--ink:#14213d;--muted:#5b6478;--card:#fff;--line:#dcd8cc;--eu:#003399}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{background:var(--eu);color:#fff;padding:18px 20px}
-header h1{margin:0;font-size:22px}
-header p{margin:4px 0 0;font-size:14px;opacity:.9}
-header a{color:#fff}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px;background:var(--card);border-bottom:1px solid var(--line)}
-.tabs button,.filters button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 12px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px}
-.tabs button[aria-pressed="true"],.filters button[aria-pressed="true"]{background:var(--eu);color:#fff;border-color:var(--eu)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-main{max-width:960px;margin:0 auto;padding:20px}
-.label{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px dashed var(--muted);border-radius:4px;padding:1px 6px;margin-bottom:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:14px}
-.meta{font-size:12px;color:var(--eu);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.card h2{font-size:18px;margin:6px 0}
-.uitleg{font-size:15px;margin:6px 0 12px}
-.status{font-size:13px;font-weight:600;color:var(--muted)}
-.card a{color:var(--eu)}
-.empty{color:var(--muted);font-style:italic}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 20px}
-footer a{color:var(--muted)}
+  :root{--txt:#1d1d1f;--muted:#6e6e73;--line:#e6e6ea;--accent:#1a4fd6}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--txt);background:#fff}
+  main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:48px 24px;max-width:640px;width:100%;margin:0 auto}
+  .merk{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  h1{font-size:clamp(34px,6vw,52px);line-height:1.1;margin:0 0 12px;font-weight:700;letter-spacing:-.02em}
+  .slogan{font-size:18px;color:var(--accent);margin:0 0 28px;font-weight:600}
+  p{font-size:17px;line-height:1.55;margin:0 0 16px;color:#424245}
+  .balk{height:3px;width:56px;background:var(--accent);border-radius:2px;margin:28px 0}
+  .status{font-size:14px;color:var(--muted);margin-top:8px}
+  footer{border-top:1px solid var(--line);padding:18px 24px;font-size:13px;color:var(--muted);text-align:center}
 </style>
 </head>
 <body>
-<header>
-  <h1>Pocket Politiek</h1>
-  <p>Wat gebeurt er nu in de Tweede en Eerste Kamer? In gewone taal. Bronnen: <a href="https://www.tweedekamer.nl" target="_blank" rel="noopener">Tweede Kamer</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">Eerste Kamer</a>.</p>
-</header>
-
-<div class="tabs" role="tablist">
-  <button aria-pressed="true" data-tab="wetten">Wetsvoorstellen</button>
-  <button aria-pressed="false" data-tab="brieven">Kamerbrieven</button>
-  <button aria-pressed="false" data-tab="moties">Moties</button>
-  <button aria-pressed="false" data-tab="debatten">Debatten</button>
-</div>
-
 <main>
-  <span class="label" id="bronlabel">Gegevens laden…</span>
-  <div class="filters" id="filters">
-    <button aria-pressed="true" data-k="alle">Alles</button>
-    <button aria-pressed="false" data-k="TK">Tweede Kamer</button>
-    <button aria-pressed="false" data-k="EK">Eerste Kamer</button>
-  </div>
-  <div class="filters" id="ministeries"></div>
-  <div id="lijst"></div>
+  <p class="merk">Pocket Politiek</p>
+  <h1>Wat gebeurt er in de Kamer?</h1>
+  <p class="slogan">Democratisch betrokken</p>
+  <p>Pocket Politiek legt in gewone taal uit wat de Tweede en Eerste Kamer doen: welke wetsvoorstellen er liggen, welke moties zijn aangenomen en wanneer de debatten zijn.</p>
+  <p>Het is een niet-commerciële site. Wij gebruiken alleen openbare gegevens van de Kamer en laten die zo duidelijk mogelijk zien.</p>
+  <div class="balk"></div>
+  <p class="status">We zijn de site aan het bouwen. Binnenkort staat hij hier online.</p>
 </main>
-
-<footer>Pocket Politiek is een onafhankelijk hulpmiddel. Officiële informatie: <a href="https://www.tweedekamer.nl" target="_blank" rel="noopener">tweedekamer.nl</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">eerstekamer.nl</a>. Bron van de gegevens: Open Data Portaal Tweede Kamer (CC0).</footer>
-
-<script>
-let data=null, tab="wetten", kamer="alle", ministerie="alle";
-
-function kaart(item){
-  const kamerNaam=item.kamer==="EK"?"Eerste Kamer":"Tweede Kamer";
-  const datum=item.datum?'· '+item.datum:'';
-  const link=item.link||(item.kamer==="EK"?"https://www.eerstekamer.nl":"https://www.tweedekamer.nl");
-  return '<article class="card">'+
-    '<div class="meta">'+kamerNaam+' · '+(item.nummer||"")+' '+datum+'</div>'+
-    '<h2>'+(item.titel||"")+'</h2>'+
-    (item.uitleg?'<p class="uitleg">'+item.uitleg+'</p>':'')+
-    (item.status_tekst?'<p class="status">'+item.status_tekst+'</p>':'')+
-    '<p><a href="'+link+'" target="_blank" rel="noopener">Bekijk op de officiële website</a></p>'+
-    '</article>';
-}
-function bouwMinisteries(){
-  const wrap=document.getElementById("ministeries");
-  const items=data[tab]||[];
-  const namen=(data.ministeries||[]).slice();
-  items.forEach(i=>{if(i.ministerie&&!namen.includes(i.ministerie))namen.push(i.ministerie);});
-  const telling=n=>items.filter(i=>i.ministerie===n&&(kamer==="alle"||i.kamer===kamer)).length;
-  if(ministerie!=="alle"&&!namen.includes(ministerie))ministerie="alle";
-  wrap.innerHTML='<button aria-pressed="'+(ministerie==="alle")+'" data-m="alle">Alle ministeries ('+items.length+')</button>'+
-    namen.map(n=>{const c=telling(n);return '<button aria-pressed="'+(ministerie===n)+'" data-m="'+n.replace(/"/g,"&quot;")+'"'+(c?'':' style="opacity:.55"')+'>'+n+' ('+c+')</button>';}).join("");
-  wrap.querySelectorAll("[data-m]").forEach(b=>b.addEventListener("click",()=>{
-    ministerie=b.dataset.m;
-    wrap.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
-    render();
-  }));
-}
-function render(){
-  const lijst=document.getElementById("lijst");
-  if(!data){lijst.innerHTML='<p class="empty">Gegevens laden…</p>';return;}
-  bouwMinisteries();
-  const items=(data[tab]||[]).filter(i=>(kamer==="alle"||i.kamer===kamer)&&(ministerie==="alle"||i.ministerie===ministerie));
-  lijst.innerHTML=items.length?items.map(kaart).join(""):'<p class="empty">Geen items voor dit ministerie op dit moment.</p>';
-}
-document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{
-  tab=b.dataset.tab;ministerie="alle";
-  document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
-  render();
-}));
-document.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",()=>{
-  kamer=b.dataset.k;
-  document.querySelectorAll("[data-k]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
-  render();
-}));
-fetch("data/kamer.json").then(r=>r.json()).then(d=>{data=d;
-  document.getElementById("bronlabel").textContent=d.bron==="live"?"Gegevens van "+d.bijgewerkt+" (Open Data Portaal Tweede Kamer)":"Voorbeeldgegevens";
-  render();
-}).catch(()=>{document.getElementById("lijst").innerHTML='<p class="empty">Kon data/kamer.json niet laden.</p>';});
-</script>
+<footer>© Pocket Politiek · niet-commercieel</footer>
 </body>
 </html>

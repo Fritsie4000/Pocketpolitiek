@@ -128,6 +128,73 @@ def haal_debatten():
     return out
 
 
+BESLUIT = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Besluit"
+# Parlementair jaar: begint op Prinsjesdag (derde dinsdag van september 2026).
+PARLEMENTAIR_JAAR_START = "2026-09-15T00:00:00Z"
+
+
+def haal_besluiten(soort):
+    """Alle stemmingsbesluiten (aangenomen of verworpen) van het lopende parlementaire jaar."""
+    rijen, skip = [], 0
+    while True:
+        params = {
+            "$filter": f"BesluitSoort eq '{soort}' and Agendapunt/Activiteit/Datum ge {PARLEMENTAIR_JAAR_START} and Verwijderd eq false",
+            "$orderby": "Id",
+            "$top": "250",
+            "$skip": str(skip),
+            "$expand": "Agendapunt($expand=Activiteit)",
+        }
+        blok = lees_json(BESLUIT + "?" + urllib.parse.urlencode(params))["value"]
+        rijen += blok
+        if len(blok) < 250:
+            return rijen
+        skip += 250
+
+
+def categorie(onderwerp):
+    o = (onderwerp or "").lower()
+    if "motie" in o and ("ingediend" in o or o.startswith(("stemmingen", "hoofdelijke stemmingen"))):
+        return "motie"
+    if "begrotingsstaat" in o or "begrotingsstaten" in o:
+        return "begroting"
+    return "wet"
+
+
+def resultaten():
+    """Stand van zaken sinds het begin van het parlementaire jaar.
+
+    Een agendapunt telt als verworpen alleen als er géén aangenomen besluit bij hoort.
+    Anders gaat het om een verworpen amendement of motie binnen een voorstel dat wel is aangenomen.
+    """
+    uit = {"sinds": PARLEMENTAIR_JAAR_START[:10]}
+    aangenomen_ids = set()
+    for sleutel, soort in (("aangenomen", "Stemmen - aangenomen"), ("verworpen", "Stemmen - verworpen")):
+        wetten, begrotingen, moties = {}, {}, set()
+        for b in haal_besluiten(soort):
+            ap = b.get("Agendapunt") or {}
+            act = ap.get("Activiteit") or {}
+            cat = categorie(ap.get("Onderwerp"))
+            if cat == "motie":
+                moties.add(ap.get("Id"))
+                continue
+            if sleutel == "aangenomen":
+                aangenomen_ids.add(ap.get("Id"))
+            elif ap.get("Id") in aangenomen_ids:
+                continue
+            doel = wetten if cat == "wet" else begrotingen
+            doel.setdefault(ap.get("Id"), {
+                "titel": (ap.get("Onderwerp") or "").strip()[:200],
+                "datum": (act.get("Datum") or "")[:10],
+                "link": "https://www.tweedekamer.nl/zoeken?qry=" + (act.get("Nummer") or ""),
+            })
+        uit[sleutel] = {
+            "wetten": sorted(wetten.values(), key=lambda x: x["datum"]),
+            "begrotingen": sorted(begrotingen.values(), key=lambda x: x["datum"]),
+            "moties_aantal": len(moties),
+        }
+    return uit
+
+
 def main():
     out = {
         "bron": "live",
@@ -139,6 +206,7 @@ def main():
         m["ministerie"] = GEEN_MINISTERIE
     out["ministeries"] = MINISTERIES + [GEEN_MINISTERIE]
     out["debatten"] = haal_debatten()
+    out["resultaten"] = resultaten()
     with open("data/kamer.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
