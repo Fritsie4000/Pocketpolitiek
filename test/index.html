@@ -448,11 +448,11 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
 .v-nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px;margin:-3px -3px 44px}.v-nav button{flex:none;min-height:44px;padding:0 18px}
 #uitleg article,#waaromwij,#hoe,#over{scroll-margin-top:88px}
 .v-kop{all:unset;display:block;margin-bottom:64px}
-#uitleg .v-kop h2{font-size:clamp(40px,6vw,84px);line-height:.98;letter-spacing:-.05em;font-weight:750;margin:0 0 24px;max-width:900px;text-wrap:balance}
+.paneel .v-kop h2{font-size:clamp(40px,6vw,84px);line-height:.98;letter-spacing:-.05em;font-weight:750;margin:0 0 24px;max-width:900px;text-wrap:balance}
 .v-kop p{font-size:21px;line-height:1.5;max-width:680px;margin:0}
 .v-deel{margin:0 0 88px}.v-deel h2,.v-wij h2{font-size:clamp(28px,3.2vw,40px)!important;line-height:1.08;letter-spacing:-.035em;margin:0 0 20px!important;text-wrap:balance}
 .v-deel p{font-size:17px;line-height:1.6;max-width:640px;margin:0 0 16px}
-#uitleg .v-deel a,#uitleg .v-eerlijk a{color:var(--muted);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--dim)}#uitleg .v-deel a:hover,#uitleg .v-eerlijk a:hover{color:var(--accent)}
+.paneel .v-deel a,.paneel .v-eerlijk a{color:var(--muted);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--dim)}.paneel .v-deel a:hover,.paneel .v-eerlijk a:hover{color:var(--accent)}
 .v-feiten{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:0 0 32px}
 .v-feiten>div{display:flex;flex-direction:column;border-top:3px solid var(--accent);padding-top:14px}
 .v-feiten dd{order:-1;margin:0 0 8px;font-size:clamp(56px,7vw,92px);line-height:.95;font-weight:750;letter-spacing:-.055em}.v-feiten dt{font-size:16px;line-height:1.4;color:var(--zacht)}.v-feiten small{font-size:14px;margin-top:8px}
@@ -465,9 +465,9 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
 .v-tabel{margin-top:6px}.v-tabel summary{min-height:44px;display:flex;align-items:center;font-size:14px;cursor:pointer}.v-tabel table{border-collapse:collapse;font-size:14px;width:100%;max-width:260px}.v-tabel th{text-align:left;color:var(--muted);font-weight:600}.v-tabel td,.v-tabel th{padding:5px 0;border-bottom:1px solid var(--line)}
 .v-kolommen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px;margin-top:32px}.v-kolommen h3{font-size:20px;letter-spacing:-.02em;margin:0 0 8px}.v-kolommen p{font-size:16px;margin:0}
 .v-wij{background:var(--accent);color:var(--opknop);border-radius:18px;padding:56px;margin:0 0 96px}
-#uitleg .v-wij p,.v-wij h2{color:inherit}.v-wij .v-groot{font-size:22px;line-height:1.45;max-width:760px;margin:0 0 36px}
+.paneel .v-wij p,.v-wij h2{color:inherit}.v-wij .v-groot{font-size:22px;line-height:1.45;max-width:760px;margin:0 0 36px}
 .v-lijst{list-style:none;margin:0 0 40px;padding:0}.v-lijst li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;padding:16px 0;border-top:1px solid rgba(58,21,8,.28);font-size:18px;line-height:1.4}
-.v-eerlijk{background:var(--bg);color:var(--txt);border-radius:12px;padding:28px 32px}.v-eerlijk h3{font-size:22px;letter-spacing:-.02em;margin:0 0 10px}#uitleg .v-eerlijk p{color:var(--zacht);font-size:17px;max-width:720px;margin:0 0 12px}
+.v-eerlijk{background:var(--bg);color:var(--txt);border-radius:12px;padding:28px 32px}.v-eerlijk h3{font-size:22px;letter-spacing:-.02em;margin:0 0 10px}.paneel .v-eerlijk p{color:var(--zacht);font-size:17px;max-width:720px;margin:0 0 12px}
 .v-wij .v-noot{font-size:14px;margin:22px 0 0;max-width:720px}
 #over{margin-top:96px}#over h2{font-size:clamp(28px,3.2vw,40px);letter-spacing:-.035em;margin:0 0 16px}
 @media (max-width:900px){.v-nav{margin-bottom:28px}.v-kop{margin-bottom:44px}.v-kop p{font-size:18px}.v-deel{margin-bottom:64px}.v-feiten{grid-template-columns:minmax(0,1fr);gap:26px}.v-twee{grid-template-columns:minmax(0,1fr);gap:28px}.v-om>div{order:0}.v-kolommen{grid-template-columns:minmax(0,1fr);gap:28px}.v-deel figure{padding:20px 16px}#v-lijn text{font-size:19px}#v-lijn .v-min{display:none}#v-lijn .v-w{font-size:26px}.v-wij{padding:32px 20px;margin-bottom:64px}.v-wij .v-groot{font-size:19px}.v-lijst li{grid-template-columns:minmax(0,1fr);gap:2px;font-size:17px}.v-eerlijk{padding:22px 18px}.waarom-strook{padding:20px}.waarom-strook b{font-size:19px}#over{margin-top:64px}}
@@ -528,6 +528,9 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
 .feit{display:flex;align-items:center;gap:18px;width:100%;border:0;background:none;text-align:left;padding:16px 0;color:var(--txt);text-decoration:none}.feit .hoes{width:72px;flex:0 0 72px}.feit b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:18px;line-height:1.25;letter-spacing:-.015em}.feit i{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:4px}
 .week-hoe{margin-top:14px}.week-hoe summary{min-height:44px;display:flex;align-items:center;font-size:14px;color:var(--muted);cursor:pointer;width:fit-content;gap:10px}.week-hoe p{font-size:15px;line-height:1.55;color:var(--zacht);max-width:720px;margin:0}
 @media (max-width:900px){.week{margin-bottom:52px}.week-raster{grid-template-columns:minmax(0,1fr)}.week-top{padding:20px}.week-top .hoes{width:88px}.feit{gap:14px}.feit .hoes{width:60px;flex-basis:60px}.feit b{font-size:16px}}
+
+#waarom{margin-top:110px;scroll-margin-top:88px}#over{margin-bottom:72px}.v-wij{margin-bottom:28px}.v-bronnoot{font-size:14px;color:var(--muted)!important;max-width:680px}
+@media (max-width:900px){#waarom{margin-top:72px}#over{margin-bottom:44px}}
 </style>
 <meta name="theme-color" content="#12291f">
 </head>
@@ -582,7 +585,7 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
 <div id="resultaten" class="paneel" style="display:none">
   <h1>Het parlement</h1>
   <p class="p-intro">Het parlement maakt wetten en controleert de regering. Het heeft twee delen. De Tweede Kamer bedenkt, verandert en stemt als eerste. De Eerste Kamer kijkt daarna of een wet goed in elkaar zit.</p>
-  <nav class="v-nav" aria-label="Op deze pagina"><button class="knop" data-naar="wie">Wie zitten er?</button><button class="knop" data-naar="hoe">Van plan naar wet</button><button class="knop" data-naar="stemmen">Zo wordt er gestemd</button><button class="knop" data-naar="besluiten">Wat is er besloten?</button></nav>
+  <nav class="v-nav" aria-label="Op deze pagina"><button class="knop" data-naar="wie">Wie zitten er?</button><button class="knop" data-naar="hoe">Van plan naar wet</button><button class="knop" data-naar="stemmen">Zo wordt er gestemd</button><button class="knop" data-naar="besluiten">Wat is er besloten?</button><button class="knop" data-naar="waarom">Hoe gaat het met onze democratie?</button></nav>
   <div class="kamerkeuze" id="wie" role="group" aria-label="Kies een Kamer"><button class="knop on" data-kamer="tk" aria-pressed="true">Tweede Kamer</button><button class="knop" data-kamer="ek" aria-pressed="false">Eerste Kamer</button></div>
   <p class="sub" id="z-sub"></p>
   <div class="zetels">
@@ -627,22 +630,6 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
   <details class="vouw"><summary>Verworpen</summary>
   <div id="r-verworpen"></div></details>
   <p class="toelichting">Een voorstel telt als verworpen alleen als het als geheel is afgewezen. Een verworpen amendement of motie binnen een voorstel dat wel is aangenomen, telt daar niet voor mee. Op basis van de Besluit-gegevens van de Tweede Kamer.</p>
-</div>
-
-<div id="onderwerpen" class="paneel">
-  <div id="o-inhoud"></div>
-  <p class="toelichting" id="o-toel"></p>
-</div>
-
-<div id="uitleg" class="paneel" style="display:none">
-<nav class="v-nav" aria-label="Op deze pagina"><button class="knop" data-naar="over">Over Pocketpolitiek</button><button class="knop" data-naar="waarom">Hoe gaat het met onze democratie?</button><button class="knop" data-naar="waaromwij">Wat wij doen</button></nav>
-  <div class="over" id="over"><div><h1>Den Haag in je broekzak</h1>
-  <p>Pocketpolitiek is een AI-tool die ons helpt de politiek te blijven begrijpen. Op basis van openbare data van ons parlement kan Jan en alleman laagdrempelig volgen wat er in Den Haag gebeurt.</p>
-  <p>We werken, bouwen aan een carrière en moeten de kinderen op tijd ophalen. Het leven is druk, zeker de laatste jaren. Dan blijft er weinig tijd over om de politiek te volgen. En de politiek zelf maakt het niet makkelijk. Je zou geen cursus nodig moeten hebben om de Tweede Kamer te snappen.</p>
-  <p>Je vindt hier geen nieuws van de dag. We kijken naar beleid dat blijft: wat de Tweede en Eerste Kamer besluiten, hoe een wet onderweg verandert en wat er nog op tafel ligt.</p>
-  <p>Je ziet welke wetsvoorstellen, moties, debatten en brieven er spelen, met een titel in gewone taal waar die er is. AI kan fouten maken. Daarom linkt elk stuk naar de Tweede of Eerste Kamer, zodat je de officiële tekst zelf kunt nalezen.</p>
-  <p>Pocketpolitiek is niet-commercieel en geen website van de overheid.</p>
-  </div><div class="muur" id="u-muur"></div></div>
   <article id="waarom">
     <header class="v-kop"><h2>Hoe gaat het met onze democratie?</h2>
     <p>Nederlanders geven om de democratie. Toch hebben weinig mensen vertrouwen in de Tweede Kamer, en denkt bijna de helft geen invloed te hebben. Dit schrijven onderzoekers en adviesraden daarover.</p></header>
@@ -669,15 +656,24 @@ mark{background:none;color:var(--accent);text-decoration:underline;text-decorati
       <div><h3>Desinformatie</h3><p>De Adviesraad Internationale Vraagstukken noemt desinformatie via sociale media een bedreiging voor de democratische rechtsstaat (<a href="https://www.adviesraadinternationalevraagstukken.nl/site/binaries/site-content/collections/documents/2024/06/04/hybride-dreigingen-en-maatschappelijke-weerbaarheid/AIV_Adviesrapport_126_Hybride_dreigingen_en-maatschappelijke_weerbaarheid_WEB-DT.pdf" target="_blank" rel="noopener">AIV, 2024</a>).</p></div>
       <div><h3>Macht van techbedrijven</h3><p>AI kan de democratie versterken, maar de risico's zijn nu groter, zegt dezelfde raad. Die wil een verplicht label op alles wat AI maakt (<a href="https://www.adviesraadinternationalevraagstukken.nl/documenten/publicaties/2025/06/17/ai-technologie-macht-waarden" target="_blank" rel="noopener">AIV, 2025</a>).</p></div>
       </div></section>
-  </article>
-  <section id="waaromwij" class="v-wij"><h2>Daarom Pocketpolitiek</h2>
-    <p class="v-groot">Veel mensen willen best weten wat het parlement doet. Alleen is het lastig te vinden, moeilijk geschreven en verdwijnt het onder het nieuws van de dag. Daar willen wij iets aan doen.</p>
-    <ul class="v-lijst"><li><b>Geen heldere uitleg</b><span>Wij schrijven op wat een wet doet, in gewone taal.</span></li><li><b>Te weinig tijd</b><span>Je kiest zelf je onderwerpen en ziet alleen wat daar speelt.</span></li><li><b>Moe van het nieuws</b><span>Geen ruzies en geen peilingen, wel besluiten die blijven.</span></li><li><b>Onzichtbaar werk</b><span>Je ziet hoe de Tweede en Eerste Kamer een wet behandelen en aanpassen.</span></li><li><b>AI die fouten maakt</b><span>We zeggen waar AI schrijft en linken altijd naar het officiële stuk.</span></li></ul>
-    <div class="v-eerlijk"><h3>Wat een website niet kan</h3><p>Betere informatie lost dit niet alleen op. Te weinig kennis verklaart maar een deel van de onvrede (<a href="https://www.raadopenbaarbestuur.nl/site/binaries/site-content/collections/documents/2025/9/11/naar-een-sterkere-democratie/rob-signalement-naar-een-sterkere-democratie.pdf" target="_blank" rel="noopener">Raad voor het Openbaar Bestuur, p. 32</a>). Mensen willen vooral dat problemen worden opgelost. We weten ook niet of Pocketpolitiek het vertrouwen vergroot, want dat is niet onderzocht.</p><p>Je hoeft na het lezen niet tevreden te zijn over Den Haag. We willen dat je er zelf over kunt oordelen.</p></div>
-    <p class="v-noot">De cijfers en adviezen komen uit de bronnen in de tekst. De keuze daaruit en de conclusie zijn van ons. Deze pagina is met AI geschreven en bijgewerkt op 22 december 2026.</p></section>
+  <p class="v-bronnoot">De cijfers en adviezen komen uit de bronnen in de tekst. De keuze daaruit is van ons. Dit stuk is met AI geschreven, op 22 december 2026.</p></article>
+</div>
 
+<div id="onderwerpen" class="paneel">
+  <div id="o-inhoud"></div>
+  <p class="toelichting" id="o-toel"></p>
+</div>
 
-
+<div id="uitleg" class="paneel" style="display:none">
+  <div class="over" id="over"><div><h1>Den Haag in je broekzak</h1>
+  <p>Pocketpolitiek is een AI-tool die ons helpt de politiek te blijven begrijpen. Op basis van openbare data van ons parlement kan Jan en alleman laagdrempelig volgen wat er in Den Haag gebeurt.</p>
+  <p>We werken, bouwen aan een carrière en moeten de kinderen op tijd ophalen. Dan blijft er weinig tijd over om de politiek te volgen. En de politiek zelf maakt het niet makkelijk. Je zou geen cursus nodig moeten hebben om de Tweede Kamer te snappen.</p>
+  <p>Pocketpolitiek is niet-commercieel en geen website van de overheid.</p>
+  </div><div class="muur" id="u-muur"></div></div>
+  <section id="waaromwij" class="v-wij"><h2>Wat we eraan doen</h2>
+    <ul class="v-lijst"><li><b>Geen heldere uitleg</b><span>We schrijven in gewone taal op wat een wet doet en waarom die er komt.</span></li><li><b>Te weinig tijd</b><span>Je kiest zelf je onderwerpen en ziet eerst wat daar speelt.</span></li><li><b>Moe van het nieuws</b><span>Geen ruzies en geen peilingen, wel besluiten die blijven.</span></li><li><b>Onzichtbaar werk</b><span>Je ziet hoe beide Kamers een wet behandelen en welke partijen voor en tegen stemden.</span></li><li><b>AI die fouten maakt</b><span>We zeggen waar AI schrijft en linken naar het officiële stuk, zodat je het zelf kunt nalezen.</span></li></ul>
+    <div class="v-eerlijk"><h3>Wat een website niet kan</h3><p>Betere informatie lost niet alles op. Te weinig kennis verklaart maar een deel van de onvrede over de politiek (<a href="https://www.raadopenbaarbestuur.nl/site/binaries/site-content/collections/documents/2025/9/11/naar-een-sterkere-democratie/rob-signalement-naar-een-sterkere-democratie.pdf" target="_blank" rel="noopener">Raad voor het Openbaar Bestuur, p. 32</a>). Mensen willen vooral dat problemen worden opgelost. We weten ook niet of Pocketpolitiek het vertrouwen vergroot, want dat is niet onderzocht.</p><p>Je hoeft na het lezen niet tevreden te zijn over Den Haag. We willen dat je er zelf over kunt oordelen.</p></div></section>
+  <button class="waarom-strook" data-hoe="waarom"><span><b>Hoe gaat het met onze democratie?</b><small>Wat onderzoekers en adviesraden zien, met alle bronnen.</small></span><i aria-hidden="true">&#8250;</i></button>
 </div>
 
 <div id="kies" role="dialog" aria-modal="true" aria-labelledby="k-kop" hidden>
@@ -1174,7 +1170,7 @@ function tekenHome(inhoud,toel){
     rij('Terugkijken',terugItems.slice(0,14).map(plaat).join(''))+
     rij('Aangenomen moties',items.filter(i=>i.type==='motie'&&i.uitslag==='aangenomen').sort((a,b)=>b.key.localeCompare(a.key)).slice(0,16).map(plaat).join(''))+
     (eigen?'':'<section class="rij alleen-mobiel" id="per-onderwerp"></section>')+
-    `</div><div class="zij">${zij}</div></div><button class="waarom-strook" data-tab="uitleg"><span><b>Waarom Pocketpolitiek?</b><small>Hoe het met onze democratie gaat, en wat wij daaraan willen doen.</small></span><i aria-hidden="true">&#8250;</i></button>`;
+    `</div><div class="zij">${zij}</div></div><button class="waarom-strook" data-tab="uitleg"><span><b>Over Pocketpolitiek</b><small>Waarom we dit maken, en wat we wel en niet kunnen.</small></span><i aria-hidden="true">&#8250;</i></button>`;
   tekenPillen(); requestAnimationFrame(allePijlen);
   toel.textContent='Titels van wetten zijn door AI herschreven. Aangenomen wetten zijn vergeleken met de samenvatting van de Eerste Kamer, nog niet door een mens nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat grotendeels automatisch. Terugkijken opent Debat Direct, de videodienst van de Tweede Kamer.';
 }
