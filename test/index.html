@@ -334,6 +334,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .klap[aria-expanded=true]::before{transform:translateY(2px) rotate(225deg)}
 .rij .rij-kop .schuif.klap{display:block!important;flex:none}
 @media (prefers-reduced-motion:reduce){details>summary::after,.klap::before{transition:none}}
+.maand.vijf .cel:nth-child(7n){border-right:1px solid var(--line)}.maand.vijf .cel:nth-child(5n){border-right:0}
 .kamerkeuze{display:flex;gap:8px;margin:0 0 18px}.kamerkeuze .knop{padding:10px 18px;font-size:15px}
 .weg li.nee::before{background:#ff6b6b;border-color:#ff6b6b}
 .weg a{display:block;color:var(--accent);margin-top:3px;font-weight:600}
@@ -639,7 +640,12 @@ function zichtbaar(i){
 }
 function opDag(x){const k=sleutel(x);return items.filter(i=>i.key===k && zichtbaar(i));}
 
+// Alleen werkdagen; een weekend verschijnt pas als er echt iets op staat.
+const weekend=x=>x.getDay()===0||x.getDay()===6;
+const dagen=(s,weken=1)=>{ const l=Array.from({length:7*weken},(_,n)=>plus(s,n)); return l.some(x=>weekend(x)&&opDag(x).length)?l:l.filter(x=>!weekend(x)); };
+const werkdag=x=>{ let y=new Date(x); if(weekend(y)&&!opDag(y).length) while(weekend(y)) y=plus(y,1); return y; };
 function beginWeek(){
+  anker=werkdag(anker);
   // Begin bij vandaag; als die week leeg is, spring naar het eerstvolgende debat.
   const start=maandag(vandaag);
   const heeftWeek=items.some(i=>i.key>=sleutel(start)&&i.key<sleutel(plus(start,7)));
@@ -655,21 +661,21 @@ function blok(i){
 
 function kop(){
   if(view==='week' && !mobiel.matches){
-    const s=maandag(anker), e=plus(s,6);
+    const s=maandag(anker), dd=dagen(s), e=dd[dd.length-1];
     document.getElementById('periode').textContent=s.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})+' – '+e.toLocaleDateString('nl-NL',{day:'numeric',month:'short',year:'numeric'});
   } else if(view==='maand' && !mobiel.matches){
     document.getElementById('periode').textContent=anker.toLocaleDateString('nl-NL',{month:'long',year:'numeric'});
   } else {
-    const s=maandag(anker), e=plus(s,6);
+    const s=maandag(anker), dd=dagen(s), e=dd[dd.length-1];
     document.getElementById('periode').textContent=s.toLocaleDateString('nl-NL',{month:'long',year:'numeric'});
   }
 }
 
 function tekenWeek(){
-  const s=maandag(anker), g=document.getElementById('grid');
+  const s=maandag(anker), g=document.getElementById('grid'), DAGEN=dagen(s); g.style.gridTemplateColumns=`repeat(${DAGEN.length},1fr)`;
   let h='';
-  for(let n=0;n<7;n++){
-    const x=plus(s,n), lijst=opDag(x), isV=sleutel(x)===sleutel(vandaag);
+  for(const x of DAGEN){
+    const lijst=opDag(x), isV=sleutel(x)===sleutel(vandaag);
     h+=`<div class="dag${isV?' vandaag':''}"><button class="dag-kop" data-dag="${sleutel(x)}" aria-label="Toon ${x.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}">${x.toLocaleDateString('nl-NL',{weekday:'short'})}<b>${x.getDate()}</b></button>${lijst.map(blok).join('')}</div>`;
   }
   g.innerHTML=h;
@@ -677,10 +683,10 @@ function tekenWeek(){
 
 function tekenMaand(){
   const eerste=new Date(anker.getFullYear(),anker.getMonth(),1);
-  const s=maandag(eerste), m=document.getElementById('maand');
+  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},1fr)`; m.classList.toggle('vijf',MAAND.length===30);
   let h='';
-  for(let n=0;n<42;n++){
-    const x=plus(s,n), lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth(), isV=sleutel(x)===sleutel(vandaag);
+  for(const x of MAAND){
+    const lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth(), isV=sleutel(x)===sleutel(vandaag);
     const max=3;
     h+=`<div class="cel${buiten?' buiten':''}${isV?' vandaag':''}"><div class="nr">${x.getDate()}</div>${lijst.slice(0,max).map(blok).join('')}${lijst.length>max?`<div class="meer">+${lijst.length-max} meer</div>`:''}</div>`;
   }
@@ -689,10 +695,10 @@ function tekenMaand(){
 
 function tekenMaandMobiel(){
   const eerste=new Date(anker.getFullYear(),anker.getMonth(),1);
-  const s=maandag(eerste), m=document.getElementById('maand');
+  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},1fr)`; m.classList.toggle('vijf',MAAND.length===30);
   let h='';
-  for(let n=0;n<42;n++){
-    const x=plus(s,n), lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth();
+  for(const x of MAAND){
+    const lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth();
     const isV=sleutel(x)===sleutel(vandaag), isG=sleutel(x)===sleutel(anker);
     const stip=[...new Set(lijst.map(i=>i.type))].slice(0,3).map(t=>`<i style="background:${KLEUR[t]}"></i>`).join('');
     h+=`<button class="mcel${buiten?' buiten':''}${isV?' vandaag':''}${isG?' gekozen':''}" data-mdag="${sleutel(x)}"><span>${x.getDate()}</span><div class="stippen">${stip}</div></button>`;
@@ -701,10 +707,10 @@ function tekenMaandMobiel(){
 }
 
 function tekenLijst(){
-  const s=maandag(anker), l=document.getElementById('lijst'), st=document.getElementById('strip');
+  const s=maandag(anker), l=document.getElementById('lijst'), st=document.getElementById('strip'), DAGEN=dagen(s);
   let strip='', lijst='';
-  for(let n=0;n<7;n++){
-    const x=plus(s,n), items7=opDag(x), isV=sleutel(x)===sleutel(vandaag);
+  for(const x of DAGEN){
+    const items7=opDag(x), isV=sleutel(x)===sleutel(vandaag);
     strip+=`<button data-dag="${sleutel(x)}" class="${isV?'on':''}${dagKeuze===sleutel(x)?' gekozen':''}" aria-pressed="${dagKeuze===sleutel(x)}">${x.toLocaleDateString('nl-NL',{weekday:'narrow'})}<b>${x.getDate()}</b><i class="${items7.length?'heeft':''}"></i></button>`;
     if(items7.length&&(!dagKeuze||dagKeuze===sleutel(x))){
       lijst+=`<div class="lijstdag${isV?' vandaag':''}" id="d${sleutel(x)}">${x.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}</div>`;
@@ -1217,7 +1223,7 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('kies').hidd
   return; }
   if(e.key==='Escape')sluit();});
 document.getElementById('sluit').onclick=sluit;
-document.getElementById('vandaag').onclick=()=>{anker=new Date(vandaag);view='week';dagKeuze=mobiel.matches?sleutel(vandaag):null;sluitFilter();teken();scrollTo(0,0);};
+document.getElementById('vandaag').onclick=()=>{anker=werkdag(vandaag);view='week';dagKeuze=mobiel.matches?sleutel(anker):null;sluitFilter();teken();scrollTo(0,0);};
 function stap(n){
   dagKeuze=null; sluitFilter();
   if(view==='maand') anker=new Date(anker.getFullYear(),anker.getMonth()+n,1);
