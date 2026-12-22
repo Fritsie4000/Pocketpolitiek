@@ -24,6 +24,10 @@ def iso(m):
 
 def lees_status(tekst, vandaag):
     """Geeft {status, datum} of {status, volgende}, of None als het niet te bepalen is."""
+    m = re.search(r"Eerste Kamer heeft het (?:wets)?voorstel\b[^.]{0,200}?\bop " + DATUM + r"[^.]{0,250}?\b(aangenomen|hamerstuk afgedaan|verworpen)", tekst) \
+        or re.search(r"Eerste Kamer heeft [^.]{0,120}?\bop " + DATUM + r" [^.]{0,120}?voorstel[^.]{0,120}?\b(aangenomen|hamerstuk afgedaan|verworpen)", tekst)
+    if m:
+        return {"status": "verworpen" if m[4] == "verworpen" else "aangenomen", "datum": iso(m.groups()[:3]).isoformat()}
     for zin in re.split(r"(?<=[a-z)])\. ", tekst):
         if ("Eerste Kamer heeft het voorstel" in zin or "Eerste Kamer heeft het voorstel is" in zin or "als hamerstuk afgedaan" in zin) and "Tweede Kamer" not in zin.split("Eerste Kamer")[0]:
             m = re.search(DATUM, zin)
@@ -48,6 +52,18 @@ def lees_status(tekst, vandaag):
     return None
 
 
+def lees_ingang(tekst):
+    """Wanneer gaat de wet in? Alleen als het er duidelijk staat."""
+    i = tekst.lower().find("inwerkingtreding")
+    deel = tekst[i:i + 700] if i >= 0 else ""
+    m = re.search(r"[Mm]et ingang van " + DATUM, deel)
+    if m:
+        return " ".join(m.groups())
+    if "koninklijk besluit" in deel:
+        return "De regering bepaalt de datum"
+    return None
+
+
 def main():
     uit = json.loads(BESTAND.read_text(encoding="utf-8"))
     vandaag, gelukt = datetime.date.today(), 0
@@ -68,15 +84,18 @@ def main():
             print(nr, fout)
             continue
         tekst = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", bron)))
-        deel = tekst[tekst.find("Stand van zaken"):tekst.find("Kerngegevens")]
-        nieuw = lees_status(deel, vandaag)
+        # Na publicatie van een wet ziet de pagina er anders uit; dan lezen we de hele tekst.
+        a, b = tekst.find("Stand van zaken"), tekst.find("Kerngegevens")
+        nieuw = (lees_status(tekst[a:b], vandaag) if 0 <= a < b else None) or lees_status(tekst, vandaag)
         if nieuw:
             if nieuw["status"] != "bezig":
                 rij.pop("volgende", None)
                 if nieuw["status"] == "aangenomen":
-                    rij.setdefault("ingang", "Zie de Eerste Kamer voor de ingangsdatum")
+                    rij.setdefault("ingang", lees_ingang(tekst) or "Zie de Eerste Kamer voor de ingangsdatum")
             rij.update(nieuw)
         uit["wetten"][nr] = rij
+        i = tekst.find("Eerste Kamer heeft")
+        print(nr, rij.get("status"), rij.get("datum") or rij.get("volgende"), "|", rij.get("ingang", ""), "" if rij.get("datum") else "| " + tekst[max(0, i - 20):i + 160])
         gelukt += 1
         time.sleep(1)
     if gelukt:
