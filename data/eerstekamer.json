@@ -98,7 +98,7 @@
   "35985": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/35985_aanpassing_bepalingen_over",
    "status": "bezig",
-   "volgende": "De commissie wacht op antwoord van de minister"
+   "volgende": "De commissie bespreekt de aanpak op 12 januari 2027"
   },
   "36947": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36947_wet_bijmengverplichting",
@@ -115,7 +115,7 @@
   "36924": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36924_implementatiewet_herziene",
    "status": "bezig",
-   "volgende": "De commissie stelt een tweede ronde vragen op"
+   "volgende": "De commissie wacht op antwoord van de minister"
   },
   "36922": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36922_verstrekking_van_een",
@@ -125,8 +125,9 @@
   },
   "36835": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36835_implementatiewet_herziene",
-   "status": "bezig",
-   "volgende": "De commissie wacht op antwoord van de minister"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2026-11-17"
   },
   "36702": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36702_wet_digitale_identificatie",
@@ -176,83 +177,98 @@
   },
   "36903": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36903_wet_borging",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2027-01-26"
   },
   "37007": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37007_implementatiewet",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2026-12-15"
   },
   "37005": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37005_uitvoeringswet_nucleaire",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2027-01-12"
   },
   "37038": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37038_creeren_bevoegdheden_over",
    "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "volgende": "De commissie levert vragen aan op 12 januari 2027"
   },
   "37006": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37006_goedkeuring_van_het",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "Zie de Eerste Kamer voor de ingangsdatum",
+   "datum": "2026-12-15"
   },
   "37000": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37000_verzamelwijziging",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2026-12-15"
   },
   "36989": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36989_uitvoeringswet_verordening",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "Zie de Eerste Kamer voor de ingangsdatum",
+   "datum": "2026-12-15"
   },
   "36967": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36967_reparatiewet_ocw_2026",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "Zie de Eerste Kamer voor de ingangsdatum",
+   "datum": "2026-12-01"
   },
   "36964": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36964_implementatiewet_herstel_en",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2026-11-10"
   },
   "36906": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36906_implementatiewet_richtlijn",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2026-11-10"
   },
   "33315": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/33315_tweede_goedkeuringswet_bes",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "Zie de Eerste Kamer voor de ingangsdatum",
+   "datum": "2026-10-13"
   },
   "36939": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36939_fiscale_verzamelwet_bes",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "1 januari 2027",
+   "datum": "2026-10-06"
   },
   "36937": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36937_wet_digitale_aanvraag",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2026-10-06"
   },
   "36932": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36932_wet_vereenvoudiging",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "1 januari 2027",
+   "datum": "2026-10-06"
   },
   "36920": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36920_wet_implementatie_richtlijn",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "1 januari 2027",
+   "datum": "2026-10-06"
   },
   "36952": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36952_goedkeuring_occar_en_occar",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "Zie de Eerste Kamer voor de ingangsdatum",
+   "datum": "2026-10-06"
   },
   "36875": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36875_uitvoeringswet_verordening",
@@ -261,8 +277,9 @@
   },
   "36880": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36880_wet_uitvoering_eu",
-   "status": "bezig",
-   "volgende": "Nog geen datum bekend"
+   "status": "aangenomen",
+   "ingang": "Zie de Eerste Kamer voor de ingangsdatum",
+   "datum": "2026-09-29"
   }
  },
  "fracties": [
