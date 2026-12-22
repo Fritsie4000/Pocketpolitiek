@@ -274,7 +274,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .z-partij summary i{width:14px;height:14px;border-radius:50%;flex:none}
 .z-partij summary small{font-size:14px;font-weight:400;color:var(--muted)}
 .z-namen{list-style:none;margin:0;padding:0 0 22px 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:9px 24px}
-.z-namen li{line-height:1.35}.z-namen small{display:block;color:var(--muted);font-size:12px}
+.z-namen li{line-height:1.35}.z-namen a{color:var(--txt);text-decoration:none;display:inline-block;padding:5px 0}.z-namen a::after{content:"\2197";color:var(--accent);margin-left:6px;font-size:13px}.z-namen a:hover{text-decoration:underline;text-underline-offset:3px}.z-namen small{display:block;color:var(--muted);font-size:12px}
 .z-stand-kop{margin-top:72px!important}
 @media (max-width:800px){.z-midden{margin-top:-61px}.z-midden strong{font-size:54px}.z-midden span{margin-top:14px}}
 @media (max-width:900px){.zetels{grid-template-columns:minmax(0,1fr);gap:36px;margin:20px 0 48px}.z-wie .z-zoek{display:block!important;order:0}.z-namen{grid-template-columns:repeat(2,minmax(0,1fr));padding-left:0}.z-partij summary{flex-wrap:nowrap}}
@@ -484,6 +484,7 @@ a.kijk::before{content:"";border-left:9px solid currentColor;border-top:6px soli
     <div><h2>Zoek een meerderheid</h2><p class="z-uitleg" id="z-uitleg"></p><div class="z-chips" id="z-chips"></div></div>
   </div>
   <div class="z-wie"><h2 id="z-wiekop"></h2><input type="search" id="z-zoek" class="zoek z-zoek" placeholder="Zoek op naam" aria-label="Zoek op naam"></div>
+  <p class="z-uitleg" id="z-tip"></p>
   <div id="z-leden"></div>
   <h2 class="z-stand-kop">Wat heeft de Tweede Kamer besloten?</h2>
   <p class="sub" id="r-sub"></p>
@@ -1020,7 +1021,7 @@ function lijstRegels(lijst){
 // ---- Zetels: grootste fractie eerst; aangetikte partijen schuiven naar links.
 const PKLEUR={D66:'#1fb65a',VVD:'#ff8a1f',PRO:'#e8364f',PVV:'#4f8fe8',CDA:'#2bb8a6',JA21:'#8d9be0',FVD:'#b0463c','Groep Markuszower':'#8a93ad',SGP:'#d7762b',DENK:'#3fd0d8',ChristenUnie:'#5fb8ff',SP:'#ff5a4d','Groep Keijzer':'#c5b06a',BBB:'#a5d64a',PvdD:'#4f9a55','50PLUS':'#b36be0',Volt:'#7a4bd0'};
 const KABINET=['D66','VVD','CDA'];
-let zetels=null, zKeuze=new Set(KABINET), kamer='tk';
+let profielen=null, zetels=null, zKeuze=new Set(KABINET), kamer='tk';
 const zFracties=()=>kamer==='ek'?(ek?ek.fracties:[]):(zetels?zetels.fracties:[]);
 const zTotaal=()=>kamer==='ek'?75:150, zNodig=()=>kamer==='ek'?38:76;
 const pk=f=>PKLEUR[f.kort]||'#8a93ad';
@@ -1043,10 +1044,11 @@ function tekenLeden(){
   if(!zFracties().length) return; const q=document.getElementById('z-zoek').value.trim().toLowerCase();
   const plat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const html=zFracties().map(f=>{ const l=q?f.leden.filter(x=>plat(x.naam).includes(plat(q))):f.leden; if(!l.length) return '';
-    return `<details class="z-partij"${q?' open':''}><summary><i style="background:${pk(f)}"></i><span>${esc(f.naam)} <small>${f.kort!==f.naam?esc(f.kort)+', ':''}${f.leden.length===1?'1 zetel':f.leden.length+' zetels'}</small></span></summary><ul class="z-namen">${l.map(x=>`<li>${esc(x.naam)}${x.voorzitter?'<small>Fractievoorzitter</small>':x.rol?`<small>${esc(x.rol)}</small>`:''}</li>`).join('')}</ul></details>`; }).join('');
+    return `<details class="z-partij"${q?' open':''}><summary><i style="background:${pk(f)}"></i><span>${esc(f.naam)} <small>${f.kort!==f.naam?esc(f.kort)+', ':''}${f.leden.length===1?'1 zetel':f.leden.length+' zetels'}</small></span></summary><ul class="z-namen">${l.map(x=>`<li>${profielen&&profielen[kamer][x.naam]?`<a href="${profielen[kamer][x.naam]}" target="_blank" rel="noopener">${esc(x.naam)}</a>`:esc(x.naam)}${x.voorzitter?'<small>Fractievoorzitter</small>':x.rol?`<small>${esc(x.rol)}</small>`:''}</li>`).join('')}</ul></details>`; }).join('');
   document.getElementById('z-leden').innerHTML=html||'<p class="o-leeg">Niemand gevonden met die naam in deze Kamer.</p>';
   document.getElementById('z-wiekop').textContent=kamer==='ek'?'Wie zitten er in de Eerste Kamer?':'Wie zitten er in de Tweede Kamer?';
   document.getElementById('z-sub').textContent=kamer==='ek'?`De Eerste Kamer controleert wetten die de Tweede Kamer heeft aangenomen. Ze kan voor of tegen stemmen, maar niets aanpassen. ${ek.fracties.length} fracties, 75 zetels. Stand van 22 december 2026.`:`De Tweede Kamer controleert de regering, past wetten aan en stemt erover. ${zetels.fracties.length} fracties, 150 zetels. Stand van ${datumNl(zetels.bijgewerkt)}.`;
+  document.getElementById('z-tip').textContent='Tik op een naam voor de persoonlijke pagina bij de '+(kamer==='ek'?'Eerste':'Tweede')+' Kamer.';
 }
 document.getElementById('z-zoek').addEventListener('input',tekenLeden);
 function tekenResultaten(){
@@ -1177,8 +1179,10 @@ Promise.all([
   fetch(DATA+'terugkijken.json').then(r=>r.json()).catch(()=>null),
   fetch(DATA+'zetels.json').then(r=>r.json()).catch(()=>null),
   fetch(DATA+'werk.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'eerstekamer.json').then(r=>r.json()).catch(()=>null)
-]).then(([d,o,tk,zz,wk,ee])=>{
+  fetch(DATA+'eerstekamer.json').then(r=>r.json()).catch(()=>null),
+  fetch(DATA+'profielen.json').then(r=>r.json()).catch(()=>null)
+]).then(([d,o,tk,zz,wk,ee,pr])=>{
+  profielen=pr;
   zetels=zz; werk=wk; ek=ee;
   data=d; onderwerpen=o; 
   bouwItems();
