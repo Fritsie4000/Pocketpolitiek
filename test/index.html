@@ -48,13 +48,6 @@ main{flex:1;min-width:0}
 .dag-kop b{display:block;font-size:24px;font-weight:400;color:var(--txt);margin-top:2px}
 .dag.vandaag .dag-kop b{color:var(--opknop);background:var(--knop);border-radius:50%;width:40px;height:40px;line-height:40px;margin:2px auto 0}
 .maand{display:grid;grid-template-columns:repeat(7,1fr)}
-.mcel{border:0;background:none;padding:4px 0 6px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:14px;color:var(--txt);width:100%}
-.mcel.buiten{color:var(--muted)}
-.mcel span{width:32px;height:32px;line-height:32px;border-radius:50%;text-align:center}
-.mcel.vandaag span{background:var(--knop);color:var(--opknop)}
-.mcel.gekozen span{box-shadow:inset 0 0 0 1.5px var(--accent)}
-.stippen{height:5px;display:flex;gap:3px}
-.stippen i{width:5px;height:5px;border-radius:50%;display:block}
 .cel{border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:120px;padding:4px}
 .cel:nth-child(7n){border-right:0}
 .cel.buiten{background:var(--soft);color:var(--muted)}
@@ -327,7 +320,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .klap[aria-expanded=true]::before{transform:translateY(2px) rotate(225deg)}
 .rij .rij-kop .schuif.klap{display:block!important;flex:none}
 @media (prefers-reduced-motion:reduce){details>summary::after,.klap::before{transition:none}}
-.maand.vijf .cel:nth-child(7n){border-right:1px solid var(--line)}.maand.vijf .cel:nth-child(5n){border-right:0}
+
 .dag .blok{width:calc(100% - 12px)}#ministeries label{overflow-wrap:anywhere;hyphens:auto}
 .kamerkeuze{display:flex;gap:8px;margin:0 0 18px}.kamerkeuze .knop{padding:10px 18px;font-size:15px}
 .weg li.nee::before{background:#ff6b6b;border-color:#ff6b6b}
@@ -400,7 +393,7 @@ a.kijk::before{content:"";border-left:9px solid currentColor;border-top:6px soli
 }
 @media (min-width:801px){.home .topics-rij{display:none}}
 @media (prefers-reduced-motion:reduce){.hoes svg{transition:none}}
-.dag.vandaag .dag-kop b,.mcel.vandaag span,.cel.vandaag .nr{background:var(--knop)}
+.dag.vandaag .dag-kop b,.cel.vandaag .nr{background:var(--knop)}
 .regel .echo,.snel .echo{display:none}
 .knop.on{color:var(--opknop);border-color:var(--knop);background:var(--knop)}
 .zoek{color:var(--txt)}.zoek::placeholder{color:var(--muted)}
@@ -561,6 +554,18 @@ button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 .sinds{margin:0 0 22px;font-size:16px;color:var(--zacht)}.sinds b{color:var(--txt)}
 #woorden{margin-top:96px;scroll-margin-top:88px}#woorden h2{font-size:clamp(28px,3.2vw,40px);line-height:1.08;letter-spacing:-.035em;margin:0 0 12px}.woordlijst{max-width:820px;margin-top:20px}.woordlijst .wat{margin:0;border-top:0}.woordlijst .wat:first-child{border-top:1px solid var(--line)}
 .linkknop{border:0;background:none;padding:0;font:inherit;font-size:16px;font-weight:600;color:var(--txt);text-align:left;cursor:pointer}.linkknop:hover{text-decoration:underline;text-underline-offset:3px}
+.mkop{padding:10px 8px;font-size:13px;font-weight:600;color:var(--muted);text-align:right;border-bottom:1px solid var(--line)}.mkop.we{font-weight:400}
+.cel{min-width:0}.cel.we{background:rgba(0,0,0,.14)}.cel.buiten{background:none}.cel.buiten>*{opacity:.5}
+.cel .meer{display:block;width:100%;border:0;background:none;text-align:left;font:inherit;font-size:13px;font-weight:600;color:var(--accent);padding:7px 6px;cursor:pointer}.cel .meer:hover{text-decoration:underline}
+@media (min-width:801px) and (max-width:1180px){.maand .blok small{display:none}}
+@media (max-width:800px){
+  .maand{padding:0 6px}.mkop{padding:6px 0;text-align:center}
+  .cel{min-height:92px;padding:3px 2px 6px;border-width:0 0 1px;border-style:solid;border-color:var(--line);background:none;color:var(--txt);font:inherit;text-align:center;display:flex;flex-direction:column;gap:2px;align-items:stretch;overflow:hidden}.cel.we,.cel.buiten{background:none}
+  .cel .nr,.cel.vandaag .nr{width:28px;height:28px;line-height:28px;margin:0 auto 1px;padding:0;text-align:center;font-size:14px;font-weight:600;color:var(--txt);border-radius:50%}.cel.we .nr{font-weight:400;color:var(--muted)}.cel.vandaag .nr{color:var(--opknop)}
+  .cel.gekozen .nr{box-shadow:inset 0 0 0 2px var(--accent)}.cel.gekozen{background:var(--soft);border-radius:8px}
+  .mini{display:block;height:17px;line-height:17px;padding:0 3px;border-radius:3px;font-size:11px;font-weight:600;letter-spacing:-.02em;text-align:left;white-space:nowrap;overflow:hidden;background:color-mix(in srgb,var(--k) 24%,var(--bg));box-shadow:inset 2px 0 0 var(--k);padding-left:5px}
+  .cel .plus{font-size:11px;font-weight:600;color:var(--muted);line-height:15px}
+}
 .laden{padding:12vh 0;font-size:18px;color:var(--muted)}
 @media (max-width:800px){
   #detail{inset:auto 0 0 0;width:100%;height:auto;min-height:60dvh;max-height:90dvh;border-radius:20px 20px 0 0;transform:translateY(100%);box-shadow:none}
@@ -841,7 +846,7 @@ function kop(){
   if(view==='week' && !mobiel.matches){
     const s=maandag(anker), dd=dagen(s), e=dd[dd.length-1];
     document.getElementById('periode').textContent=s.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})+' – '+e.toLocaleDateString('nl-NL',{day:'numeric',month:'short',year:'numeric'});
-  } else if(view==='maand' && !mobiel.matches){
+  } else if(view==='maand'){
     document.getElementById('periode').textContent=anker.toLocaleDateString('nl-NL',{month:'long',year:'numeric'});
   } else {
     const s=maandag(anker), dd=dagen(s), e=dd[dd.length-1];
@@ -859,30 +864,23 @@ function tekenWeek(){
   g.innerHTML=h;
 }
 
+// De maand: altijd zeven kolommen met de namen van de dagen erboven. Weekenden zijn smaller zolang er niets op staat.
+let maandDag=null, uitMaand=false;
+function maandDagen(){ const eerste=new Date(anker.getFullYear(),anker.getMonth(),1), laatste=new Date(anker.getFullYear(),anker.getMonth()+1,0), s=maandag(eerste), l=[]; for(let x=s;x<=laatste||l.length%7;x=plus(x,1)) l.push(x); return l; }
+function kiesMaandDag(){ const l=maandDagen().filter(x=>x.getMonth()===anker.getMonth()), k=l.map(sleutel); if(maandDag&&k.includes(maandDag)) return; const nu=sleutel(vandaag), met=l.filter(x=>opDag(x).length).map(sleutel); maandDag=met.find(x=>x>=nu)||met[0]||(k.includes(nu)?nu:k[0]); }
 function tekenMaand(){
-  const eerste=new Date(anker.getFullYear(),anker.getMonth(),1);
-  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},minmax(0,1fr))`; m.classList.toggle('vijf',MAAND.length===30);
-  let h='';
-  for(const x of MAAND){
-    const lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth(), isV=sleutel(x)===sleutel(vandaag);
-    const max=3;
-    h+=`<div class="cel${buiten?' buiten':''}${isV?' vandaag':''}"><div class="nr">${x.getDate()}</div>${lijst.slice(0,max).map(blok).join('')}${lijst.length>max?`<div class="meer">+${lijst.length-max} meer</div>`:''}</div>`;
+  const l=maandDagen(), klein=mobiel.matches, m=document.getElementById('maand'), vol=l.some(x=>weekend(x)&&opDag(x).length), we=vol?'1fr':klein?'.6fr':'.42fr';
+  m.style.gridTemplateColumns=`repeat(5,minmax(0,1fr)) repeat(2,minmax(0,${we}))`; if(klein) kiesMaandDag();
+  let h=l.slice(0,7).map(x=>`<div class="mkop${weekend(x)?' we':''}">${x.toLocaleDateString('nl-NL',{weekday:'short'})}</div>`).join('');
+  for(const x of l){
+    const k=sleutel(x), lijst=opDag(x), max=3, over=lijst.length-max, kl=`cel${weekend(x)?' we':''}${x.getMonth()!==anker.getMonth()?' buiten':''}${k===sleutel(vandaag)?' vandaag':''}`, naam=x.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'});
+    h+=klein?`<button class="${kl}${k===maandDag?' gekozen':''}" data-mdag="${k}" aria-pressed="${k===maandDag}" aria-label="${naam}, ${lijst.length?lijst.length+' op de agenda':'niets op de agenda'}"><span class="nr">${x.getDate()}</span>${lijst.slice(0,max).map(i=>`<span class="mini" style="--k:${KLEUR[i.type]}">${esc(i.titel)}</span>`).join('')}${over>0?`<span class="plus">+${over}</span>`:''}</button>`
+      :`<div class="${kl}"><div class="nr">${x.getDate()}</div>${lijst.slice(0,max).map(blok).join('')}${over>0?`<button class="meer" data-mdag="${k}" aria-label="Toon alles op ${naam}">+${over} meer</button>`:''}</div>`;
   }
   m.innerHTML=h;
 }
-
-function tekenMaandMobiel(){
-  const eerste=new Date(anker.getFullYear(),anker.getMonth(),1);
-  const s=maandag(eerste), m=document.getElementById('maand'), MAAND=dagen(s,6); m.style.gridTemplateColumns=`repeat(${MAAND.length/6},minmax(0,1fr))`; m.classList.toggle('vijf',MAAND.length===30);
-  let h='';
-  for(const x of MAAND){
-    const lijst=opDag(x), buiten=x.getMonth()!==anker.getMonth();
-    const isV=sleutel(x)===sleutel(vandaag), isG=sleutel(x)===sleutel(anker);
-    const stip=[...new Set(lijst.map(i=>i.type))].slice(0,3).map(t=>`<i style="background:${KLEUR[t]}"></i>`).join('');
-    h+=`<button class="mcel${buiten?' buiten':''}${isV?' vandaag':''}${isG?' gekozen':''}" data-mdag="${sleutel(x)}"><span>${x.getDate()}</span><div class="stippen">${stip}</div></button>`;
-  }
-  m.innerHTML=h;
-}
+const kaart=i=>`<button class="kaart" style="border-left-color:${KLEUR[i.type]}" data-id="${i.nr}"><span>${esc(i.titel)}</span><small>${i.label}${i.min?' · '+i.min:''}</small></button>`;
+function tekenMaandDag(){ const x=dag(maandDag), l=opDag(x); document.getElementById('lijst').innerHTML=`<div class="lijstdag${maandDag===sleutel(vandaag)?' vandaag':''}">${x.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}</div>`+(l.map(kaart).join('')||'<div class="leeg">Niets op de agenda op deze dag.</div>'); }
 
 function tekenLijst(){
   const s=maandag(anker), l=document.getElementById('lijst'), st=document.getElementById('strip'), DAGEN=dagen(s);
@@ -892,11 +890,11 @@ function tekenLijst(){
     strip+=`<button data-dag="${sleutel(x)}" class="${isV?'on':''}${dagKeuze===sleutel(x)?' gekozen':''}" aria-pressed="${dagKeuze===sleutel(x)}">${x.toLocaleDateString('nl-NL',{weekday:'narrow'})}<b>${x.getDate()}</b><i class="${items7.length?'heeft':''}"></i></button>`;
     if(items7.length&&(!dagKeuze||dagKeuze===sleutel(x))){
       lijst+=`<div class="lijstdag${isV?' vandaag':''}" id="d${sleutel(x)}">${x.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}</div>`;
-      lijst+=(dagKeuze?items7:items7.slice(0,8)).map(i=>`<button class="kaart" style="border-left-color:${KLEUR[i.type]}" data-id="${i.nr}"><span>${esc(i.titel)}</span><small>${i.label}${i.min?' · '+i.min:''}</small></button>`).join('')+(!dagKeuze&&items7.length>8?`<button class="tekstknop meer-lijst" data-dag="${sleutel(x)}">Nog ${items7.length-8} op deze dag</button>`:'');
+      lijst+=(dagKeuze?items7:items7.slice(0,8)).map(kaart).join('')+(!dagKeuze&&items7.length>8?`<button class="tekstknop meer-lijst" data-dag="${sleutel(x)}">Nog ${items7.length-8} op deze dag</button>`:'');
     }
   }
   if(!lijst) lijst=`<div class="leeg">${dagKeuze?'Niets op de agenda op '+dag(dagKeuze).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.':'Geen items in deze week.'}</div>`;
-  if(dagKeuze) lijst+='<button class="tekstknop heleweek" data-heleweek>Toon de hele week</button>';
+  if(dagKeuze) lijst+='<button class="tekstknop heleweek" data-heleweek>'+(uitMaand?'Terug naar de maand':'Toon de hele week')+'</button>';
   st.innerHTML=strip; l.innerHTML=lijst;
 }
 
@@ -914,10 +912,8 @@ function teken(){
     document.getElementById('grid').style.display=maandAan?'none':'';
     document.getElementById('maand').style.display=maandAan?'grid':'none';
     document.getElementById('strip').style.display=(maandAan&&mobiel.matches)?'none':'';
-    document.getElementById('lijst').style.display=(maandAan&&mobiel.matches)?'none':'';
-    if(maandAan){ if(mobiel.matches) tekenMaandMobiel(); else tekenMaand(); }
-    else tekenWeek();
-    tekenLijst();
+    if(maandAan) tekenMaand(); else tekenWeek();
+    if(maandAan&&mobiel.matches) tekenMaandDag(); else tekenLijst();
   } else {
     document.getElementById('agenda').style.display='none';
     document.getElementById('resultaten').style.display=tab==='resultaten'?'block':'none';
@@ -1449,7 +1445,7 @@ function ga(nieuw){ if(!detailNu) onthoud(); leegZoek(); dicht(); sluitFilter();
 function terug(){
   if(oZoek){ leegZoek(); teken(); return; }
   if(tab==='agenda'&&document.getElementById('filters').classList.contains('open')){ sluitFilter(); return; }
-  if(tab==='agenda'&&dagKeuze){ dagKeuze=null; teken(); return; }
+  if(tab==='agenda'&&dagKeuze){ dagKeuze=null; if(uitMaand){ view='maand'; uitMaand=false; } teken(); return; }
   if(bezig) return; if(kanTerug&&achteruit(1)) return;
   ga(mKeuze?{tab:'onderwerpen',oWeergave:'ministerie'}:{tab:'onderwerpen'});
 }
@@ -1490,12 +1486,13 @@ document.addEventListener('click',e=>{
   const sc=e.target.closest('[data-schuif]');
   if(sc){ const r=sc.closest('.rij').querySelector('.baan'); r.scrollBy({left:+sc.dataset.schuif*r.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); return; }
   const md=e.target.closest('[data-mdag]');
-  if(md){ anker=dag(md.dataset.mdag); dagKeuze=md.dataset.mdag; view='week'; sluitFilter(); teken(); return; }
+  if(md){ const k=md.dataset.mdag, x=dag(k); if(mobiel.matches){ if(x.getMonth()!==anker.getMonth()) anker=x; maandDag=k; sluitFilter(); teken(); const f=document.querySelector(`.cel[data-mdag="${k}"]`); if(f) f.focus({preventScroll:true}); const t=document.getElementById('lijst').getBoundingClientRect().top; if(t>innerHeight-260) scrollTo({top:scrollY+t-innerHeight*.5,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }
+    else { anker=x; dagKeuze=k; view='week'; uitMaand=true; sluitFilter(); teken(); scrollTo(0,0); } return; }
   const d=e.target.closest('[data-dag]');
   if(d){ dagKeuze=dagKeuze===d.dataset.dag?null:d.dataset.dag; anker=dag(d.dataset.dag); sluitFilter(); teken(); return; }
-  if(e.target.closest('[data-heleweek]')){ dagKeuze=null; teken(); return; }
+  if(e.target.closest('[data-heleweek]')){ dagKeuze=null; if(uitMaand){ view='maand'; uitMaand=false; } teken(); return; }
   const v=e.target.closest('[data-view]');
-  if(v){ view=v.dataset.view; dagKeuze=null; sluitFilter(); teken(); return; }
+  if(v){ view=v.dataset.view; uitMaand=false; dagKeuze=null; sluitFilter(); teken(); return; }
   const ow=e.target.closest('[data-oweergave]');
   if(ow){ if(ow.getAttribute('aria-pressed')==='true') return; ga({tab:'onderwerpen',oWeergave:ow.dataset.oweergave}); return; }
   const lm=e.target.closest('[data-meer],[data-minder],[data-lfilter]');
@@ -1521,9 +1518,9 @@ document.addEventListener('keydown',e=>{if(!document.getElementById('kies').hidd
   return; }
 });
 document.getElementById('sluit').onclick=sluit;
-document.getElementById('vandaag').onclick=()=>{anker=werkdag(vandaag);view='week';dagKeuze=mobiel.matches?sleutel(anker):null;sluitFilter();teken();scrollTo(0,0);};
+document.getElementById('vandaag').onclick=()=>{ uitMaand=false; if(view==='maand'){ anker=new Date(vandaag); maandDag=sleutel(vandaag); } else { anker=werkdag(vandaag); dagKeuze=mobiel.matches?sleutel(anker):null; } sluitFilter();teken();scrollTo(0,0);};
 function stap(n){
-  dagKeuze=null; sluitFilter();
+  dagKeuze=null; uitMaand=false; sluitFilter();
   if(view==='maand') anker=new Date(anker.getFullYear(),anker.getMonth()+n,1);
   else anker=plus(anker,7*n);
   teken();
