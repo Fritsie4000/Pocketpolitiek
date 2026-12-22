@@ -16,7 +16,8 @@ jobs:
       - run: python scripts/update_data.py
       - run: python scripts/zetels.py
         continue-on-error: true
-      - run: python scripts/nieuws.py
+      - run: python scripts/werk.py
+        continue-on-error: true
       - run: python scripts/debatdirect.py
         continue-on-error: true
       - name: Commit als er iets gewijzigd is

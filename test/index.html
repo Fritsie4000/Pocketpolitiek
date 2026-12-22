@@ -276,6 +276,45 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .z-stand-kop{margin-top:72px!important}
 @media (max-width:800px){.z-midden{margin-top:-61px}.z-midden strong{font-size:54px}.z-midden span{margin-top:14px}}
 @media (max-width:900px){.zetels{grid-template-columns:minmax(0,1fr);gap:36px;margin:20px 0 48px}.z-wie .z-zoek{display:block!important;order:0}.z-namen{grid-template-columns:repeat(2,minmax(0,1fr));padding-left:0}.z-partij summary{flex-wrap:nowrap}}
+#kies{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;overflow:auto}
+#kies[hidden]{display:none}body.kiest{overflow:hidden}
+.k-binnen{max-width:1080px;width:100%;margin:auto;padding:48px 32px 24px}
+#kies h1{font-size:clamp(38px,5vw,68px);line-height:1;letter-spacing:-.045em;font-weight:750;margin:0 0 16px;outline:none;text-wrap:balance}
+#kies p{font-size:18px;line-height:1.5;color:var(--zacht);margin:0 0 28px;max-width:600px}
+#kies .muur{gap:12px}
+#kies .muur .hoes em{font-size:12px}
+#kies .muur button{border-radius:10px;padding:4px;box-shadow:0 0 0 0 var(--txt);transition:box-shadow .15s}
+#kies .muur button .hoes{opacity:.72;transition:opacity .15s}
+#kies .muur button[aria-pressed=true]{box-shadow:0 0 0 3px var(--txt)}
+#kies .muur button[aria-pressed=true] .hoes{opacity:1}
+#kies .muur button[aria-pressed=true] .hoes::after{content:"\2713";position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:#fff;color:#0d1330;font-weight:700;font-size:15px;display:grid;place-items:center}
+#kies .k-privacy{font-size:14px;color:var(--muted);margin:22px 0 0}
+.k-balk{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:14px 32px calc(14px + env(safe-area-inset-bottom))}
+.groot{white-space:nowrap;padding:13px 22px;font-size:16px}.groot:disabled{background:var(--soft);color:var(--muted);border-color:var(--line);cursor:default}
+.held .groot{margin-top:22px}
+.held-eigen{margin:0 0 36px}.held-eigen h1{font-size:clamp(38px,4.6vw,64px);line-height:1;letter-spacing:-.045em;font-weight:750;margin:0 0 18px}
+.k-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kop-knop{border:0;background:none;padding:0;font:inherit;letter-spacing:inherit}.kop-knop:hover{text-decoration:underline;text-underline-offset:5px}
+.gedaan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:56px;background:var(--soft);border-radius:14px;padding:36px;margin:0 0 56px;align-items:center}
+.gedaan h2{font-size:26px;font-weight:700;letter-spacing:-.03em;margin:0 0 24px;text-wrap:balance}
+.cijfers{margin:0;display:grid;gap:14px}
+.cijfers>div{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:14px}
+.cijfers dd{margin:0;font-size:52px;font-weight:750;letter-spacing:-.05em;line-height:1;min-width:108px}
+.cijfers dt{font-size:16px;color:var(--zacht)}
+.licht>button{display:flex;align-items:center;gap:16px;border:0;background:none;padding:0;text-align:left;margin-bottom:22px}
+.licht>button .hoes{width:76px;flex:0 0 76px}
+.licht small{display:block;color:var(--muted);font-size:13px;margin-bottom:3px}
+.licht b{font-size:18px;line-height:1.25;letter-spacing:-.015em}.licht>button:hover b{text-decoration:underline}
+.weg{list-style:none;margin:0;padding:0}
+.weg li{position:relative;padding:0 0 16px 28px}
+.weg li::before{content:"";position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;border:2px solid #56639a;box-sizing:border-box}
+.weg li.klaar::before{background:#4fd08b;border-color:#4fd08b}
+.weg li:not(:last-child)::after{content:"";position:absolute;left:5px;top:19px;bottom:-1px;width:2px;background:#3a4680}
+.weg li:last-child{padding-bottom:0}
+.weg b{display:block;font-size:15px;font-weight:650}.weg span{color:var(--muted);font-size:14px;line-height:1.4}
+#d-weg:not(:empty){margin:18px 0;padding:18px;background:var(--soft);border-radius:10px}
+@media (max-width:900px){.gedaan{grid-template-columns:minmax(0,1fr);gap:32px;padding:24px 20px;margin-bottom:44px}}
+@media (max-width:800px){.k-binnen{padding:28px 16px 20px}#kies .muur{grid-template-columns:repeat(3,1fr);gap:6px}#kies .muur .hoes em{font-size:10.5px;padding:2px 5px;left:5px;right:5px;bottom:5px}#kies p{font-size:16px;margin-bottom:20px}.k-balk{padding:12px 16px calc(12px + env(safe-area-inset-bottom));justify-content:space-between}.k-balk .alles{padding-left:0}.held .groot{margin-top:18px}.held{margin-bottom:32px!important}}
 .terug{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;white-space:nowrap}
 .terug:hover{border-color:var(--txt)}
 .terug[hidden]{display:none}
@@ -315,7 +354,7 @@ a.kijk::before{content:"";border-left:9px solid currentColor;border-top:6px soli
 .teller b{font-size:clamp(48px,6vw,84px);font-weight:750;letter-spacing:-.05em;line-height:1}
 .teller span{font-size:15px;display:block;margin-top:6px}
 .r-lijst a{font-size:16px;font-weight:600}
-.alles{border:0;background:none;color:var(--accent);font-weight:600;font-size:14px;padding:8px}
+.alles{white-space:nowrap;border:0;background:none;color:var(--accent);font-weight:600;font-size:14px;padding:8px}
 .rij.uit .baan{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 22px;overflow:visible}
 .rij.uit .baan .plaat{width:auto}.rij.uit .schuif{display:none}
 #detail{border-radius:0;box-shadow:-1px 0 0 var(--line),-24px 0 60px rgba(0,0,0,.5)}
@@ -430,15 +469,28 @@ a.kijk::before{content:"";border-left:9px solid currentColor;border-top:6px soli
 <div id="uitleg" class="paneel" style="display:none">
   <div class="over"><div><h1>Blijf de politiek begrijpen</h1>
   <p>Pocket Politiek is een AI-tool die ons helpt de politiek te blijven begrijpen. Op basis van openbare data van ons parlement kan Jan en alleman laagdrempelig volgen wat er in Den Haag gebeurt.</p>
+  <p>We werken, bouwen aan een carrière en moeten de kinderen op tijd ophalen. Het leven is druk, zeker de laatste jaren. Dan blijft er weinig tijd over om de politiek te volgen. En de politiek zelf maakt het niet makkelijk. Je zou geen cursus nodig moeten hebben om de Tweede Kamer te snappen.</p>
+  <p>Je vindt hier geen nieuws van de dag. We kijken naar beleid dat blijft: wat de Kamer besluit, hoe een wet onderweg verandert en wat er nog op tafel ligt.</p>
   <p>Je ziet welke wetsvoorstellen, moties, debatten en brieven er spelen, met een titel in gewone taal waar die er is. AI kan fouten maken. Daarom linkt elk stuk naar de Tweede Kamer, zodat je de officiële tekst zelf kunt nalezen.</p>
   <p>Pocket Politiek is niet-commercieel en geen website van de overheid.</p>
   </div><div class="muur" id="u-muur"></div></div>
+</div>
+
+<div id="kies" role="dialog" aria-modal="true" aria-labelledby="k-kop" hidden>
+  <div class="k-binnen">
+    <h1 id="k-kop" tabindex="-1">Wat interesseert jou?</h1>
+    <p>Kies een paar onderwerpen. Dan laten we eerst zien wat de Tweede Kamer daaraan doet.</p>
+    <div class="muur" id="k-muur"></div>
+    <p class="k-privacy">Geen account nodig. Je keuze blijft op dit apparaat en is altijd aan te passen.</p>
+  </div>
+  <div class="k-balk"><button class="alles" id="k-over"></button><button class="knop on groot" id="k-klaar"></button></div>
 </div>
 
 <div id="detail" aria-live="polite">
   <button class="sluit" id="sluit" >Sluiten</button>
   <div class="soort" id="d-soort"></div>
   <h3 id="d-titel"></h3>
+  <div id="d-weg"></div>
   <dl>
     <dt>Datum</dt><dd id="d-datum"></dd>
     <dt>Ministerie</dt><dd id="d-min"></dd>
@@ -632,7 +684,7 @@ const WETTEN_PLAIN=[
  {m:"Wijziging van enkele belastingwetten en enige andere wetten (Belastingplan 2027)",t:"Belastingplan 2027",u:"De jaarlijkse wijziging van de belastingregels."}
 ];
 function plainWet(titel){ return WETTEN_PLAIN.find(w=>(titel||'').startsWith(w.m)); }
-let oKeuze=null, oWeergave='onderwerpen', mKeuze=null, oZoek='', nieuwsData=null;
+let oKeuze=null, oWeergave='onderwerpen', mKeuze=null, oZoek='';
 function hitT(x){return [x.titel_nl,x.uitleg_nl,x.titel_officieel,x.nummer,x.debat].join(' ').toLowerCase().includes(oZoek);}
 function hitI(i){return [i.titel,i.uitleg,i.officieel,i.nummer,i.min].join(' ').toLowerCase().includes(oZoek);}
 function zoekRegel(i,extra){return `<button class="kaart" style="border-left-color:${KLEUR[i.type]}" data-id="${items.indexOf(i)}"><span>${esc(i.titel)}</span><small>${esc(i.key)} · ${esc(i.nummer)}${extra?' · '+esc(extra):''}</small></button>`;}
@@ -680,7 +732,10 @@ const WOORDEN=[
  ['samenleven',/omroep|mediawet|jeugdbescherm|openbare orde|affectieschade|auteursrecht|rechtenbeheer/],
  ['politiek-bestuur',/topinkomens|wnt|wetgevingsplanning|caribisch/]];
 const MIN_TOPIC=[[/buitenl|internationaal|europese/,'buitenland'],[/defensie/,'defensie'],[/asiel|migratie/,'migratie-integratie'],[/onderwijs/,'onderwijs'],[/volksgez|zorg/,'zorg'],[/klimaat|landbouw|natuur/,'klimaat'],[/volkshuis|huisvesting/,'wonen'],[/sociale|werk/,'werk'],[/financi|econom/,'economie-inkomen'],[/justitie/,'samenleven'],[/binnenl|koninkrijk|bestuur/,'politiek-bestuur']];
+const PLAT={"37052": {"t": "Stikstof: voortaan telt de uitstoot, niet de neerslag", "u": "De wettelijke doelen gaan over hoeveel stikstof wordt uitgestoten, in plaats van hoeveel er in de natuur neerkomt.", "k": ["klimaat"], "i": "cow"}, "36976": {"t": "Vergunningen voor laadpalen en winkels langs de snelweg worden geveild", "u": "Het aantal vergunningen op verzorgingsplaatsen wordt beperkt en vooraf vastgesteld. Daarna worden ze geveild.", "k": ["economie-inkomen", "klimaat"], "i": "gas-pump"}, "36972": {"t": "Aangepaste regels voor hoogopgeleide werknemers van buiten de EU", "u": "Wijzigt een wetsvoorstel dat Europese regels invoert voor mensen van buiten de EU met een hooggekwalificeerde baan.", "k": ["migratie-integratie", "werk"], "i": "identification-card"}, "36713": {"t": "Eigen bijdrage voor Wmo-hulp hangt vaker af van wat je kunt betalen", "u": "Gemeenten mogen voor meer voorzieningen een eigen bijdrage vragen die past bij iemands financiële draagkracht.", "k": ["zorg"], "i": "wheelchair"}, "36995": {"t": "Budget voor de publieke omroep wordt aangepast", "u": "Wijzigt de bijdrage van het Rijk aan de publieke media.", "k": ["samenleven"], "i": "television-simple"}, "36984": {"t": "Wet over afpakken van het Nederlanderschap wordt ingetrokken", "u": "Trekt de wet uit 2017 in over het intrekken van het Nederlanderschap in het belang van de nationale veiligheid.", "k": ["migratie-integratie", "politiek-bestuur"], "i": "identification-card"}, "37053": {"t": "Box 3: vaker belasting op winst bij verkoop", "u": "Breidt de vermogenswinstbelasting in box 3 uit.", "k": ["economie-inkomen"], "i": "chart-line-up"}, "37025": {"t": "Aanpassing van de minimumbelasting voor bedrijven", "u": "Neemt internationaal afgesproken regels over in de Wet minimumbelasting 2024.", "k": ["economie-inkomen"], "i": "coins"}, "37024": {"t": "Andere belasting op aandelenopties bij start-ups", "u": "Wijzigt de belasting op aandelenopties van werknemers van start-ups en scale-ups. De stakingsaftrek en de meewerkaftrek verdwijnen.", "k": ["economie-inkomen", "werk"], "i": "chart-line-up"}, "37023": {"t": "Kleinere belastingmaatregelen voor 2027", "u": "Een pakket losse wijzigingen in de belastingwetten.", "k": ["economie-inkomen"], "i": "currency-eur"}, "37022": {"t": "Belastingplan 2027", "u": "De jaarlijkse wijziging van de belastingregels.", "k": ["economie-inkomen"], "i": "currency-eur"}, "36700": {"t": "Luchtvaartverdrag met Ivoorkust", "u": "De Kamer keurt een verdrag over vluchten tussen beide landen goed.", "k": ["buitenland"], "i": "airplane-tilt"}, "36634": {"t": "Luchtvaartverdrag tussen de EU en Zuidoost-Azië", "u": "De Kamer keurt een verdrag over luchtvervoer met de ASEAN-landen goed.", "k": ["buitenland"], "i": "airplane-tilt"}, "36876": {"t": "Europese regels voor het straffen van milieucriminaliteit", "u": "Voert nieuwe Europese afspraken in over milieubescherming via het strafrecht.", "k": ["klimaat", "samenleven"], "i": "tree"}, "36586": {"t": "Betere aanpak van rijden onder invloed", "u": "Vervangt de regels voor mensen die opnieuw een ernstig verkeersdelict plegen en voegt nieuwe maatregelen toe.", "k": ["samenleven"], "i": "car-profile"}, "36585": {"t": "Alcoholmeter controleert of iemand zich aan een alcoholverbod houdt", "u": "Maakt de Alcoholmeter mogelijk als controlemiddel bij een alcoholverbod.", "k": ["samenleven"], "i": "police-car"}, "36918": {"t": "Tijdelijke maatregelen tegen terrorisme worden blijvend", "u": "Maakt de tijdelijke wet met bestuurlijke maatregelen tegen terrorisme permanent.", "k": ["samenleven", "defensie"], "i": "shield-chevron"}, "35985": {"t": "Nieuwe regels voor overheden die zelf zaken op de markt aanbieden", "u": "Past de bepalingen over markt en overheid in de Mededingingswet aan.", "k": ["economie-inkomen", "politiek-bestuur"], "i": "handshake"}, "36947": {"t": "Meer groen gas in het gas dat we gebruiken", "u": "Een groter deel van het geleverde gas moet uit hernieuwbare bronnen komen.", "k": ["klimaat"], "i": "fire-simple"}, "36938": {"t": "Verzameling kleinere belastingwijzigingen", "u": "De Fiscale verzamelwet 2027, met losse aanpassingen in belastingwetten.", "k": ["economie-inkomen"], "i": "currency-eur"}, "36924": {"t": "Nieuwe Europese regels voor consumentenkrediet", "u": "Voert Europese afspraken in over leningen aan consumenten.", "k": ["economie-inkomen"], "i": "coins"}, "36922": {"t": "Extra tegemoetkoming voor studenten uit het leenstelsel", "u": "Regelt een aanvullende tegemoetkoming voor wie onder het studievoorschotstelsel studeerde.", "k": ["onderwijs"], "i": "graduation-cap"}, "36835": {"t": "Europese regels tegen mensenhandel", "u": "Voert nieuwe Europese afspraken in over het voorkomen van mensenhandel en het beschermen van slachtoffers.", "k": ["samenleven", "migratie-integratie"], "i": "hand-heart"}, "36702": {"t": "Regels voor digitaal inloggen in de zorg", "u": "Gaat over hoe je digitaal bewijst wie je bent in de zorg en de jeugdzorg.", "k": ["zorg", "digitalisering-ai"], "i": "cpu"}, "36655": {"t": "Nieuwe normen en handhaving voor Schiphol", "u": "Voert een nieuw stelsel in voor de luchthaven en legt de Maatschappelijke Raad Schiphol vast.", "k": ["klimaat", "economie-inkomen"], "i": "airplane-tilt"}, "36799": {"t": "UWV, SVB en gemeenten kunnen je uit zichzelf helpen", "u": "Moet proactieve dienstverlening door deze organisaties makkelijker maken.", "k": ["economie-inkomen", "werk"], "i": "hand-heart"}, "36899": {"t": "Andere maximumboete bij overtredingen in de visserij", "u": "Past de hoogste bestuurlijke boete aan vanwege Europese regels over visserijcontrole.", "k": ["economie-inkomen", "klimaat"], "i": "boat"}, "36892": {"t": "Kandidaat-bestuurders krijgen een integriteitscheck", "u": "Regelt een risicoanalyse voor kandidaat-bestuurders van gemeenten, provincies en waterschappen.", "k": ["politiek-bestuur"], "i": "bank"}, "36889": {"t": "Meer archieven met persoonsgegevens in te zien", "u": "Verruimt de mogelijkheden om zulke archieven te raadplegen en te gebruiken.", "k": ["politiek-bestuur", "digitalisering-ai"], "i": "books"}, "36879": {"t": "Nieuwe Europese regels voor schone lucht", "u": "Voert de herziene richtlijn luchtkwaliteit in.", "k": ["klimaat", "zorg"], "i": "tree"}, "36832": {"t": "Twee zorgberoepen komen in het officiële beroepsregister", "u": "Het gaat om de medisch hulpverlener acute zorg en de klinisch fysicus.", "k": ["zorg", "werk"], "i": "heartbeat"}, "36774": {"t": "Toezichthouder ACM krijgt meer grip op fusies en overnames", "u": "Een voorstel van Kamerlid Bushoff om het toezicht op concentraties uit te breiden.", "k": ["economie-inkomen"], "i": "scales"}};
+const hoortBij=(i,t)=>i.topics?i.topics.includes(t):topicVan(i)===t;
 function topicVan(i){
+  if(i.topics) return i.topics[0];
   const t=(i.officieel+' '+i.uitleg).toLowerCase(), w=WOORDEN.find(x=>x[1].test(i.officieel.toLowerCase()))||WOORDEN.find(x=>x[1].test(t));
   if(w) return w[0];
   const m=MIN_TOPIC.find(x=>x[0].test((i.min||'').toLowerCase())); return m?m[1]:'overig';
@@ -745,8 +800,8 @@ function hoes(topic,sleutelTekst,eigen){
   return `<svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="100" height="100" fill="${bg}"/><g class="echo">${s}</g>${u(0,`fill="${fg}" stroke="${bg}" stroke-width="5" paint-order="stroke"`)}</svg>`;
 }
 function hoesVan(i){
-  const t=(i.type==='motie'?i.uitleg:i.officieel+' '+i.titel).toLowerCase(), x=ICONEN.find(r=>r[1].test(t));
-  return hoes(topicVan(i),i.nummer||i.titel,x&&[x[0],x[2],x[3]]);
+  const t=(i.type==='motie'?i.uitleg:i.officieel+' '+i.titel).toLowerCase(), x=i.icoon?ICONEN.find(r=>r[0]===i.icoon):ICONEN.find(r=>r[1].test(t));
+  return hoes(topicVan(i),i.nummer||i.titel,x?[x[0],x[2],x[3]]:i.icoon&&[i.icoon,...(TOPIC_ICOON[topicVan(i)]||TOPIC_ICOON.overig).slice(1)]);
 }
 const KORT={wet:'Wet',debat:'Debat',motie:'Motie',brief:'Brief',terug:'Terugkijken'};
 function dagKort(s){return dag(s).toLocaleDateString('nl-NL',{day:'numeric',month:'short'});}
@@ -757,12 +812,13 @@ function nette(i){
 }
 function onder(i){
   if(i.type==='motie'){ const m=i.uitleg.match(/van (?:het lid|de leden) (.+?)(?: c\.s\.)? over /); return (m?m[1]+' · ':'')+dagKort(i.key); }
+  if(i.w) return i.w.wijzigingen_aangenomen?`${i.w.wijzigingen_aangenomen} keer aangepast door de Kamer`:`Na ${looptijd(i.w.ingediend,i.w.aangenomen)}`;
   if(i.type==='terug') return i.duur;
   if(i.type==='debat') return i.label.startsWith('Commissie')?'In de commissie':'In de grote zaal';
   return dagKort(i.key);
 }
 function plaat(i){
-  const beeld=`<span class="hoes">${hoesVan(i)}<em>${i.type==='debat'?dagKort(i.key):i.type==='terug'?'&#9654; '+dagKort(i.key):KORT[i.type]}</em></span><b>${esc(nette(i))}</b><small>${esc(onder(i))}</small>`;
+  const beeld=`<span class="hoes">${hoesVan(i)}<em>${i.type==='debat'?dagKort(i.key):i.type==='terug'?'&#9654; '+dagKort(i.key):i.w?'Aangenomen':i.type==='wet'?'Voorstel':KORT[i.type]}</em></span><b>${esc(nette(i))}</b><small>${esc(onder(i))}</small>`;
   if(i.type==='terug') return `<a class="plaat" href="${i.url}" target="_blank" rel="noopener" aria-label="${esc(i.titel)}, terugkijken op Debat Direct">${beeld}</a>`;
   const doel=i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${items.indexOf(i)}"`;
   return `<button class="plaat" ${doel}>${beeld}</button>`;
@@ -775,17 +831,38 @@ function bouwTerug(t){
   terugItems=t.debatten.map(d=>{const k=d.datum+d.titel, w=plainWet(d.titel), n=over[k]--;
     return {type:'terug',key:d.datum,titel:(w?w.t:d.titel.replace(/^Debat over (.)/,(m,c)=>c.toUpperCase()).replace(/ d\.d\. /,' '))+(tel[k]>1?`, deel ${n}`:''),uitleg:'',officieel:d.titel,min:d.categorie.replace(/-/g,' '),nummer:d.link,url:d.link,duur:duur(d.duur)};});
 }
+let werk=null;
+function looptijd(a,b){ const d=Math.round((dag(b)-dag(a))/864e5); return d<60?`${Math.max(1,Math.round(d/7))} weken`:d<700?`${Math.round(d/30.4)} maanden`:`${(d/365).toFixed(1).replace('.',',').replace(',0','')} jaar`; }
 function bouwAangenomen(){
-  const gezien=new Set(), w=(data.resultaten&&data.resultaten.aangenomen.wetten)||[];
-  aangenomen=w.slice().reverse().filter(x=>!gezien.has(x.titel)&&gezien.add(x.titel)).map(x=>{
-    const p=plainWet(x.titel); return p&&{type:'wet',key:x.datum.slice(0,10),titel:p.t,uitleg:p.u,officieel:x.titel,min:'',link:x.link,nummer:'',status:'Aangenomen door de Tweede Kamer',label:'Wetsvoorstel'};
-  }).filter(Boolean).slice(0,9).map((x,n)=>({...x,aan:n}));
+  aangenomen=((werk&&werk.wetten)||[]).map((w,n)=>{ const p=PLAT[w.dossier]||plainWet(w.titel)||{}, kort=w.titel.match(/\(([^()]*[Ww]et[^()]*)\)\s*$/);
+    return {type:'wet',key:w.aangenomen,titel:p.t||(kort?kort[1]:w.titel),uitleg:p.u||'',officieel:w.titel,topics:p.k,icoon:p.i,min:'',nummer:w.nummer,link:w.dossier?`https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A${w.dossier}`:`https://www.tweedekamer.nl/zoeken?qry=${w.nummer}`,status:'Aangenomen door de Tweede Kamer',label:'Aangenomen wetsvoorstel',w,aan:n}; });
+}
+function weg(w){
+  const s=[['Ingediend',datumNl(w.ingediend)],['Kamerleden aan zet',w.wijzigingen_voorgesteld?`${w.wijzigingen_voorgesteld} ${w.wijzigingen_voorgesteld===1?'wijziging':'wijzigingen'} voorgesteld, ${w.wijzigingen_aangenomen} aangenomen`:'Geen wijzigingen voorgesteld'],['Tweede Kamer stemt voor',datumNl(w.aangenomen)],['Eerste Kamer','Moet ook akkoord gaan voordat het een wet wordt']];
+  return `<ol class="weg">${s.map((x,n)=>`<li class="${n<3?'klaar':''}"><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ol>`;
 }
 function rij(titel,inhoud){
   return inhoud?`<section class="rij"><div class="rij-kop"><h2>${titel}</h2><button class="alles" data-alles aria-expanded="false" aria-label="${titel}: toon alles">Toon alles</button><button class="schuif" data-schuif="-1" aria-label="Terug in ${titel}">&#8249;</button><button class="schuif" data-schuif="1" aria-label="Verder in ${titel}">&#8250;</button></div><div class="baan">${inhoud}</div></section>`:'';
 }
 const MUUR=['wonen','buitenland','zorg','klimaat','politiek-bestuur','migratie-integratie','onderwijs','economie-inkomen','samenleven','werk','digitalisering-ai','defensie'];
 function muur(){return MUUR.map((t,i)=>{const o=onderwerpen.onderwerpen.find(x=>x.id===t);return o?`<button data-topic="${t}"><span class="hoes">${hoes(t,t)}<em>${esc(o.naam)}</em></span></button>`:'';}).join('');}
+// Interesses: alleen op dit apparaat bewaard, nooit verstuurd.
+let interesses=null;
+try{ interesses=JSON.parse(localStorage.getItem('pp-interesses')); if(!Array.isArray(interesses)) interesses=null; }catch(e){}
+function bewaar(l){ interesses=l; try{ localStorage.setItem('pp-interesses',JSON.stringify(l)); }catch(e){} }
+let kiezen=new Set(), kiesVan=null;
+function toonKiezer(){
+  kiezen=new Set(interesses||[]); kiesVan=document.activeElement; const el=document.getElementById('kies');
+  document.getElementById('k-muur').innerHTML=MUUR.map(t=>{const o=onderwerpen.onderwerpen.find(x=>x.id===t);return `<button data-kies="${t}" aria-pressed="${kiezen.has(t)}"><span class="hoes">${hoes(t,t)}<em>${esc(o.naam)}</em></span></button>`;}).join('');
+  document.getElementById('k-over').textContent=interesses?'Annuleren':'Overslaan';
+  el.hidden=false; document.body.classList.add('kiest'); kiesKnop(); document.getElementById('k-kop').focus();
+}
+function kiesKnop(){ const n=kiezen.size, b=document.getElementById('k-klaar'); b.disabled=!n&&!(interesses&&interesses.length); b.textContent=n?`Verder met ${n===1?'1 onderwerp':n+' onderwerpen'}`:interesses&&interesses.length?'Toon alles':'Kies een onderwerp'; }
+function sluitKiezer(l){ if(l) bewaar(l); document.getElementById('kies').hidden=true; document.body.classList.remove('kiest'); teken(); if(l) scrollTo(0,0); if(kiesVan&&kiesVan.isConnected) kiesVan.focus({preventScroll:true}); }
+function alles(t){ // wat blijvend telt eerst: besluiten, voorstellen, debatten, dan moties
+  const nu=sleutel(vandaag), it=items.filter(i=>topicVan(i)===t);
+  return [...aangenomen.filter(i=>hoortBij(i,t)),...it.filter(i=>i.type==='wet'),...it.filter(i=>i.type==='debat'&&i.key>=nu),...terugItems.filter(i=>topicVan(i)===t),...it.filter(i=>i.type==='motie')];
+}
 let pil=null;
 function tekenPillen(){
   const el=document.getElementById('per-onderwerp'); if(!el) return;
@@ -798,30 +875,33 @@ function tekenPillen(){
   el.querySelector('.pillen').scrollLeft=links;
 }
 function tekenHome(inhoud,toel){
-  const nu=sleutel(vandaag), nieuw=(t)=>items.filter(i=>i.type===t).sort((a,b)=>b.key.localeCompare(a.key));
-  const debat=items.filter(i=>i.type==='debat'&&i.key>=nu&&!/VERPLAATST/.test(i.titel));
-  const r=data.resultaten;
-  let zij='';
-  if(r){ const a=r.aangenomen.moties_aantal,v=r.verworpen.moties_aantal;
-    zij+=`<section><h3>Sinds ${datumNl(r.sinds)}</h3><div class="groot">${uniek(r.aangenomen.wetten).length}</div><p>wetsvoorstellen aangenomen door de Tweede Kamer</p><p style="margin-top:18px">stemmingen over moties</p><div class="stand" style="margin-top:8px"><i style="flex:${a}"></i><i style="flex:${v}"></i></div><div class="stand-t"><span><b>${a}</b> aangenomen</span><span><b>${v}</b> verworpen</span></div><button class="tekstknop" data-tab="resultaten">Bekijk de Kamer</button></section>`; }
+  const nu=sleutel(vandaag), nieuw=t=>items.filter(i=>i.type===t).sort((a,b)=>b.key.localeCompare(a.key));
+  const debat=items.filter(i=>i.type==='debat'&&i.key>=nu), r=data.resultaten, mijn=(interesses||[]).filter(t=>MUUR.includes(t)), eigen=mijn.length>0;
+  const naam=t=>onderwerpen.onderwerpen.find(o=>o.id===t).naam;
+  // uitgelicht: de wet waar Kamerleden het meest aan veranderden, zo mogelijk binnen de eigen onderwerpen
+  const kand=aangenomen.filter(i=>!eigen||mijn.some(t=>hoortBij(i,t))), bron=kand.length?kand:aangenomen;
+  const top=bron.slice().sort((a,b)=>b.w.wijzigingen_aangenomen-a.w.wijzigingen_aangenomen||b.key.localeCompare(a.key))[0];
+  const som=werk?werk.wetten.reduce((s,w)=>s+w.wijzigingen_aangenomen,0):0;
+  const gedaan=werk&&top?`<section class="gedaan"><div><h2>Dit deed de Kamer sinds ${datumNl(werk.sinds)}</h2><dl class="cijfers"><div><dt>debatten gevoerd</dt><dd>${werk.debatten}</dd></div><div><dt>wetsvoorstellen aangenomen</dt><dd>${werk.wetten.length}</dd></div><div><dt>keer een wet aangepast</dt><dd>${som}</dd></div></dl></div>
+    <div class="licht"><button data-aan="${top.aan}"><span class="hoes">${hoesVan(top)}</span><span><small>Zo ging het bij</small><b>${esc(top.titel)}</b></span></button>${weg(top.w)}</div></section>`:'';
+  const kop=eigen?`<div class="held-eigen"><h1>Jouw onderwerpen</h1><div class="k-chips">${mijn.map(t=>`<button class="knop" data-topic="${t}">${esc(naam(t))}</button>`).join('')}<button class="alles" data-kiezer>Aanpassen</button></div></div>`
+    :`<div class="held"><div><h1>Blijf de politiek begrijpen</h1><p>Zie wat de Tweede Kamer voor het land doet, in gewone taal.</p><button class="knop on groot" data-kiezer>Kies jouw onderwerpen</button></div><div class="muur">${muur()}</div></div>`;
+  const eigenRijen=mijn.map(t=>{ const l=alles(t); return l.length?rij(esc(naam(t)),l.slice(0,16).map(plaat).join('')).replace('<h2>',`<h2><button class="kop-knop" data-topic="${t}">`).replace('</h2>','</button></h2>')
+      :`<section class="rij"><div class="rij-kop"><h2>${esc(naam(t))}</h2></div><p class="o-leeg">Hier ligt op dit moment niets voor in de gegevens die we ophalen.</p></section>`; }).join('');
+  let zij=r?`<section><h3>Stemmingen over moties</h3><div class="stand"><i style="flex:${r.aangenomen.moties_aantal}"></i><i style="flex:${r.verworpen.moties_aantal}"></i></div><div class="stand-t"><span><b>${r.aangenomen.moties_aantal}</b> aangenomen</span><span><b>${r.verworpen.moties_aantal}</b> verworpen</span></div><button class="tekstknop" data-tab="resultaten">Bekijk de Kamer</button></section>`:'';
   zij+=`<section><h3>Post van het kabinet</h3>${nieuw('brief').slice(0,6).map(i=>`<button class="regel" data-id="${items.indexOf(i)}"><span class="hoes">${hoesVan(i)}</span><span><b>${esc(i.titel)}</b><small>${esc(i.min)}</small></span></button>`).join('')}<button class="tekstknop" data-oweergave="ministerie">Bekijk per ministerie</button></section>`;
-  const kaartje=(kop,i)=>i?`<button ${i.aan!==undefined?`data-aan="${i.aan}"`:`data-id="${items.indexOf(i)}"`}><span class="hoes">${hoesVan(i)}</span><span><small>${kop}</small><b>${esc(nette(i))}</b></span></button>`:'';
-  const snel=`<div class="snel">${r?`<button class="breed" data-tab="resultaten"><strong>${uniek(r.aangenomen.wetten).length}</strong><span><b>wetsvoorstellen aangenomen</b><small>door de Tweede Kamer sinds ${datumNl(r.sinds)}</small></span></button>`:''}${kaartje('Volgend debat',debat[0])}${kaartje('Aangenomen',aangenomen[0])}${kaartje('Nieuwe wet',nieuw('wet')[0])}${kaartje('Nieuwe motie',nieuw('motie')[0])}</div>`;
-  inhoud.innerHTML=`<div class="held"><div><h1>Blijf de politiek begrijpen</h1><p>Openbare data van ons parlement, in gewone taal. Kies een onderwerp of kijk wat er speelt.</p></div><div class="muur">${muur()}</div></div>`+'<div class="home"><div>'+snel+
+  inhoud.innerHTML=kop+(eigen?eigenRijen+gedaan:gedaan)+'<div class="home"><div>'+
+    rij('Besloten in de Kamer',aangenomen.map(plaat).join(''))+
+    rij('Voorstellen op tafel',nieuw('wet').map(plaat).join(''))+
+    rij('Onderwerpen',onderwerpen.onderwerpen.map(o=>`<button class="plaat rond" data-topic="${o.id}"><span class="hoes">${hoes(o.id,o.id)}</span><b>${o.id==='overig'?'Overig':esc(o.naam)}</b></button>`).join('')).replace('class="rij"',eigen?'class="rij"':'class="rij topics-rij"')+
     rij('Binnenkort in debat',debat.map(plaat).join(''))+
-    rij('Net aangenomen',aangenomen.map(plaat).join(''))+
     rij('Terugkijken',terugItems.slice(0,14).map(plaat).join(''))+
-    rij('Onderwerpen',onderwerpen.onderwerpen.map(o=>`<button class="plaat rond" data-topic="${o.id}"><span class="hoes">${hoes(o.id,o.id)}</span><b>${o.id==='overig'?'Overig':esc(o.naam)}</b></button>`).join('')).replace('class="rij"','class="rij topics-rij"')+
-    rij('Nieuwe wetsvoorstellen',nieuw('wet').map(plaat).join(''))+
-    rij('Nieuwe moties',nieuw('motie').map(plaat).join(''))+
-    '<section class="rij alleen-mobiel" id="per-onderwerp"></section>'+
+    rij('Ideeën van Kamerleden',nieuw('motie').map(plaat).join(''))+
+    (eigen?'':'<section class="rij alleen-mobiel" id="per-onderwerp"></section>')+
     `</div><div class="zij">${zij}</div></div>`;
   tekenPillen();
-  toel.textContent='Titels van wetten zijn door AI herschreven op basis van de officiële titel en nog niet nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat automatisch. Terugkijken opent Debat Direct, de videodienst van de Tweede Kamer.';
+  toel.textContent='Titels van wetten zijn door AI herschreven op basis van de officiële titel en nog niet nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat grotendeels automatisch. Terugkijken opent Debat Direct, de videodienst van de Tweede Kamer.';
 }
-
-const TOPIC_KLEUR={'migratie-integratie':'#c5221f','wonen':'#f9a825','zorg':'#d81b60','politiek-bestuur':'#3949ab','samenleven':'#00897b','economie-inkomen':'#7cb342','werk':'#6d4c41','onderwijs':'#00acc1','klimaat':'#2e7d32','buitenland':'#455a64','defensie':'#37474f','digitalisering-ai':'#5e35b1','overig':'#9e9e9e'};
-const GROEPEN=[{type:'wet',kop:'Wetsvoorstellen',kleur:'var(--wet)'},{type:'debat',kop:'Debatten',kleur:'var(--debat)'},{type:'motie',kop:'Moties',kleur:'var(--motie)'}];
 function tekenOnderwerpen(){
   document.querySelectorAll('[data-oweergave]').forEach(b=>b.classList.toggle('on',b.dataset.oweergave===oWeergave));
   if(!data||!onderwerpen) return;
@@ -830,7 +910,7 @@ function tekenOnderwerpen(){
   const toel=document.getElementById('o-toel');
   toel.textContent='De samenvattingen zijn geschreven door Claude en nog niet nagelezen. De officiële titel staat onder elk item; klik op een titel om de tekst van de Tweede Kamer te openen. Onderwerpen zijn gebaseerd op SCP-onderzoek naar wat mensen belangrijk vinden.';
   if(!oKeuze && oZoek){
-    const hits=[], vers=items.filter(hitI);
+    const hits=[], vers=[...aangenomen.filter(hitI),...items.filter(hitI)];
     onderwerpen.onderwerpen.forEach(t=>t.items.forEach(x=>{ if(hitT(x)) hits.push([t.naam,x]); }));
     inhoud.innerHTML='<h1>Zoekresultaten</h1>'+
       `<p class="sub">${hits.length+vers.length} stuk(ken) gevonden.</p>`+(vers.length?`<div class="raster">${vers.map(plaat).join('')}</div>`:'')+
@@ -862,13 +942,15 @@ function tekenOnderwerpen(){
       (mm.length?`<details><summary>${mm.length===1?'1 motie':mm.length+' moties'}</summary><div class="o-nest">${mm.map(motieRegel).join('')}</div></details>`:'')+`</div>`;
   };
   const deel=(t,n,open,html)=>n?`<details class="vouw"${open||oZoek?' open':''}><summary>${t} <i>${n}</i></summary>${html}</details>`:'';
+  const besloten=aangenomen.filter(i=>hoortBij(i,o.id)&&(!oZoek||hitI(i)));
   const terugkijk=terugItems.filter(i=>topicVan(i)===o.id&&(!oZoek||hitI(i)));
   const delen=deel('Wetsvoorstellen',wetten.length,true,wetten.map(x=>`<div class="o-kaart"><a href="${x.link}" target="_blank" rel="noopener">${x.titel_nl}</a><p>${x.uitleg_nl}</p><small>${datumNl(x.datum)}${x.uitkomst?' · uitkomst: '+x.uitkomst:''} · officieel: ${x.titel_officieel}</small></div>`).join(''))+
     deel('Aankomende debatten',aankomend.length,true,aankomend.map(debatKaart).join(''))+
     deel('Afgelopen debatten en moties',geweest.length,true,geweest.map(debatKaart).join(''))+
     deel('Moties zonder gekoppeld debat',losse.length,false,losse.map(motieRegel).join(''));
   inhoud.innerHTML=`<div class="topic-kop"><span class="hoes">${hoes(o.id,o.id)}</span><h1 style="margin:0">${o.id==='overig'?'Overig':o.naam}</h1></div>`+
-    (nu.length||terugkijk.length||o.items.length?'':'<p class="o-leeg">Op dit moment staat hier niets op de agenda.</p>')+
+    (nu.length||besloten.length||terugkijk.length||o.items.length?'':'<p class="o-leeg">Op dit moment staat hier niets op de agenda.</p>')+
+    deel('Dit heeft de Kamer besloten',besloten.length,true,`<div class="raster">${besloten.map(plaat).join('')}</div>`)+
     deel('Nu in de Kamer',nu.length,true,`<div class="raster">${nu.map(plaat).join('')}</div>`)+
     deel('Terugkijken',terugkijk.length,true,`<div class="raster">${terugkijk.map(plaat).join('')}</div>`)+delen;
 }
@@ -937,9 +1019,10 @@ function toon(i){
   document.getElementById('d-soort').style.color=KLEUR[i.type];
   document.getElementById('d-titel').textContent=nette(i);
   document.getElementById('d-datum').textContent=dag(i.key).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-  document.getElementById('d-min').textContent=i.min||'Geen ministerie gekoppeld';
+  {const dm=document.getElementById('d-min');dm.textContent=i.min;dm.hidden=dm.previousElementSibling.hidden=!i.min;}
   document.getElementById('d-status').textContent=i.status||'—';
   document.getElementById('d-uitleg').textContent=(i.uitleg||'—')+(i.officieel&&i.officieel!==i.titel?'\n\nOfficiële titel: '+i.officieel:'');
+  document.getElementById('d-weg').innerHTML=i.w?weg(i.w):'';
   document.getElementById('d-link').href=i.link;
   document.getElementById('detail').classList.add('open');
 }
@@ -962,6 +1045,11 @@ addEventListener('popstate',e=>{ const s=e.state; if(!s) return; const wasDetail
   if(wasDetail&&s.tab===tab&&s.oKeuze===oKeuze&&s.mKeuze===mKeuze&&s.oWeergave===oWeergave) return;
   leegZoek(); tab=s.tab; oKeuze=s.oKeuze; mKeuze=s.mKeuze; oWeergave=s.oWeergave; teken(); scrollTo(0,s.y||0); });
 document.addEventListener('click',e=>{
+  const kz=e.target.closest('[data-kies]');
+  if(kz){ const k=kz.dataset.kies; kiezen.has(k)?kiezen.delete(k):kiezen.add(k); kz.setAttribute('aria-pressed',kiezen.has(k)); kiesKnop(); return; }
+  if(e.target.closest('#k-klaar')){ sluitKiezer([...kiezen]); return; }
+  if(e.target.closest('#k-over')){ sluitKiezer(interesses?null:[]); return; }
+  if(e.target.closest('[data-kiezer]')){ toonKiezer(); return; }
   if(e.target.closest('#terug')){ terug(); return; }
   if(detailNu&&!e.target.closest('#detail')&&!e.target.closest('[data-id],[data-aan]')){ sluit(); return; }
   const zt=e.target.closest('[data-zet]');
@@ -992,7 +1080,11 @@ document.addEventListener('click',e=>{
   const t=e.target.closest('[data-tab]');
   if(t){ if(t.dataset.tab===tab&&(tab!=='onderwerpen'||opHome())){ leegZoek(); scrollTo(0,0); return; } ga({tab:t.dataset.tab}); return; }
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')sluit();});
+document.addEventListener('keydown',e=>{if(!document.getElementById('kies').hidden){
+  if(e.key==='Escape') sluitKiezer(interesses?null:[]);
+  if(e.key==='Tab'){ const f=[...document.querySelectorAll('#kies button:not(:disabled)')], a=f[0], z=f[f.length-1]; if(e.shiftKey&&(document.activeElement===a||document.activeElement.id==='k-kop')){e.preventDefault();z.focus();} else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();} }
+  return; }
+  if(e.key==='Escape')sluit();});
 document.getElementById('sluit').onclick=sluit;
 document.getElementById('vandaag').onclick=()=>{anker=new Date(vandaag);teken();};
 function stap(n){
@@ -1014,12 +1106,12 @@ if(TEST) document.querySelector('.logo span').insertAdjacentHTML('beforeend',' <
 Promise.all([
   fetch(DATA+'kamer.json').then(r=>r.json()),
   fetch(DATA+'onderwerpen.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'nieuws.json').then(r=>r.json()).catch(()=>null),
   fetch(DATA+'terugkijken.json').then(r=>r.json()).catch(()=>null),
-  fetch(DATA+'zetels.json').then(r=>r.json()).catch(()=>null)
-]).then(([d,o,n,tk,zz])=>{
-  zetels=zz;
-  data=d; onderwerpen=o; nieuwsData=n;
+  fetch(DATA+'zetels.json').then(r=>r.json()).catch(()=>null),
+  fetch(DATA+'werk.json').then(r=>r.json()).catch(()=>null)
+]).then(([d,o,tk,zz,wk])=>{
+  zetels=zz; werk=wk;
+  data=d; onderwerpen=o; 
   bouwItems();
   bouwAangenomen();
   bouwTerug(tk);
@@ -1028,6 +1120,7 @@ Promise.all([
   bouwMinisteries();
   beginWeek();
   teken();
+  if(interesses===null) toonKiezer();
 });
 </script>
 </body>

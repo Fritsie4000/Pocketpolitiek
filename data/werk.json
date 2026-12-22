@@ -1,0 +1,328 @@
+{
+ "bron": "Open data Tweede Kamer",
+ "bijgewerkt": "2026-12-22",
+ "sinds": "2026-09-15",
+ "debatten": 285,
+ "wetten": [
+  {
+   "nummer": "2026Z23895",
+   "titel": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie)",
+   "ingediend": "2026-11-03",
+   "aangenomen": "2026-12-17",
+   "dossier": 37052,
+   "wijzigingen_voorgesteld": 28,
+   "wijzigingen_aangenomen": 6,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z14984",
+   "titel": "Regels over de marktordening van het aanbod van voorzieningen op verzorgingsplaatsen (Wet voorzieningen verzorgingsplaatsen)",
+   "ingediend": "2026-06-30",
+   "aangenomen": "2026-12-17",
+   "dossier": 36976,
+   "wijzigingen_voorgesteld": 20,
+   "wijzigingen_aangenomen": 6,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z14598",
+   "titel": "Wijziging van het voorstel van wet tot Wijziging van de Vreemdelingenwet 2000 in verband met de implementatie van richtlijn (EU) 2021/1883 van het Europees Parlement en de Raad van 20 oktober 2021 betreffende de voorwaarden voor toegang en verblijf van onderdanen van derde landen met het oog op een hooggekwalificeerde baan, en tot intrekking van Richtlijn 2009/50/EG van de Raad (PbEU 2021, L 382/1) (novelle schrappen arbeidsmarkttoets voor de Europese blauwe kaart)",
+   "ingediend": "2026-06-25",
+   "aangenomen": "2026-12-17",
+   "dossier": 36972,
+   "wijzigingen_voorgesteld": 7,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z05643",
+   "titel": "Wijziging van de Wet maatschappelijke ondersteuning 2015 teneinde gemeenten in staat te stellen voor meer voorzieningen een eigen bijdrage van de cliënt te vragen die afhankelijk is van zijn financiële draagkracht (Wet vervanging abonnementstarief Wmo 2015)",
+   "ingediend": "2025-03-26",
+   "aangenomen": "2026-12-17",
+   "dossier": 36713,
+   "wijzigingen_voorgesteld": 7,
+   "wijzigingen_aangenomen": 3,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z16129",
+   "titel": "Wijziging van de Mediawet 2008 houdende aanpassing van de rijksmediabijdrage",
+   "ingediend": "2026-07-13",
+   "aangenomen": "2026-12-08",
+   "dossier": 36995,
+   "wijzigingen_voorgesteld": 1,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z15564",
+   "titel": "Intrekking van de Rijkswet van 10 februari 2017, houdende wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap in het belang van de nationale veiligheid (Stb. 2017, 52) en tot wijziging van de Wet op de inlichtingen- en veiligheidsdiensten 2017",
+   "ingediend": "2026-07-02",
+   "aangenomen": "2026-12-08",
+   "dossier": 36984,
+   "wijzigingen_voorgesteld": 26,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z23912",
+   "titel": "Wijziging van de Wet werkelijk rendement box 3 en de Wet inkomstenbelasting 2001 (Novelle uitbreiding vermogenswinstbelasting box 3)",
+   "ingediend": "2026-11-03",
+   "aangenomen": "2026-11-12",
+   "dossier": 37053,
+   "wijzigingen_voorgesteld": 8,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z18843",
+   "titel": "Wijziging van de Wet minimumbelasting 2024 in verband met de internationaal overeengekomen veiligehavenregels in het Side-by-Side-pakket en een aantal overige technische wijzigingen (Wet veiligehavenregels Wet minimumbelasting 2024)",
+   "ingediend": "2026-09-15",
+   "aangenomen": "2026-11-12",
+   "dossier": 37025,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z18830",
+   "titel": "Wijziging van de Wet inkomstenbelasting 2001, de Wet op de loonbelasting 1964 en enige andere wetten inzake de belastingheffing met betrekking tot aandelenoptierechten van werknemers en de daaruit verkregen aandelen van start-ups en scale-ups en inzake de afschaffing van de stakingsaftrek en de meewerkaftrek (Wet fiscale stimulering start-ups en scale-ups)",
+   "ingediend": "2026-09-15",
+   "aangenomen": "2026-11-12",
+   "dossier": 37024,
+   "wijzigingen_voorgesteld": 3,
+   "wijzigingen_aangenomen": 2,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z18820",
+   "titel": "Wijziging van enkele belastingwetten en enige andere wetten (Overige fiscale maatregelen 2027)",
+   "ingediend": "2026-09-15",
+   "aangenomen": "2026-11-12",
+   "dossier": 37023,
+   "wijzigingen_voorgesteld": 3,
+   "wijzigingen_aangenomen": 2,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z18819",
+   "titel": "Wijziging van enkele belastingwetten en enige andere wetten (Belastingplan 2027)",
+   "ingediend": "2026-09-15",
+   "aangenomen": "2026-11-12",
+   "dossier": 37022,
+   "wijzigingen_voorgesteld": 41,
+   "wijzigingen_aangenomen": 8,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z18751",
+   "titel": "Goedkeuring van het op 23 mei 2024 te Abidjan tot stand gekomen Verdrag inzake luchtdiensten tussen het Koninkrijk der Nederlanden en de Republiek Ivoorkust, met Bijlage (Trb. 2024, 68)",
+   "ingediend": "2025-10-06",
+   "aangenomen": "2026-11-10",
+   "dossier": 36700,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2024Z21175",
+   "titel": "Goedkeuring van de op 17 oktober 2022 te Bali tot stand gekomen Uitgebreide Luchtvervoersovereenkomst tussen de lidstaten van de Associatie van Zuidoost-Aziatische Staten, enerzijds, en de Europese Unie en haar lidstaten, anderzijds (Trb. 2022, 132)",
+   "ingediend": "2024-12-16",
+   "aangenomen": "2026-11-10",
+   "dossier": 36634,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z22734",
+   "titel": "Implementatie van Richtlijn (EU) 2024/1203 van het Europees Parlement en de Raad van 11 april 2024 inzake de bescherming van het milieu door middel van het strafrecht en tot vervanging van de Richtlijnen 2008/99/EG en 2009/123/EG (Implementatiewet herziene Europese richtlijn milieucriminaliteit)",
+   "ingediend": "2025-12-30",
+   "aangenomen": "2026-11-03",
+   "dossier": 36876,
+   "wijzigingen_voorgesteld": 7,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2024Z11802",
+   "titel": "Wijziging van de Wegenverkeerswet 1994 en het Wetboek van Strafvordering in verband met het vervangen van de recidiveregeling ernstige verkeersdelicten en het invoeren van diverse maatregelen die zijn gericht op een betere aanpak van rijden onder invloed (Wet verbetering aanpak rijden onder invloed)",
+   "ingediend": "2024-07-04",
+   "aangenomen": "2026-10-27",
+   "dossier": 36586,
+   "wijzigingen_voorgesteld": 18,
+   "wijzigingen_aangenomen": 7,
+   "initiatief": false
+  },
+  {
+   "nummer": "2024Z11691",
+   "titel": "Wijziging van het Wetboek van Strafrecht en het Wetboek van Strafvordering in verband met de introductie van de Alcoholmeter als controlemiddel om toezicht te houden op de naleving van een alcoholverbod (Alcoholmeter)",
+   "ingediend": "2024-07-02",
+   "aangenomen": "2026-10-27",
+   "dossier": 36585,
+   "wijzigingen_voorgesteld": 1,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z05932",
+   "titel": "Wijziging van de Tijdelijke wet bestuurlijke maatregelen terrorismebestrijding in verband met de permanentmaking van die wet en enkele andere wijzigingen",
+   "ingediend": "2026-03-24",
+   "aangenomen": "2026-10-13",
+   "dossier": 36918,
+   "wijzigingen_voorgesteld": 8,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2021Z22875",
+   "titel": "Wijziging van de Mededingingswet in verband met aanpassing van de bepalingen over markt en overheid",
+   "ingediend": "2021-12-07",
+   "aangenomen": "2026-10-13",
+   "dossier": 35985,
+   "wijzigingen_voorgesteld": 13,
+   "wijzigingen_aangenomen": 3,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z10595",
+   "titel": "Wijziging van de Wet milieubeheer en de Wet op de economische delicten in verband met het verhogen van het aandeel van gas uit hernieuwbare bronnen in de totale leveringen van gas aan afnemers (Wet bijmengverplichting groen gas)",
+   "ingediend": "2026-05-21",
+   "aangenomen": "2026-10-06",
+   "dossier": 36947,
+   "wijzigingen_voorgesteld": 21,
+   "wijzigingen_aangenomen": 4,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z09159",
+   "titel": "Wijziging van enkele belastingwetten en enige andere wetten (Fiscale verzamelwet 2027)",
+   "ingediend": "2026-04-29",
+   "aangenomen": "2026-10-06",
+   "dossier": 36938,
+   "wijzigingen_voorgesteld": 1,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z07028",
+   "titel": "Wijziging van de Wet op het financieel toezicht, Boek 7 van het Burgerlijk Wetboek, de Wet handhaving consumentenbescherming en de Overgangswet nieuw Burgerlijk Wetboek ter implementatie van Richtlijn (EU) 2023/2225 inzake kredietovereenkomsten voor consumenten (Implementatiewet herziene richtlijn consumentenkrediet)",
+   "ingediend": "2026-04-02",
+   "aangenomen": "2026-10-06",
+   "dossier": 36924,
+   "wijzigingen_voorgesteld": 2,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z06990",
+   "titel": "Wijziging van de Wet studiefinanciering 2000 in verband met de verstrekking van een aanvullende tegemoetkoming aan studenten die onder het studievoorschotstelsel hebben gestudeerd",
+   "ingediend": "2026-04-02",
+   "aangenomen": "2026-10-06",
+   "dossier": 36922,
+   "wijzigingen_voorgesteld": 10,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z18907",
+   "titel": "Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13 juni 2024 tot wijziging van Richtlijn 2011/36/EU inzake de voorkoming enbestrijding van mensenhandel en de bescherming van slachtoffers daarvan (Implementatiewet herziene Europese richtlijn mensenhandel)",
+   "ingediend": "2025-10-01",
+   "aangenomen": "2026-10-06",
+   "dossier": 36835,
+   "wijzigingen_voorgesteld": 20,
+   "wijzigingen_aangenomen": 3,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z04082",
+   "titel": "Wijziging van de Wet aanvullende bepalingen verwerking persoonsgegevens in de zorg en de Jeugdwet in verband met digitale identificatie en authenticatie in de zorg",
+   "ingediend": "2025-03-06",
+   "aangenomen": "2026-10-06",
+   "dossier": 36702,
+   "wijzigingen_voorgesteld": 1,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2024Z18588",
+   "titel": "Wijziging van de Wet luchtvaart en van de Wet van 9 maart 2016 tot wijziging van de Wet luchtvaart in verband met de invoering van een nieuw normen- en handhavingstelsel voor de luchthaven Schiphol en enige andere wijzigingen (Stb. 2016, 119-n1) in verband met de verankering van de Maatschappelijke Raad Schiphol en de versterking van de commissies regionaal overleg van overige burgerluchthavens van nationale betekenis",
+   "ingediend": "2024-11-14",
+   "aangenomen": "2026-10-06",
+   "dossier": 36655,
+   "wijzigingen_voorgesteld": 20,
+   "wijzigingen_aangenomen": 2,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z15911",
+   "titel": "Wijziging van de Wet structuur uitvoeringsorganisatie werk en inkomen in verband met het bevorderen van proactieve dienstverlening door het UWV, de SVB en gemeenten (Wet proactieve dienstverlening SZW)",
+   "ingediend": "2025-09-03",
+   "aangenomen": "2026-09-29",
+   "dossier": 36799,
+   "wijzigingen_voorgesteld": 24,
+   "wijzigingen_aangenomen": 8,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z03557",
+   "titel": "Wijziging van de Visserijwet 1963 in verband met de implementatie van Verordening (EU) 2023/2842 over visserijcontrole met betrekking tot de maximaal op te leggen bestuurlijke boete",
+   "ingediend": "2026-02-20",
+   "aangenomen": "2026-09-22",
+   "dossier": 36899,
+   "wijzigingen_voorgesteld": 2,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z02359",
+   "titel": "Wijziging van de Gemeentewet, de Provinciewet, de Waterschapswet en de Wet openbare lichamen Bonaire, Sint Eustatius en Saba in verband met de risicoanalyse bestuurlijke integriteit voor kandidaat-bestuurders (Wet bevorderen integriteit en functioneren decentraal bestuur tweede tranche)",
+   "ingediend": "2026-02-04",
+   "aangenomen": "2026-09-22",
+   "dossier": 36892,
+   "wijzigingen_voorgesteld": 6,
+   "wijzigingen_aangenomen": 2,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z01873",
+   "titel": "Wijziging van de Archiefwet 1995 ter verruiming van de mogelijkheden om archiefbescheiden die in een archiefbewaarplaats berusten en die persoonsgegevens bevatten, ter raadpleging en gebruik beschikbaar te stellen",
+   "ingediend": "2026-01-28",
+   "aangenomen": "2026-09-22",
+   "dossier": 36889,
+   "wijzigingen_voorgesteld": 3,
+   "wijzigingen_aangenomen": 1,
+   "initiatief": false
+  },
+  {
+   "nummer": "2026Z00282",
+   "titel": "Wijziging van de Omgevingswet en de Algemene wet bestuursrecht in verband met de implementatie van de herziening van de richtlijn luchtkwaliteit",
+   "ingediend": "2026-01-12",
+   "aangenomen": "2026-09-22",
+   "dossier": 36879,
+   "wijzigingen_voorgesteld": 0,
+   "wijzigingen_aangenomen": 0,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z18750",
+   "titel": "Wijziging van de Wet op de beroepen in de individuele gezondheidszorg in verband met het opnemen van de medisch hulpverlener acute zorg en de klinisch fysicus in de lijst van registerberoepen",
+   "ingediend": "2025-10-06",
+   "aangenomen": "2026-09-22",
+   "dossier": 36832,
+   "wijzigingen_voorgesteld": 7,
+   "wijzigingen_aangenomen": 2,
+   "initiatief": false
+  },
+  {
+   "nummer": "2025Z13247",
+   "titel": "Voorstel van wet van het lid Bushoff tot wijziging van de Mededingingswet in verband met de uitbreiding van het concentratietoezicht (Wet inroepbevoegdheid ACM)",
+   "ingediend": "2025-06-25",
+   "aangenomen": "2026-09-22",
+   "dossier": 36774,
+   "wijzigingen_voorgesteld": 6,
+   "wijzigingen_aangenomen": 3,
+   "initiatief": true
+  }
+ ]
+}
