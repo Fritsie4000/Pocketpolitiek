@@ -430,6 +430,46 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
 .hoes em{background:rgba(18,41,31,.88);color:#fbf3df;border-radius:6px}
 .gedaan{border-radius:var(--kr)}#d-weg:not(:empty),.snel button{border-radius:min(var(--kr),14px)}
 #kies .muur button{border-radius:calc(var(--hr) + 4px)}
+
+/* bruikbaarheid */
+#kies .groot:disabled,.groot.on:disabled{background:var(--soft);color:var(--muted);border-color:var(--line);cursor:default}
+.schuif:disabled{opacity:.35;cursor:default;border-color:var(--line)}.schuif[hidden]{display:none!important}
+.knop:disabled{opacity:.45;cursor:default}
+.vouw summary,.o-kaart summary{min-height:44px;display:flex;align-items:center}
+.weg a,.meer-lezen a{display:inline-block;padding:8px 0}
+.acties a{display:inline-block;padding:8px 2px}
+.o-kaart>a,.o-motie>a{display:inline-block;padding:5px 0}
+.o-kaart>a:not(.kijk)::after,.o-motie>a::after{content:"\2197";color:var(--accent);margin-left:6px;font-size:.85em}
+.zk{margin:32px 0 12px!important}.zoek-namen{padding-left:0!important}.zoekmuur{max-width:760px;margin-top:20px}
+.waarom-strook{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;text-align:left;border:0;background:var(--soft);border-radius:14px;padding:26px 32px;margin-top:12px}
+.waarom-strook b{display:block;font-size:22px;letter-spacing:-.025em}.waarom-strook small{display:block;font-size:15px;color:var(--zacht);margin-top:4px}.waarom-strook i{font-style:normal;font-size:30px;color:var(--accent)}.waarom-strook:hover b{text-decoration:underline;text-underline-offset:4px}
+/* uitlegpagina */
+.v-nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px;margin:-3px -3px 44px}.v-nav button{flex:none;min-height:44px;padding:0 18px}
+#uitleg article,#waaromwij,#hoe,#over{scroll-margin-top:88px}
+.v-kop{all:unset;display:block;margin-bottom:64px}
+#uitleg .v-kop h1{font-size:clamp(40px,6vw,84px);line-height:.98;letter-spacing:-.05em;font-weight:750;margin:0 0 24px;max-width:900px;text-wrap:balance}
+.v-kop p{font-size:21px;line-height:1.5;max-width:680px;margin:0}
+.v-deel{margin:0 0 88px}.v-deel h2,.v-wij h2{font-size:clamp(28px,3.2vw,40px)!important;line-height:1.08;letter-spacing:-.035em;margin:0 0 20px!important;text-wrap:balance}
+.v-deel p{font-size:17px;line-height:1.6;max-width:640px;margin:0 0 16px}
+#uitleg .v-deel a,#uitleg .v-eerlijk a{color:var(--muted);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--dim)}#uitleg .v-deel a:hover,#uitleg .v-eerlijk a:hover{color:var(--accent)}
+.v-feiten{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:0 0 32px}
+.v-feiten>div{display:flex;flex-direction:column;border-top:3px solid var(--accent);padding-top:14px}
+.v-feiten dd{order:-1;margin:0 0 8px;font-size:clamp(56px,7vw,92px);line-height:.95;font-weight:750;letter-spacing:-.055em}.v-feiten dt{font-size:16px;line-height:1.4;color:var(--zacht)}.v-feiten small{font-size:14px;margin-top:8px}
+.v-twee{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center}.v-om>div{order:2}
+.v-deel figure{margin:0;background:var(--soft);border-radius:14px;padding:26px 28px}.v-deel figcaption b{display:block;font-size:17px}.v-deel figcaption span{display:block;font-size:14px;color:var(--muted);margin:3px 0 16px}
+.v-deel figure>small{display:block;color:var(--muted);font-size:13px;line-height:1.45;margin-top:14px}
+#v-lijn{width:100%;display:block;overflow:visible;touch-action:pan-y}#v-lijn text{fill:var(--muted);font-size:14px}#v-lijn .v-w{fill:var(--txt);font-size:20px;font-weight:700}
+.v-as{stroke:var(--line);stroke-width:1}.v-kruis{stroke:var(--muted);stroke-width:1}.v-l{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.v-p{fill:var(--accent);stroke:var(--soft);stroke-width:2}
+.v-staven{list-style:none;margin:0;padding:0;display:grid;gap:14px}.v-staven li{display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center;column-gap:10px}.v-staven span{grid-column:1/-1;font-size:15px;margin-bottom:5px}.v-staven i{display:block;height:18px}.v-staven u{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0}.v-staven b{font-size:17px}
+.v-tabel{margin-top:6px}.v-tabel summary{min-height:44px;display:flex;align-items:center;font-size:14px;cursor:pointer}.v-tabel table{border-collapse:collapse;font-size:14px;width:100%;max-width:260px}.v-tabel th{text-align:left;color:var(--muted);font-weight:600}.v-tabel td,.v-tabel th{padding:5px 0;border-bottom:1px solid var(--line)}
+.v-kolommen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px;margin-top:32px}.v-kolommen h3{font-size:20px;letter-spacing:-.02em;margin:0 0 8px}.v-kolommen p{font-size:16px;margin:0}
+.v-wij{background:var(--accent);color:var(--opknop);border-radius:18px;padding:56px;margin:0 0 96px}
+#uitleg .v-wij p,.v-wij h2{color:inherit}.v-wij .v-groot{font-size:22px;line-height:1.45;max-width:760px;margin:0 0 36px}
+.v-lijst{list-style:none;margin:0 0 40px;padding:0}.v-lijst li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;padding:16px 0;border-top:1px solid rgba(58,21,8,.28);font-size:18px;line-height:1.4}
+.v-eerlijk{background:var(--bg);color:var(--txt);border-radius:12px;padding:28px 32px}.v-eerlijk h3{font-size:22px;letter-spacing:-.02em;margin:0 0 10px}#uitleg .v-eerlijk p{color:var(--zacht);font-size:17px;max-width:720px;margin:0 0 12px}
+.v-wij .v-noot{font-size:14px;margin:22px 0 0;max-width:720px}
+#over{margin-top:96px}#over h2{font-size:clamp(28px,3.2vw,40px);letter-spacing:-.035em;margin:0 0 16px}
+@media (max-width:900px){.v-nav{margin-bottom:28px}.v-kop{margin-bottom:44px}.v-kop p{font-size:18px}.v-deel{margin-bottom:64px}.v-feiten{grid-template-columns:minmax(0,1fr);gap:26px}.v-twee{grid-template-columns:minmax(0,1fr);gap:28px}.v-om>div{order:0}.v-kolommen{grid-template-columns:minmax(0,1fr);gap:28px}.v-deel figure{padding:20px 16px}#v-lijn text{font-size:19px}#v-lijn .v-min{display:none}#v-lijn .v-w{font-size:26px}.v-wij{padding:32px 20px;margin-bottom:64px}.v-wij .v-groot{font-size:19px}.v-lijst li{grid-template-columns:minmax(0,1fr);gap:2px;font-size:17px}.v-eerlijk{padding:22px 18px}.waarom-strook{padding:20px}.waarom-strook b{font-size:19px}#over{margin-top:64px}}
 </style>
 <meta name="theme-color" content="#12291f">
 </head>
@@ -446,7 +486,7 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
     <button data-tab="resultaten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Parlement</button>
     <button data-tab="uitleg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.6v.4"/></svg>Uitleg</button>
   </nav>
-  <input type="search" id="o-zoek" class="zoek" placeholder="Zoek op wet, debat of onderwerp" aria-label="Zoeken">
+  <input type="search" id="o-zoek" class="zoek" placeholder="Zoek op wet, debat of naam" aria-label="Zoeken">
   <div class="agendabalk agendaknop">
   <button class="knop filterknop agendaknop" id="filterknop">Filter</button>
   <button class="knop agendaknop" id="vandaag">Vandaag</button>
@@ -513,19 +553,52 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
 </div>
 
 <div id="uitleg" class="paneel" style="display:none">
-  <div class="over"><div><h1>Den Haag in je broekzak</h1>
-  <p>Pocket Politiek is een AI-tool die ons helpt de politiek te blijven begrijpen. Op basis van openbare data van ons parlement kan Jan en alleman laagdrempelig volgen wat er in Den Haag gebeurt.</p>
-  <p>We werken, bouwen aan een carrière en moeten de kinderen op tijd ophalen. Het leven is druk, zeker de laatste jaren. Dan blijft er weinig tijd over om de politiek te volgen. En de politiek zelf maakt het niet makkelijk. Je zou geen cursus nodig moeten hebben om de Tweede Kamer te snappen.</p>
-  <p>Je vindt hier geen nieuws van de dag. We kijken naar beleid dat blijft: wat de Tweede en Eerste Kamer besluiten, hoe een wet onderweg verandert en wat er nog op tafel ligt.</p>
-  <p>Je ziet welke wetsvoorstellen, moties, debatten en brieven er spelen, met een titel in gewone taal waar die er is. AI kan fouten maken. Daarom linkt elk stuk naar de Tweede of Eerste Kamer, zodat je de officiële tekst zelf kunt nalezen.</p>
-  <p>Pocket Politiek is niet-commercieel en geen website van de overheid.</p>
-  </div><div class="muur" id="u-muur"></div></div>
+<nav class="v-nav" aria-label="Op deze pagina"><button class="knop" data-naar="waarom">Onze democratie</button><button class="knop" data-naar="waaromwij">Waarom deze site</button><button class="knop" data-naar="hoe">Van plan naar wet</button><button class="knop" data-naar="over">Over ons</button></nav>
+  <article id="waarom">
+    <header class="v-kop"><h1>Hoe gaat het met onze democratie?</h1>
+    <p>Nederlanders geven om de democratie. Toch hebben weinig mensen vertrouwen in de Tweede Kamer, en denkt bijna de helft geen invloed te hebben. Dit schrijven onderzoekers en adviesraden daarover.</p></header>
+    <section class="v-deel"><h2>De basis is sterk</h2>
+      <dl class="v-feiten"><div><dt>stemde bij de Tweede Kamerverkiezingen van 2025</dt><dd>78%</dd><small><a href="https://verkiezingsuitslagen.nl/verkiezingen?s=Tweede+Kamer" target="_blank" rel="noopener">Kiesraad</a></small></div><div><dt>is zeer of tamelijk geïnteresseerd in politiek</dt><dd>63%</dd><small><a href="https://www.dpes.nl/wp-content/uploads/2026/06/Veelstemmig.-Publieksrapport-NKO2025.pdf" target="_blank" rel="noopener">Nationaal Kiezersonderzoek 2025, p. 35</a></small></div><div><dt>gaf de democratie in de zomer van 2025 een 6 of hoger</dt><dd>65%</dd><small><a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/03/03/burgerperspectieven-bericht-1-2026-de-stemming/burgerperspectieven-2026-bericht-1-de-stemming.pdf" target="_blank" rel="noopener">SCP, maart 2026</a></small></div></dl>
+      <p>Vrije verkiezingen, gelijke behandeling door de rechter en vrijheid van meningsuiting krijgen brede steun, wat mensen ook stemmen (<a href="https://www.scp.nl/publicaties-scp/2024/01/burgers-over-democratie-en-rechtsstaat" target="_blank" rel="noopener">SCP, 2024</a>). Dat is bijzonder: maar 7% van de wereldbevolking leeft in een liberale democratie, een land met vrije verkiezingen én sterke bescherming van rechten (<a href="https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf" target="_blank" rel="noopener">V-Dem, 2026</a>).</p>
+      <p>De tevredenheid met de democratie daalde wel: van 71% in het voorjaar van 2025 naar 65% in de zomer (<a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/03/03/burgerperspectieven-bericht-1-2026-de-stemming/burgerperspectieven-2026-bericht-1-de-stemming.pdf" target="_blank" rel="noopener">SCP, maart 2026</a>).</p></section>
+    <section class="v-deel v-twee"><div><h2>Het vertrouwen in de Tweede Kamer is laag</h2>
+      <p>In 2025 had een kwart van de mensen vertrouwen in de Tweede Kamer. Dat is het laagste punt in deze meting van het CBS. In het coronajaar 2020 was het nog ruim de helft (<a href="https://www.cbs.nl/nl-nl/longread/statistische-trends/2026/vertrouwen-in-de-politiek-2016-2025/3-resultaten" target="_blank" rel="noopener">CBS, 2026</a>).</p>
+      <p>Het SCP vraagt het anders en komt hoger uit: in het voorjaar van 2026 gaf 50% de Tweede Kamer een 6 of hoger. Ook het SCP noemt dat laag (<a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/11/03/burgerperspectieven-2026-bericht-3-de-stemming/burgerperspectieven-2026-bericht-3-de-stemming.pdf" target="_blank" rel="noopener">SCP, november 2026</a>).</p>
+      <p>Wie weinig vertrouwen heeft, zegt vaak dat problemen niet worden opgelost, dat beloftes worden gebroken en dat politici ruziën (<a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/11/03/burgerperspectieven-2026-bericht-3-de-stemming/burgerperspectieven-2026-bericht-3-de-stemming.pdf" target="_blank" rel="noopener">SCP, p. 15</a>).</p></div>
+      <figure><figcaption><b>Vertrouwen in de Tweede Kamer</b><span id="v-lees" aria-live="polite">Aandeel van de mensen vanaf 15 jaar</span></figcaption><svg id="v-lijn" viewBox="0 0 640 290" role="img" aria-label="Vertrouwen in de Tweede Kamer daalde van 53 procent in 2020 naar 25 procent in 2025"><path d="M44 250.0H604" class="v-as"/><text x="36" y="255.0" text-anchor="end">0%</text><path d="M44 173.3H604" class="v-as"/><text x="36" y="178.3" text-anchor="end">20%</text><path d="M44 96.7H604" class="v-as"/><text x="36" y="101.7" text-anchor="end">40%</text><path d="M44 20.0H604" class="v-as"/><text x="36" y="25.0" text-anchor="end">60%</text><text x="44.0" y="276" text-anchor="middle">2016</text><text x="105.8" y="276" text-anchor="middle" class=v-min>2017</text><text x="167.6" y="276" text-anchor="middle" class=v-min>2018</text><text x="229.3" y="276" text-anchor="middle" class=v-min>2019</text><text x="291.1" y="276" text-anchor="middle">2020</text><text x="352.9" y="276" text-anchor="middle" class=v-min>2021</text><text x="414.7" y="276" text-anchor="middle" class=v-min>2022</text><text x="476.4" y="276" text-anchor="middle" class=v-min>2023</text><text x="538.2" y="276" text-anchor="middle" class=v-min>2024</text><text x="600.0" y="276" text-anchor="middle">2025</text><path id="v-kruis" class="v-kruis" d="" hidden/><polyline points="44.0,108.6 105.8,93.6 167.6,88.6 229.3,96.7 291.1,46.1 352.9,87.5 414.7,133.5 476.4,138.8 538.2,130.0 600.0,155.7" class="v-l"/><circle cx="291.1" cy="46.1" r="5" class="v-p"/><text class="v-w" x="291.1" y="32.066666666666656" text-anchor="middle">53%</text><circle cx="600.0" cy="155.7" r="5" class="v-p"/><text class="v-w" x="600.0" y="141.7" text-anchor="middle">25%</text><circle id="v-stip" r="5" class="v-p" cx="0" cy="0" visibility="hidden"/></svg><small>Bron: <a href="https://www.cbs.nl/nl-nl/longread/statistische-trends/2026/vertrouwen-in-de-politiek-2016-2025/3-resultaten" target="_blank" rel="noopener">CBS</a></small><details class="v-tabel"><summary>Bekijk de cijfers</summary><table><tr><th>Jaar</th><th>Vertrouwen</th></tr><tr><td>2016</td><td>36,9%</td></tr><tr><td>2017</td><td>40,8%</td></tr><tr><td>2018</td><td>42,1%</td></tr><tr><td>2019</td><td>40,0%</td></tr><tr><td>2020</td><td>53,2%</td></tr><tr><td>2021</td><td>42,4%</td></tr><tr><td>2022</td><td>30,4%</td></tr><tr><td>2023</td><td>29,0%</td></tr><tr><td>2024</td><td>31,3%</td></tr><tr><td>2025</td><td>24,6%</td></tr></table></details></figure></section>
+    <section class="v-deel v-twee v-om"><div><h2>Niet iedereen voelt zich gehoord</h2>
+      <p>47% vindt dat mensen zoals zij geen enkele invloed hebben op wat de regering doet. 42% denkt dat Kamerleden en ministers weinig geven om wat zij denken (<a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/10/27/burgerperspectieven-2026-bericht-3-ervaren-achterstelling-in-verschillende-maatschappelijke-domeinen/cob-burgerperspectieven-2026-bericht-3-thema-ervaren-achterstelling-in-verschillende-maatschappelijke-domeinen.pdf" target="_blank" rel="noopener">SCP, oktober 2026</a>).</p>
+      <p>Dat gevoel is ongelijk verdeeld. Van de mensen met de minste kansen en middelen denkt bijna twee derde geen invloed te hebben. Bij de mensen met de meeste is dat een derde (<a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2023/03/07/eigentijdse-ongelijkheid/SCP+onderzoeksrapport+Eigentijdse+Ongelijkheid.pdf" target="_blank" rel="noopener">SCP, 2023</a>).</p>
+      <p>Inspraak lost dat niet vanzelf op. Daar komen vooral mensen op af die al goed vertegenwoordigd zijn (<a href="https://www.raadopenbaarbestuur.nl/site/binaries/site-content/collections/documents/2025/9/11/naar-een-sterkere-democratie/rob-signalement-naar-een-sterkere-democratie.pdf" target="_blank" rel="noopener">Raad voor het Openbaar Bestuur, 2025, p. 15</a>).</p></div>
+      <figure><figcaption><b>Vertrouwen in de politiek, naar opleiding</b><span>Aandeel van de mensen vanaf 15 jaar, 2025</span></figcaption><ul class="v-staven"><li><span>Basisonderwijs</span><i><u style="width:42.8%"></u></i><b>26%</b></li><li><span>Vmbo, mbo 1</span><i><u style="width:54.2%"></u></i><b>33%</b></li><li><span>Havo, vwo, mbo 2 tot 4</span><i><u style="width:54.3%"></u></i><b>33%</b></li><li><span>Hbo of bachelor</span><i><u style="width:74.2%"></u></i><b>45%</b></li><li><span>Master of doctor</span><i><u style="width:96.7%"></u></i><b>58%</b></li></ul><small>Politiek is hier het geheel van instellingen dat het CBS meet, niet alleen de Tweede Kamer. Bron: <a href="https://www.cbs.nl/nl-nl/longread/statistische-trends/2026/vertrouwen-in-de-politiek-2016-2025/3-resultaten" target="_blank" rel="noopener">CBS</a></small></figure></section>
+    <section class="v-deel"><h2>Wat maakt de afstand groter?</h2>
+      <div class="v-kolommen">
+      <div><h3>Weinig uitleg</h3><p>Ontevreden burgers begrijpen vaak niet waarom een besluit is genomen, en zien daar ook geen heldere uitleg van. De raad vindt dat de overheid dat beter moet vertellen (<a href="https://www.raadopenbaarbestuur.nl/site/binaries/site-content/collections/documents/2025/9/11/naar-een-sterkere-democratie/rob-signalement-naar-een-sterkere-democratie.pdf" target="_blank" rel="noopener">Raad voor het Openbaar Bestuur, 2025, p. 10 en 31</a>).</p></div>
+      <div><h3>Minder nieuws</h3><p>In 2018 had 61% veel interesse in nieuws, nu 45%. Het deel dat nieuws vaak mijdt, ging van 4% naar 11% (<a href="https://www.cvdm.nl/documents/3893/705719_CvdM_Onepager_-_Digital_News_Report_2026_TG_PDFA.pdf" target="_blank" rel="noopener">Commissariaat voor de Media, 2026</a>).</p></div>
+      <div><h3>Een overheid die niet helpt</h3><p>Voor een aanzienlijke groep burgers maakt de rechtsstaat zijn belofte niet waar. Een staatscommissie wijst als oorzaak op keuzes van de politiek zelf (<a href="https://zoek.officielebekendmakingen.nl/blg-1150841.pdf" target="_blank" rel="noopener">Staatscommissie rechtsstaat, 2024</a>).</p></div>
+      <div><h3>Onzekerheid over later</h3><p>Zorgen over inkomen, leefomgeving en toekomst voeden spanningen en ondermijnen het vertrouwen. De SER vraagt daarom om beleid dat koers houdt (<a href="https://www.ser.nl/-/media/ser/downloads/overige-publicaties/2025/ser-brief-aan-verkiezingsprogrammacommissies.pdf" target="_blank" rel="noopener">SER, 2025</a>).</p></div>
+      <div><h3>Desinformatie</h3><p>De Adviesraad Internationale Vraagstukken noemt desinformatie via sociale media een bedreiging voor de democratische rechtsstaat (<a href="https://www.adviesraadinternationalevraagstukken.nl/site/binaries/site-content/collections/documents/2024/06/04/hybride-dreigingen-en-maatschappelijke-weerbaarheid/AIV_Adviesrapport_126_Hybride_dreigingen_en-maatschappelijke_weerbaarheid_WEB-DT.pdf" target="_blank" rel="noopener">AIV, 2024</a>).</p></div>
+      <div><h3>Macht van techbedrijven</h3><p>AI kan de democratie versterken, maar de risico's zijn nu groter, zegt dezelfde raad. Die wil een verplicht label op alles wat AI maakt (<a href="https://www.adviesraadinternationalevraagstukken.nl/documenten/publicaties/2025/06/17/ai-technologie-macht-waarden" target="_blank" rel="noopener">AIV, 2025</a>).</p></div>
+      </div></section>
+  </article>
+  <section id="waaromwij" class="v-wij"><h2>Daarom Pocket Politiek</h2>
+    <p class="v-groot">Veel mensen willen best weten wat het parlement doet. Alleen is het lastig te vinden, moeilijk geschreven en verdwijnt het onder het nieuws van de dag. Daar willen wij iets aan doen.</p>
+    <ul class="v-lijst"><li><b>Geen heldere uitleg</b><span>Wij schrijven op wat een wet doet, in gewone taal.</span></li><li><b>Te weinig tijd</b><span>Je kiest zelf je onderwerpen en ziet alleen wat daar speelt.</span></li><li><b>Moe van het nieuws</b><span>Geen ruzies en geen peilingen, wel besluiten die blijven.</span></li><li><b>Onzichtbaar werk</b><span>Je ziet hoe de Tweede en Eerste Kamer een wet behandelen en aanpassen.</span></li><li><b>AI die fouten maakt</b><span>We zeggen waar AI schrijft en linken altijd naar het officiële stuk.</span></li></ul>
+    <div class="v-eerlijk"><h3>Wat een website niet kan</h3><p>Betere informatie lost dit niet alleen op. Te weinig kennis verklaart maar een deel van de onvrede (<a href="https://www.raadopenbaarbestuur.nl/site/binaries/site-content/collections/documents/2025/9/11/naar-een-sterkere-democratie/rob-signalement-naar-een-sterkere-democratie.pdf" target="_blank" rel="noopener">Raad voor het Openbaar Bestuur, p. 32</a>). Mensen willen vooral dat problemen worden opgelost. We weten ook niet of Pocket Politiek het vertrouwen vergroot, want dat is niet onderzocht.</p><p>Je hoeft na het lezen niet tevreden te zijn over Den Haag. We willen dat je er zelf over kunt oordelen.</p></div>
+    <p class="v-noot">De cijfers en adviezen komen uit de bronnen in de tekst. De keuze daaruit en de conclusie zijn van ons. Deze pagina is met AI geschreven en bijgewerkt op 22 december 2026.</p></section>
   <section id="hoe">
     <h2>Zo wordt een plan een wet</h2>
     <p>Een wet die de Tweede Kamer aanneemt, geldt nog niet. Er volgen nog drie stappen.</p>
     <ol class="stappen"><li><b>Een plan</b><small>Regering of Tweede Kamerlid</small><p>Een minister of een Tweede Kamerlid wil iets regelen of veranderen. Dat wordt uitgeschreven in een wetsvoorstel. Vaak mag iedereen vooraf online reageren.</p></li><li><b>Advies</b><small>Raad van State</small><p>De Raad van State kijkt of de wet goed in elkaar zit en past bij de Grondwet. De minister hoeft het advies niet te volgen, maar moet wel uitleggen wat ermee is gedaan.</p></li><li><b>De Tweede Kamer</b><small>150 leden, 76 nodig als iedereen er is</small><p>Kamerleden stellen vragen, debatteren en kunnen de tekst veranderen. Zo'n wijziging heet een amendement. Daarna stemmen ze. Zonder meerderheid stopt het hier.</p></li><li><b>De Eerste Kamer</b><small>75 leden, 38 nodig als iedereen er is</small><p>Senatoren bekijken vooral of de wet uitvoerbaar is en goed in elkaar zit. Zij kunnen niets meer aanpassen: het is ja of nee. Ook hier is een meerderheid nodig.</p></li><li><b>Handtekening</b><small>Koning en minister</small><p>De Koning en de minister ondertekenen de wet. Daarna komt hij in het Staatsblad, de officiële krant voor wetten.</p></li><li><b>De wet gaat in</b><small>Voor iedereen</small><p>Pas nu geldt de wet. De datum staat in de wet zelf, of de regering kiest die later. Onderdelen kunnen op verschillende momenten ingaan.</p></li></ol>
     <p class="meer-lezen">Uitgebreider lezen? <a href="https://www.rijksoverheid.nl/onderwerpen/wetgeving/hoe-komt-een-wet-tot-stand" target="_blank" rel="noopener">Rijksoverheid</a>, <a href="https://www.tweedekamer.nl/zo-werkt-de-kamer/hoe-komt-een-wet-tot-stand" target="_blank" rel="noopener">Tweede Kamer (met video)</a> en <a href="https://www.eerstekamer.nl/begrip/wat_doet_de_eerste_kamer_2" target="_blank" rel="noopener">Eerste Kamer</a>.</p>
   </section>
+  <div class="over" id="over"><div><h2>Over Pocket Politiek</h2>
+  <p>Pocket Politiek is een AI-tool die ons helpt de politiek te blijven begrijpen. Op basis van openbare data van ons parlement kan Jan en alleman laagdrempelig volgen wat er in Den Haag gebeurt.</p>
+  <p>We werken, bouwen aan een carrière en moeten de kinderen op tijd ophalen. Het leven is druk, zeker de laatste jaren. Dan blijft er weinig tijd over om de politiek te volgen. En de politiek zelf maakt het niet makkelijk. Je zou geen cursus nodig moeten hebben om de Tweede Kamer te snappen.</p>
+  <p>Je vindt hier geen nieuws van de dag. We kijken naar beleid dat blijft: wat de Tweede en Eerste Kamer besluiten, hoe een wet onderweg verandert en wat er nog op tafel ligt.</p>
+  <p>Je ziet welke wetsvoorstellen, moties, debatten en brieven er spelen, met een titel in gewone taal waar die er is. AI kan fouten maken. Daarom linkt elk stuk naar de Tweede of Eerste Kamer, zodat je de officiële tekst zelf kunt nalezen.</p>
+  <p>Pocket Politiek is niet-commercieel en geen website van de overheid.</p>
+  </div><div class="muur" id="u-muur"></div></div>
 </div>
 
 <div id="kies" role="dialog" aria-modal="true" aria-labelledby="k-kop" hidden>
@@ -538,7 +611,7 @@ body{font-family:Familjen,system-ui,sans-serif;font-size:15px}input[type=checkbo
   <div class="k-balk"><button class="alles" id="k-over"></button><button class="knop on groot" id="k-klaar"></button></div>
 </div>
 
-<div id="detail" aria-live="polite">
+<div id="detail" role="dialog" aria-labelledby="d-titel" inert>
   <button class="sluit" id="sluit" >Sluiten</button>
   <div class="soort" id="d-soort"></div>
   <h3 id="d-titel"></h3>
@@ -714,7 +787,8 @@ function teken(){
     document.getElementById('onderwerpen').style.display=tab==='onderwerpen'?'block':'none';
     if(tab==='onderwerpen') tekenOnderwerpen();
   }
-  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
+  document.querySelectorAll('.tabs button').forEach(b=>{b.classList.toggle('on',b.dataset.tab===tab); if(b.dataset.tab===tab) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');});
+  if(onderwerpen) paginaTitel();
   document.querySelectorAll('.wissel button').forEach(b=>b.classList.toggle('on',b.dataset.view===view));
 }
 
@@ -972,10 +1046,17 @@ function tekenHome(inhoud,toel){
     rij('Terugkijken',terugItems.slice(0,14).map(plaat).join(''))+
     rij('Moties uit de Tweede Kamer',nieuw('motie').map(plaat).join(''))+
     (eigen?'':'<section class="rij alleen-mobiel" id="per-onderwerp"></section>')+
-    `</div><div class="zij">${zij}</div></div>`;
-  tekenPillen();
+    `</div><div class="zij">${zij}</div></div><button class="waarom-strook" data-tab="uitleg"><span><b>Hoe gaat het met onze democratie?</b><small>Wat onderzoekers zien, en waarom we Pocket Politiek maken.</small></span><i aria-hidden="true">&#8250;</i></button>`;
+  tekenPillen(); requestAnimationFrame(allePijlen);
   toel.textContent='Titels van wetten zijn door AI herschreven. Aangenomen wetten zijn vergeleken met de samenvatting van de Eerste Kamer, nog niet door een mens nagelezen. Klik op een stuk voor de officiële titel en de link naar de Tweede Kamer. De indeling in onderwerpen gaat grotendeels automatisch. Terugkijken opent Debat Direct, de videodienst van de Tweede Kamer.';
 }
+function pijlen(r){ const b=r.querySelector('.baan'), k=r.querySelectorAll('[data-schuif]'); if(!b||k.length<2) return; const past=b.scrollWidth<=b.clientWidth+4;
+  k.forEach(x=>{ x.hidden=past; x.disabled=+x.dataset.schuif<0?b.scrollLeft<4:b.scrollLeft+b.clientWidth>b.scrollWidth-4; }); }
+const allePijlen=()=>document.querySelectorAll('.rij').forEach(pijlen);
+document.addEventListener('scroll',e=>{ if(e.target.classList&&e.target.classList.contains('baan')) pijlen(e.target.closest('.rij')); },true);
+addEventListener('resize',allePijlen);
+function mensen(q){ const plat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(), z=plat(q); if(z.length<3) return [];
+  return [['tk','Tweede Kamer',zetels],['ek','Eerste Kamer',ek]].flatMap(([k,n,b])=>b&&b.fracties?b.fracties.flatMap(f=>f.leden.filter(l=>plat(l.naam).includes(z)).map(l=>({naam:l.naam,sub:`${f.kort}, ${n}`,link:profielen&&profielen[k][l.naam]}))):[]); }
 function tekenOnderwerpen(){
   document.querySelectorAll('[data-oweergave]').forEach(b=>b.classList.toggle('on',b.dataset.oweergave===oWeergave));
   if(!data||!onderwerpen) return;
@@ -984,11 +1065,16 @@ function tekenOnderwerpen(){
   const toel=document.getElementById('o-toel');
   toel.textContent='De samenvattingen zijn geschreven door Claude en nog niet nagelezen. De officiële titel staat onder elk item; klik op een titel om de tekst van de Tweede Kamer te openen. Onderwerpen zijn gebaseerd op SCP-onderzoek naar wat mensen belangrijk vinden.';
   if(!oKeuze && oZoek){
-    const hits=[], vers=[...aangenomen.filter(hitI),...items.filter(hitI)];
+    const hits=[], vers=[...aangenomen.filter(hitI),...items.filter(hitI)], wie=mensen(oZoek);
     onderwerpen.onderwerpen.forEach(t=>t.items.forEach(x=>{ if(hitT(x)) hits.push([t.naam,x]); }));
+    const n=hits.length+vers.length+wie.length;
     inhoud.innerHTML='<h1>Zoekresultaten</h1>'+
-      `<p class="sub">${hits.length+vers.length} stuk(ken) gevonden.</p>`+(vers.length?`<div class="raster">${vers.map(plaat).join('')}</div>`:'')+
+      (n?`<p class="sub" role="status">${n===1?'1 resultaat':n+' resultaten'}</p>`:`<p class="sub" role="status">Niets gevonden voor “${esc(oZoek)}”.</p><p class="sub">Probeer een korter of ander woord. We doorzoeken wetten, debatten, moties en brieven vanaf september 2026, en de namen van alle Kamerleden. Of kies een onderwerp:</p><div class="muur zoekmuur">${muur()}</div>`)+
+      (wie.length?`<h2 class="zk">Mensen</h2><ul class="z-namen zoek-namen">${wie.map(x=>`<li>${x.link?`<a href="${x.link}" target="_blank" rel="noopener">${esc(x.naam)}</a>`:esc(x.naam)}<small>${esc(x.sub)}</small></li>`).join('')}</ul>`:'')+
+      (vers.length||hits.length?(wie.length?'<h2 class="zk">Stukken</h2>':''):'')+
+      (vers.length?`<div class="raster">${vers.map(plaat).join('')}</div>`:'')+
       hits.map(([n,x])=>`<div class="o-motie"><a href="${x.link}" target="_blank" rel="noopener">${esc(x.titel_nl)}</a><small>${esc(n)} · ${datumNl(x.datum)} · ${esc(x.nummer)}</small></div>`).join('');
+    if(!n) toel.textContent='';
     return;
   }
   if(!oKeuze){
@@ -1020,7 +1106,7 @@ function tekenOnderwerpen(){
   const terugkijk=terugItems.filter(i=>topicVan(i)===o.id&&(!oZoek||hitI(i)));
   const delen=deel('Wetsvoorstellen',wetten.length,true,wetten.map(x=>`<div class="o-kaart"><a href="${x.link}" target="_blank" rel="noopener">${x.titel_nl}</a><p>${x.uitleg_nl}</p><small>${datumNl(x.datum)}${x.uitkomst?' · uitkomst: '+x.uitkomst:''} · officieel: ${x.titel_officieel}</small></div>`).join(''))+
     deel('Aankomende debatten',aankomend.length,true,aankomend.map(debatKaart).join(''))+
-    deel('Afgelopen debatten en moties',geweest.length,true,geweest.map(debatKaart).join(''))+
+    deel('Afgelopen debatten en moties',geweest.length,false,geweest.map(debatKaart).join(''))+
     deel('Moties zonder gekoppeld debat',losse.length,false,losse.map(motieRegel).join(''));
   inhoud.innerHTML=`<div class="topic-kop"><span class="hoes">${hoes(o.id,o.id)}</span><h1 style="margin:0">${o.id==='overig'?'Overig':o.naam}</h1></div>`+
     (nu.length||besloten.length||terugkijk.length||o.items.length?'':'<p class="o-leeg">Op dit moment staat hier niets op de agenda.</p>')+
@@ -1054,6 +1140,7 @@ function tekenZetels(){
   document.getElementById('z-tel').textContent=n;
   document.getElementById('z-stand').textContent=!n?'Kies een of meer partijen':n>=zNodig()?'zetels: een meerderheid':`zetels, ${zNodig()-n} te weinig voor een meerderheid`;
   document.getElementById('z-uitleg').textContent=`Tik partijen aan en kijk of ze samen ${zNodig()} zetels halen.`;
+  {const kb=document.querySelector('[data-zet=coalitie]'), aanK=zKeuze.size===KABINET.length&&KABINET.every(k=>zKeuze.has(k)); kb.classList.toggle('on',aanK); kb.setAttribute('aria-pressed',aanK); document.querySelector('[data-zet=leeg]').disabled=!zKeuze.size;}
   document.querySelectorAll('[data-kamer]').forEach(b=>{b.classList.toggle('on',b.dataset.kamer===kamer);b.setAttribute('aria-pressed',b.dataset.kamer===kamer);});
   document.getElementById('z-chips').innerHTML=F.map(f=>`<button data-zet="${esc(f.kort)}" aria-pressed="${zKeuze.has(f.kort)}"><i style="background:${pk(f)}"></i>${esc(f.kort)} <span>${f.leden.length}</span></button>`).join('');
 }
@@ -1087,7 +1174,8 @@ function tekenResultaten(){
 
 function open(id){ toon(items[id]); }
 let detailNu=null;
-function dicht(){ detailNu=null; document.getElementById('detail').classList.remove('open'); }
+let focusTerug=null;
+function dicht(){ const was=detailNu; detailNu=null; const d=document.getElementById('detail'); d.classList.remove('open'); d.inert=true; if(was&&focusTerug&&focusTerug.isConnected) focusTerug.focus({preventScroll:true}); focusTerug=null; }
 function sluit(){ if(!detailNu) return; if(kanTerug&&history.state&&history.state.det) history.back(); else dicht(); }
 function toon(i){
   if(!i) return;
@@ -1104,15 +1192,23 @@ function toon(i){
   document.getElementById('d-uitleg').textContent=(i.uitleg||'—')+(i.officieel&&i.officieel!==i.titel?'\n\nOfficiële titel: '+i.officieel:'');
   document.getElementById('d-weg').innerHTML=i.w?weg(i.w):''; document.getElementById('d-hoe').hidden=i.type!=='wet';
   document.getElementById('d-link').href=i.link;
-  document.getElementById('detail').classList.add('open');
+  {const d=document.getElementById('detail'); d.inert=false; d.scrollTop=0; d.classList.add('open'); if(!was) focusTerug=document.activeElement; document.getElementById('sluit').focus({preventScroll:true});}
 }
 
 // Terug: elke stap komt in de geschiedenis, zodat ook de terugknop van telefoon en browser werkt.
 let kanTerug=true;
 const pad=()=>({tab,oKeuze,mKeuze,oWeergave});
+// Elke pagina heeft een eigen adres, zodat verversen, bewaren en delen werkt.
+const adres=()=>tab==='agenda'?'#agenda':tab==='resultaten'?'#parlement':tab==='uitleg'?'#uitleg':oWeergave==='ministerie'?(mKeuze?'#ministerie/'+encodeURIComponent(mKeuze):'#ministeries'):oKeuze?'#onderwerp/'+oKeuze:location.pathname+location.search;
+function leesAdres(){ let h=''; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(e){} const [a,...r]=h.split('/'), b=r.join('/'), p={tab:'onderwerpen',oKeuze:null,mKeuze:null,oWeergave:'onderwerpen'};
+  if(a==='agenda') p.tab='agenda'; else if(a==='parlement') p.tab='resultaten'; else if(a==='uitleg') p.tab='uitleg';
+  else if(a==='ministeries') p.oWeergave='ministerie'; else if(a==='ministerie'&&b){ p.oWeergave='ministerie'; p.mKeuze=b; }
+  else if(a==='onderwerp'&&onderwerpen&&onderwerpen.onderwerpen.some(o=>o.id===b)) p.oKeuze=b;
+  ({tab,oKeuze,mKeuze,oWeergave}=p); }
+function paginaTitel(){ const t=tab==='agenda'?'Agenda':tab==='resultaten'?'Het parlement':tab==='uitleg'?'Uitleg':mKeuze||(oWeergave==='ministerie'?'Ministeries':oKeuze?(oKeuze==='overig'?'Overig':(onderwerpen.onderwerpen.find(o=>o.id===oKeuze)||{}).naam):''); document.title=(t?t+' | ':'')+'Pocket Politiek'; }
 const opHome=()=>tab==='onderwerpen'&&!oKeuze&&oWeergave==='onderwerpen'&&!oZoek;
-function stapVooruit(det){ try{ history.pushState({...pad(),n:((history.state||{}).n||0)+1,det:!!det,y:0},''); }catch(e){ kanTerug=false; } }
-function onthoud(){ try{ history.replaceState({n:0,...(history.state||{}),...pad(),y:scrollY},''); }catch(e){ kanTerug=false; } }
+function stapVooruit(det){ try{ history.pushState({...pad(),n:((history.state||{}).n||0)+1,det:!!det,y:0},'',adres()); }catch(e){ kanTerug=false; } }
+function onthoud(){ try{ history.replaceState({n:0,...(history.state||{}),...pad(),y:scrollY},'',adres()); }catch(e){ kanTerug=false; } }
 function leegZoek(){ oZoek=''; document.getElementById('o-zoek').value=''; document.body.classList.remove('zoekt'); }
 function ga(nieuw){ onthoud(); leegZoek(); dicht(); sluitFilter(); dagKeuze=null; if('tab' in nieuw) tab=nieuw.tab; oKeuze=nieuw.oKeuze||null; mKeuze=nieuw.mKeuze||null; oWeergave=nieuw.oWeergave||'onderwerpen'; stapVooruit(false); teken(); scrollTo(0,0); }
 function terug(){
@@ -1123,7 +1219,7 @@ function terug(){
   if(kanTerug&&history.state&&history.state.n>0){ history.back(); return; }
   ga(mKeuze?{tab:'onderwerpen',oWeergave:'ministerie'}:{tab:'onderwerpen'});
 }
-addEventListener('popstate',e=>{ const s=e.state; if(!s) return; const wasDetail=!!detailNu; dicht();
+addEventListener('popstate',e=>{ const s=e.state; if(!s){ if(!data) return; dicht(); leegZoek(); leesAdres(); onthoud(); teken(); scrollTo(0,0); return; } const wasDetail=!!detailNu; dicht();
   if(wasDetail&&s.tab===tab&&s.oKeuze===oKeuze&&s.mKeuze===mKeuze&&s.oWeergave===oWeergave) return;
   leegZoek(); tab=s.tab; oKeuze=s.oKeuze; mKeuze=s.mKeuze; oWeergave=s.oWeergave; teken(); scrollTo(0,s.y||0); });
 document.addEventListener('click',e=>{
@@ -1137,6 +1233,8 @@ document.addEventListener('click',e=>{
   const km=e.target.closest('[data-kamer]');
   if(km){ kamer=km.dataset.kamer; zKeuze=new Set(KABINET); document.getElementById('z-zoek').value=''; tekenZetels(); tekenLeden(); return; }
   if(e.target.closest('[data-hoe]')){ dicht(); ga({tab:'uitleg'}); document.getElementById('hoe').scrollIntoView(); return; }
+  const nr=e.target.closest('[data-naar]');
+  if(nr){ document.getElementById(nr.dataset.naar).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); return; }
   const zt=e.target.closest('[data-zet]');
   if(zt){ const k=zt.dataset.zet; if(k==='coalitie') zKeuze=new Set(KABINET); else if(k==='leeg') zKeuze=new Set(); else zKeuze.has(k)?zKeuze.delete(k):zKeuze.add(k); tekenZetels(); const w=[...document.querySelectorAll('#z-chips [data-zet]')].find(b=>b.dataset.zet===k); if(w) w.focus({preventScroll:true}); return; }
   const al=e.target.closest('[data-alles]');
@@ -1188,6 +1286,12 @@ document.getElementById('filterknop').onclick=()=>{const o=document.getElementBy
 mobiel.addEventListener('change',teken);
 document.getElementById('o-zoek').addEventListener('input',e=>{oZoek=e.target.value.trim().toLowerCase(); if(tab!=='onderwerpen'&&oZoek){const z=e.target.value;ga({tab:'onderwerpen'});document.body.classList.add('zoekt');e.target.value=z;oZoek=z.trim().toLowerCase();} teken(); e.target.focus();});
 
+{ const sv=document.getElementById('v-lijn'), W=[36.9,40.8,42.1,40.0,53.2,42.4,30.4,29.0,31.3,24.6], le=document.getElementById('v-lees'), std=le.textContent, kr=document.getElementById('v-kruis'), st=document.getElementById('v-stip');
+  const wijs=n=>{ const x=44+n*556/9, y=20+(60-W[n])*230/60; kr.removeAttribute('hidden'); kr.setAttribute('d',`M${x} 20V250`); st.setAttribute('visibility','visible'); st.setAttribute('cx',x); st.setAttribute('cy',y); le.textContent=`${2016+n}: ${String(W[n]).replace('.',',')}%`; };
+  const weg0=()=>{ kr.setAttribute('d',''); st.setAttribute('visibility','hidden'); le.textContent=std; };
+  sv.addEventListener('pointermove',e=>{ const r=sv.getBoundingClientRect(); wijs(Math.max(0,Math.min(9,Math.round(((e.clientX-r.left)/r.width*640-44)/556*9)))); });
+  sv.addEventListener('pointerleave',weg0); }
+
 const TEST=location.pathname.includes('/test'), DATA=TEST?'../data/':'data/';
 if(TEST) document.querySelector('.logo span').insertAdjacentHTML('beforeend',' <small class="testlabel">test</small>');
 Promise.all([
@@ -1206,11 +1310,12 @@ Promise.all([
   bouwAangenomen();
   bouwTerug(tk);
   document.getElementById('u-muur').innerHTML=muur(12);
+  leesAdres();
   onthoud();
   bouwMinisteries();
   beginWeek();
   teken();
-  if(interesses===null) toonKiezer();
+  if(interesses===null&&opHome()) toonKiezer();
 });
 </script>
 </body>
