@@ -601,6 +601,8 @@ body[data-tab="onderwerpen"] main{overflow-x:clip}
 @media (max-width:899px){.scene{align-items:flex-end;padding:36svh 16px 34px}.f-beeld::after{background:linear-gradient(0deg,var(--bg) 34%,rgba(18,41,31,.72) 52%,transparent 66%)}.film h1{font-size:clamp(50px,15.5vw,84px)!important}.f-cijfers b{font-size:clamp(50px,15vw,76px)}.f-cijfers li{padding:5px 0;gap:14px}.f-cijfers{margin-bottom:20px}.s-start{padding-bottom:84px}.f-verder{left:16px;bottom:22px}.film .route{position:absolute;top:20px;left:16px;right:16px}.film .sinds{margin-top:20px}.f-uit{margin-bottom:22px}.film h2{font-size:clamp(29px,8.3vw,52px);margin-bottom:14px}.film .f-label{margin-bottom:10px;font-size:15px}.f-stand b{font-size:38px}.film .f-noot{margin-bottom:18px}.film .f-uit{font-size:17px;margin-bottom:18px}}
 @media (max-width:800px){.film{margin-top:-22px;--kop:60px}.scene{min-height:calc(100svh - var(--kop) - 62px)}.wijzer{margin:36px 0 60px}.wijzer .muur{grid-template-columns:repeat(3,1fr);gap:8px}.wijzer .muur .hoes em{font-size:11.5px}}
 html{overflow-x:clip}
+body:not([data-tab="agenda"]) #agenda{display:none!important}
+.laden{min-height:78svh;display:grid;place-items:center;margin:0}
 .heel{white-space:nowrap}
 @media (min-width:1001px){#kies .muur{grid-template-columns:repeat(9,1fr)}}
 @media (min-width:801px) and (max-width:1000px){#kies .muur{grid-template-columns:repeat(6,1fr)}}
@@ -743,7 +745,7 @@ html{overflow-x:clip}
   <p class="v-bronnoot">De cijfers en adviezen komen uit de bronnen in de tekst. De keuze daaruit is van ons. Dit stuk is met AI geschreven, op 22 december 2026.</p></article>
 </div>
 
-<div id="onderwerpen" class="paneel">
+<div id="onderwerpen" class="paneel" style="display:block">
   <div id="o-inhoud"><p class="laden" role="status">Even laden…</p></div>
   <p class="toelichting" id="o-toel"></p>
 </div>
