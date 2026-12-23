@@ -126,6 +126,16 @@
  "brieven": [
   {
    "kamer": "TK",
+   "nummer": "2026Z29370",
+   "titel": "Inwerkingtreding Besluit en Regeling versterking regie volkshuisvesting",
+   "uitleg": "Inwerkingtreding Besluit en Regeling versterking regie volkshuisvesting",
+   "datum": "2026-12-23",
+   "ministerie": "Volkshuisvesting en Ruimtelijke Ordening",
+   "status_tekst": "Vrijgegeven door de Kamer",
+   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29370"
+  },
+  {
+   "kamer": "TK",
    "nummer": "2026Z29315",
    "titel": "Energiemonitor glastuinbouw 2025",
    "uitleg": "Energiemonitor glastuinbouw 2025",
@@ -233,16 +243,6 @@
    "ministerie": "Justitie en Veiligheid",
    "status_tekst": "Vrijgegeven door de Kamer",
    "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29159"
-  },
-  {
-   "kamer": "TK",
-   "nummer": "2026Z29157",
-   "titel": "Vooruitblik beheer staatsdeelnemingen 2027",
-   "uitleg": "Vooruitblik beheer staatsdeelnemingen 2027",
-   "datum": "2026-12-18",
-   "ministerie": "Financiën",
-   "status_tekst": "Vrijgegeven door de Kamer",
-   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29157"
   }
  ],
  "moties": [
