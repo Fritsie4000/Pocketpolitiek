@@ -330,7 +330,8 @@ def main():
     brieven = []
     for z in zaken["Brief regering"]:
         x = basis(z, "Brief regering")[0]
-        d = [y["DocumentNummer"] for y in docs.get(z["Nummer"], []) if y["Soort"] == "Brief regering" and y["DocumentNummer"]]
+        # Antwoorden op vragen van een commissie staan in een verslag of een lijst, niet in een losse brief.
+        d = next((l for l in ([y["DocumentNummer"] for y in docs.get(z["Nummer"], []) if y["Soort"] == q and y["DocumentNummer"]] for q in ("Brief regering", "Verslag van een schriftelijk overleg", "Lijst van vragen en antwoorden")) if l), None)
         if d:
             x["x"] = min(d)
         elif z["Nummer"] in vast:
