@@ -163,6 +163,10 @@ STIJL = """@font-face{font-family:Hanken;src:url(../../../fonts/hanken.woff2) fo
 .tel{display:flex;justify-content:space-between;font-weight:600}.tel b{font-size:40px;line-height:1;letter-spacing:-.05em}.p{color:var(--m);font-size:15px;margin:8px 0 0}.knop{display:inline-block;background:var(--t);color:var(--bg);text-decoration:none;font-weight:600;padding:14px 24px;border-radius:99px;margin:4px 0 24px}small{color:var(--m);display:block;font-size:14px}"""
 
 
+def heel(t):
+    return re.sub(r"[^\s-]+(?:-[^\s-]+)+", lambda m: f'<span style="white-space:nowrap">{m[0]}</span>', esc(t))
+
+
 def rij(o):
     return ", ".join(f"{esc(f)} {n}" for f, n in sorted(o.items(), key=lambda x: -x[1]))
 
@@ -188,7 +192,7 @@ def pagina(w):
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>
 <style>{STIJL}</style></head><body><main><a class="merk" href="../../">Pocketpolitiek</a>
-<p class="stand">{esc(w['stand'])}</p><h1>{esc(w['titel'])}</h1>
+<p class="stand">{esc(w['stand'])}</p><h1>{heel(w['titel'])}</h1>
 <div class="vak"><h2>{vraag[0]}</h2><p>{esc(w['v'])}</p><h2>{vraag[1]}</h2><p>{esc(w['j'])}</p>{'<small>De Tweede Kamer heeft dit voorstel nog aangepast. Deze uitleg gaat over de hoofdlijn.</small>' if w['wijz'] else ''}</div>
 {stemblok(w)}<a class="knop" href="../../#wet/{w['k']}">Bekijk alles over deze wet</a>
 <small>{'Aangenomen door de Tweede Kamer op' if w['a'] else 'Ingediend op'} {datum(w['dag'])}. Officiële titel: {esc(w['officieel'])}. Kamerstuk {w['k']}.</small>

@@ -322,13 +322,19 @@ def main():
                 telling["alleen naam" if m else "onbekend"] += 1
     print("Moties bij een debat:", dict(telling))
     # Documentnummer erbij, zodat de link meteen bij de brief zelf uitkomt en niet bij een zoekpagina.
-    docs = {z["Nummer"]: z["Document"] for z in haal("Zaak", zaakf.format("Brief regering"), "$select=Id,Nummer&$expand=Document($select=DocumentNummer,Soort;$filter=Verwijderd eq false)")}
+    # Nummers van oudere brieven veranderen niet meer: die onthouden we, dan is dit elk uur snel klaar.
+    oud = DATA / "brieven.json"
+    vast = {y["n"]: y["x"] for y in json.loads(oud.read_text(encoding="utf-8"))["stukken"] if y.get("x")} if oud.exists() else {}
+    vanaf = SINDS if len(vast) < 500 else (datetime.date.today() - datetime.timedelta(days=21)).isoformat() + "T00:00:00Z"
+    docs = {z["Nummer"]: z["Document"] for z in haal("Zaak", f"Verwijderd eq false and Soort eq 'Brief regering' and GestartOp ge {vanaf}", "$select=Id,Nummer&$expand=Document($select=DocumentNummer,Soort;$filter=Verwijderd eq false)")}
     brieven = []
     for z in zaken["Brief regering"]:
         x = basis(z, "Brief regering")[0]
         d = [y["DocumentNummer"] for y in docs.get(z["Nummer"], []) if y["Soort"] == "Brief regering" and y["DocumentNummer"]]
         if d:
             x["x"] = min(d)
+        elif z["Nummer"] in vast:
+            x["x"] = vast[z["Nummer"]]
         brieven.append(x)
     weg = collections.Counter()
     for a in acts:
