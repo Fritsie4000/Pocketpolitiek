@@ -1,6 +1,6 @@
 {
  "bron": "Debat Direct, Tweede Kamer",
- "bijgewerkt": "2026-12-22",
+ "bijgewerkt": "2026-12-23",
  "debatten": [
   {
    "titel": "Debat over energiearmoede",
@@ -680,85 +680,6 @@
    "m": "Financiën",
    "o": [
     "economie-inkomen"
-   ]
-  },
-  {
-   "titel": "Voorstel van wet van het lid Ouwehand tot wijziging van de Wet dieren en de Wet op de economische delicten in verband met het uitfaseren van de bio-industrie en het waarborgen van een dierwaardige...",
-   "datum": "2026-12-02",
-   "soort": "Plenair debat",
-   "duur": "02:50:52",
-   "categorie": "landbouw-natuur-voedselkwaliteit",
-   "start": "2026-12-02T18:31:32+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/landbouw-natuur-voedselkwaliteit/plenaire-zaal/voorstel-van-wet-van-het-lid-ouwehand-tot-wijziging-van-de-wet-dieren-en-de-wet-op-de-economische-delicten-in-verband-met-het-uitfaseren-van-de-bio-industrie-en-het-waarborgen-van-een-dierwaardige-18-30",
-   "m": "Landbouw, Visserij, Voedselzekerheid en Natuur",
-   "o": [
-    "landbouw",
-    "economie-inkomen"
-   ]
-  },
-  {
-   "titel": "Begroting Sociale Zaken en Werkgelegenheid 2027 1TK",
-   "datum": "2026-12-02",
-   "soort": "Plenair debat",
-   "duur": "03:57:36",
-   "categorie": "sociale-zaken-werk",
-   "start": "2026-12-02T13:32:24+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/sociale-zaken-werk/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-2027-1tk-13-45",
-   "m": "Sociale Zaken en Werkgelegenheid",
-   "o": [
-    "werk"
-   ]
-  },
-  {
-   "titel": "Langdurige zorg",
-   "datum": "2026-12-02",
-   "soort": "Commissiedebat",
-   "duur": "04:46:12",
-   "categorie": "zorg-gezondheid",
-   "start": "2026-12-02T13:32:08+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/zorg-gezondheid/thorbeckezaal/langdurige-zorg-13-30",
-   "m": "Volksgezondheid, Welzijn en Sport",
-   "o": [
-    "zorg"
-   ]
-  },
-  {
-   "titel": "Onderwijskwaliteit, curriculum en basisvaardigheden",
-   "datum": "2026-12-02",
-   "soort": "Commissiedebat",
-   "duur": "04:29:05",
-   "categorie": "onderwijs-cultuur-wetenschap",
-   "start": "2026-12-02T13:00:35+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/onderwijs-cultuur-wetenschap/troelstrazaal/onderwijskwaliteit-curriculum-en-basisvaardigheden-13-00",
-   "m": "Onderwijs, Cultuur en Wetenschap",
-   "o": [
-    "onderwijs"
-   ]
-  },
-  {
-   "titel": "Begroting Sociale Zaken en Werkgelegenheid 2027 1TK",
-   "datum": "2026-12-02",
-   "soort": "Plenair debat",
-   "duur": "03:14:17",
-   "categorie": "sociale-zaken-werk",
-   "start": "2026-12-02T10:16:58+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/sociale-zaken-werk/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-37020-xv-1tk-10-30",
-   "m": "Sociale Zaken en Werkgelegenheid",
-   "o": [
-    "werk"
-   ]
-  },
-  {
-   "titel": "JBZ-Raad in Brussel d.d. 3 en 4 december 2026",
-   "datum": "2026-12-02",
-   "soort": "Commissiedebat",
-   "duur": "01:58:03",
-   "categorie": "justitie-veiligheid",
-   "start": "2026-12-02T10:03:10+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-02/justitie-veiligheid/groen-van-prinstererzaal/jbz-raad-in-brussel-op-3-en-4-december-2026-10-00",
-   "m": "Justitie en Veiligheid",
-   "o": [
-    "veiligheid"
    ]
   }
  ],

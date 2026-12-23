@@ -1,6 +1,6 @@
 {
  "bron": "eerstekamer.nl",
- "bijgewerkt": "2026-12-22",
+ "bijgewerkt": "2026-12-23",
  "wetten": {
   "37052": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37052_spoedwet_vervangen",
@@ -177,8 +177,9 @@
   },
   "36903": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/36903_wet_borging",
-   "status": "bezig",
-   "volgende": "Besluit gepland op 26 januari 2027"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2027-01-26"
   },
   "37007": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37007_implementatiewet",
@@ -188,8 +189,9 @@
   },
   "37005": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37005_uitvoeringswet_nucleaire",
-   "status": "bezig",
-   "volgende": "Besluit gepland op 12 januari 2027"
+   "status": "aangenomen",
+   "ingang": "De regering bepaalt de datum",
+   "datum": "2027-01-12"
   },
   "37038": {
    "link": "https://www.eerstekamer.nl/wetsvoorstel/37038_creeren_bevoegdheden_over",
