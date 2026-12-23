@@ -6,7 +6,8 @@
 | Status van wetten bij de Eerste Kamer | eerstekamer.nl | Feiten met bronlink |
 | Videolinks | Debat Direct, Tweede Kamer | Alleen links |
 | Iconen | Phosphor Icons | MIT |
-| Lettertype | Familjen Grotesk | SIL Open Font License 1.1 |
+| Lettertype | Hanken Grotesk | SIL Open Font License 1.1 |
+| Lettertype van de wachtpagina | Familjen Grotesk | SIL Open Font License 1.1 |
 
 De cijfers op de pagina over de democratie zijn feiten uit onderzoek. Elke bron staat erbij.
 

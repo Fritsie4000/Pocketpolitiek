@@ -33,3 +33,11 @@ wijzigingen staat in Git.
 - Eigen ontwerp, getekend op een canvas. Geen video, geen bibliotheek. Scrollen blijft gewoon scrollen.
 - Wie op het apparaat minder beweging instelt, krijgt een stilstaand beeld.
 - Natuur en water is een eigen onderwerp: natuur, stikstof, klimaatadaptatie, droogte, dijken, drinkwater en waterkwaliteit.
+
+## 23 december 2026: de Hofvijver, de knikkers, dag en nacht
+- Deze stijl vervangt het groen en de openingsfilm. De oprichter koos hem na drie rondes met negen ontwerpen.
+- Home opent met de zin "Wat doet Den Haag met mijn huur?". Je wisselt het woord; bij elk woord hoort de nieuwste wet die erover gaat.
+- Eigen tekening van het uitzicht over de Hofvijver, in de echte volgorde: Mauritshuis, Torentje, Binnenhof met de Ridderzaal. Geen foto en geen beeld van anderen.
+- Bij elke stemming liggen er knikkers: elk Tweede Kamerlid is er een. Blauw is voor, oranje is tegen. De aantallen en partijen staan er altijd in tekst bij.
+- Dag- en nachtweergave: volgt het apparaat, tot je zelf kiest. De keuze blijft alleen op dit apparaat.
+- Bewegend beeld draait alleen op een computer. Telefoon, tablet en wie minder beweging wil, krijgen een stilstaand beeld.
