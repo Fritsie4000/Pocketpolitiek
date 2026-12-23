@@ -40,4 +40,5 @@ wijzigingen staat in Git.
 - Eigen tekening van het uitzicht over de Hofvijver, in de echte volgorde: Mauritshuis, Torentje, Binnenhof met de Ridderzaal. Geen foto en geen beeld van anderen.
 - Bij elke stemming liggen er knikkers: elk Tweede Kamerlid is er een. Blauw is voor, oranje is tegen. De aantallen en partijen staan er altijd in tekst bij.
 - Dag- en nachtweergave: volgt het apparaat, tot je zelf kiest. De keuze blijft alleen op dit apparaat.
+- Zonder grafische versnelling tekent de site hetzelfde uitzicht op een tweede manier.
 - Bewegend beeld draait alleen op een computer. Telefoon, tablet en wie minder beweging wil, krijgen een stilstaand beeld.
