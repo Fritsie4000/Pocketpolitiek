@@ -42,3 +42,15 @@ wijzigingen staat in Git.
 - Dag- en nachtweergave: volgt het apparaat, tot je zelf kiest. De keuze blijft alleen op dit apparaat.
 - Zonder grafische versnelling tekent de site hetzelfde uitzicht op een tweede manier.
 - Bewegend beeld draait alleen op een computer. Telefoon, tablet en wie minder beweging wil, krijgen een stilstaand beeld.
+
+## Nacht van 23 december 2026
+
+- **Kop voor ons samen.** "Wat besluit Den Haag over onze huizen, zorg, scholen": niet mijn geld, maar wat we delen.
+- **Twee vaste vragen bij elke wet.** Wat verandert er? En: wat merk jij ervan? Bij een voorstel: "als dit doorgaat" en "zou". Alle teksten staan in data/waarom.json (v en j) en worden door een mens nagelezen.
+- **We tellen vanaf 23 februari 2026,** de start van het kabinet-Jetten.
+- **Voorstellen van Kamerleden** vervangt "Overig".
+- **Den Haag in 1 minuut.** De week in zes beelden, met dezelfde vaste regels als het weekoverzicht. Pauze, terug en sluiten zijn altijd zichtbaar. Bij minder beweging staat hij stil.
+- **Partijen lichten op.** Kies een partij bij een stemming en haar zetels komen omhoog.
+- **Eigen pagina en deelplaatje per wet.** scripts/kaarten.py maakt ze elk uur bij, zonder AI. Bij de lancering: APP, PAD en ROBOTS bovenin aanpassen.
+- **Bron en blok voor anderen.** Beeld downloaden, bron kopieren, of een blok in een artikel zetten dat bijgewerkt blijft.
+- **App zonder app store.** app.webmanifest en sw.js. Altijd eerst het nieuwste van internet, zonder internet de laatst opgeslagen versie.

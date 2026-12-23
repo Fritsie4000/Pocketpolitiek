@@ -30,9 +30,14 @@ jobs:
           python scripts/motietekst.py
           python scripts/zoekindex.py
         continue-on-error: true
+      - name: Eigen pagina en deelplaatje per wet
+        run: |
+          pip install -q pillow fonttools brotli
+          python scripts/kaarten.py
+        continue-on-error: true
       - name: Commit als er iets gewijzigd is
         run: |
           git config user.name "kamerdata-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/
+          git add data/ kaart/ test/wet/ test/embed/
           git diff --cached --quiet || (git commit -m "Update Kamerdata" && git push)

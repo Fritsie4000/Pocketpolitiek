@@ -1,4 +1,4 @@
-"""Maakt data/werk.json: wat heeft de Kamer gedaan sinds het begin van het zomerreces van 2026?
+"""Maakt data/werk.json: wat heeft de Kamer gedaan sinds de start van het kabinet-Jetten (23 februari 2026)?
 
 Per aangenomen wetsvoorstel: wanneer ingediend, hoeveel wijzigingsvoorstellen (amendementen)
 Kamerleden deden en hoeveel daarvan zijn aangenomen. Koppeling loopt via het stemmingsbesluit zelf.
@@ -8,8 +8,8 @@ from pathlib import Path
 
 BESTAND = Path(__file__).resolve().parent.parent / "data" / "werk.json"
 API = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
-SINDS = "2026-07-02T22:00:00Z"  # begin van het zomerreces 2026
-BEGIN = "2026-07-03"
+SINDS = "2026-02-22T23:00:00Z"  # start van het kabinet-Jetten
+BEGIN = "2026-02-23"
 DEBAT = "(startswith(Soort,'Plenair debat') or Soort eq 'Commissiedebat' or Soort eq 'Wetgevingsoverleg' or Soort eq 'Notaoverleg')"
 
 

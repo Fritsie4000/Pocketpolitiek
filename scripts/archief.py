@@ -1,4 +1,4 @@
-"""Maakt het volledige archief sinds 3 juli 2026 uit de open data van de Tweede Kamer (CC0).
+"""Maakt het volledige archief sinds 23 februari 2026 uit de open data van de Tweede Kamer (CC0).
 
 data/archief.json  wetsvoorstellen, begrotingen, verdragen, nota's en debatten
 data/moties.json   alle moties met uitslag
@@ -13,9 +13,9 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 API = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
-# Het begin van het zomerreces 2026: 3 juli, Nederlandse tijd.
-SINDS = "2026-07-02T22:00:00Z"
-BEGIN = "2026-07-03"
+# De start van het kabinet-Jetten: 23 februari 2026, Nederlandse tijd.
+SINDS = "2026-02-22T23:00:00Z"
+BEGIN = "2026-02-23"
 GEEN = "Geen ministerie gekoppeld"
 
 # Begrotingshoofdstuk -> ministerie
@@ -321,7 +321,15 @@ def main():
                     x["b"] = m[0]
                 telling["alleen naam" if m else "onbekend"] += 1
     print("Moties bij een debat:", dict(telling))
-    brieven = [basis(z, "Brief regering")[0] for z in zaken["Brief regering"]]
+    # Documentnummer erbij, zodat de link meteen bij de brief zelf uitkomt en niet bij een zoekpagina.
+    docs = {z["Nummer"]: z["Document"] for z in haal("Zaak", zaakf.format("Brief regering"), "$select=Id,Nummer&$expand=Document($select=DocumentNummer,Soort;$filter=Verwijderd eq false)")}
+    brieven = []
+    for z in zaken["Brief regering"]:
+        x = basis(z, "Brief regering")[0]
+        d = [y["DocumentNummer"] for y in docs.get(z["Nummer"], []) if y["Soort"] == "Brief regering" and y["DocumentNummer"]]
+        if d:
+            x["x"] = min(d)
+        brieven.append(x)
     weg = collections.Counter()
     for a in acts:
         if a["Status"] in ("Geannuleerd", "Verplaatst") or a["Besloten"]:

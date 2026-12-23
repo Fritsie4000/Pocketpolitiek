@@ -129,8 +129,8 @@ def haal_debatten():
 
 
 BESLUIT = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Besluit"
-# Begin van het zomerreces 2026: 3 juli, Nederlandse tijd.
-BEGIN = "2026-07-02T22:00:00Z"
+# De start van het kabinet-Jetten: 23 februari 2026, Nederlandse tijd.
+BEGIN = "2026-02-22T23:00:00Z"
 
 
 def haal_besluiten(soort):
@@ -166,7 +166,7 @@ def resultaten():
     Een agendapunt telt als verworpen alleen als er géén aangenomen besluit bij hoort.
     Anders gaat het om een verworpen amendement of motie binnen een voorstel dat wel is aangenomen.
     """
-    uit = {"sinds": "2026-07-03"}
+    uit = {"sinds": "2026-02-23"}
     aangenomen_ids, verzameld = set(), {}
     for sleutel, soort in (("aangenomen", "Stemmen - aangenomen"), ("aangenomen", "Stemmen - zonder stemming aannemen"), ("verworpen", "Stemmen - verworpen")):
         wetten, begrotingen, moties = verzameld.setdefault(sleutel, ({}, {}, set()))
