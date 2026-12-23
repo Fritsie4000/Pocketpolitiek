@@ -12,7 +12,7 @@ wijzigingen staat in Git.
 - **Inhoud:** wetten in gewone taal, met de reden, de weg langs beide Kamers en het stemgedrag per partij.
 - **Weekoverzicht:** nieuwswaardig, maar alleen op basis van officiële bronnen en vaste regels.
 - **Tekst:** de aanleiding (druk leven, werk, kinderen) komt van de oprichter.
-- **Symbolen:** de voorzittershamer voor Politiek en bestuur, zodat geen icoon op een partijlogo lijkt.
+- **Symbolen:** een halfrond met zetels voor Politiek en bestuur (eerst de voorzittershamer, maar die leest als een rechtbank), een politieauto voor Veiligheid, de weegschaal alleen voor recht en het ministerie van Justitie en Veiligheid. Bij gevoelige onderwerpen, zoals abortus, een neutraal beeld. Geen icoon lijkt op een partijlogo.
 
 ## 22 december 2026, nacht: verbanden, beide kanten en rust
 - Elke motie toont het debat waarin hij is ingediend. Bron: de agenda en de stemlijst van de Tweede Kamer.
