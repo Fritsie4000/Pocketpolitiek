@@ -126,6 +126,16 @@
  "brieven": [
   {
    "kamer": "TK",
+   "nummer": "2026Z29442",
+   "titel": "Correctie aanbieding verdeelbesluiten 2026",
+   "uitleg": "Correctie aanbieding verdeelbesluiten 2026",
+   "datum": "2026-12-24",
+   "ministerie": "Asiel en Migratie",
+   "status_tekst": "Vrijgegeven door de Kamer",
+   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29442"
+  },
+  {
+   "kamer": "TK",
    "nummer": "2026Z29370",
    "titel": "Inwerkingtreding Besluit en Regeling versterking regie volkshuisvesting",
    "uitleg": "Inwerkingtreding Besluit en Regeling versterking regie volkshuisvesting",
@@ -233,16 +243,6 @@
    "ministerie": "Binnenlandse Zaken en Koninkrijksrelaties",
    "status_tekst": "Vrijgegeven door de Kamer",
    "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29161"
-  },
-  {
-   "kamer": "TK",
-   "nummer": "2026Z29159",
-   "titel": "Reactie op verzoek commissie over een wetgevingsplanning Q4 2026 en Caribisch Nederland",
-   "uitleg": "Reactie op verzoek commissie over een wetgevingsplanning Q4 2026 en Caribisch Nederland",
-   "datum": "2026-12-18",
-   "ministerie": "Justitie en Veiligheid",
-   "status_tekst": "Vrijgegeven door de Kamer",
-   "link": "https://www.tweedekamer.nl/zoeken?qry=2026Z29159"
   }
  ],
  "moties": [
