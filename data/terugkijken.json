@@ -1,6 +1,6 @@
 {
  "bron": "Debat Direct, Tweede Kamer",
- "bijgewerkt": "2026-12-23",
+ "bijgewerkt": "2026-12-24",
  "debatten": [
   {
    "titel": "Debat over energiearmoede",
@@ -575,111 +575,6 @@
    "m": "Infrastructuur en Waterstaat",
    "o": [
     "verkeer"
-   ]
-  },
-  {
-   "titel": "Artikel 100-brief inzake een Nederlandse bijdrage aan ASPIDES",
-   "datum": "2026-12-03",
-   "soort": "Plenair debat",
-   "duur": "00:50:55",
-   "categorie": "overig",
-   "start": "2026-12-03T22:27:29+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/artikel-100-brief-inzake-een-nederlandse-bijdrage-aan-aspides-korte-plenaire-afronding-23-00",
-   "m": "Geen ministerie gekoppeld",
-   "o": [
-    "defensie"
-   ]
-  },
-  {
-   "titel": "Artikel 100-brief Nederlandse bijdrage aan ASPIDES",
-   "datum": "2026-12-03",
-   "soort": "Commissiedebat",
-   "duur": "01:58:11",
-   "categorie": "internationaal",
-   "start": "2026-12-03T16:31:05+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/internationaal/wttewaall-van-stoetwegenzaal/artikel-100-brief-nederlandse-bijdrage-aan-aspides-16-30",
-   "m": "Buitenlandse Zaken",
-   "o": [
-    "defensie",
-    "buitenland"
-   ]
-  },
-  {
-   "titel": "Begroting Sociale Zaken en Werkgelegenheid 2027",
-   "datum": "2026-12-03",
-   "soort": "Plenair debat",
-   "duur": "06:43:02",
-   "categorie": "overig",
-   "start": "2026-12-03T15:44:27+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-sociale-zaken-en-werkgelegenheid-37020-xv-voortzetting-15-30",
-   "m": "Geen ministerie gekoppeld",
-   "o": [
-    "werk"
-   ]
-  },
-  {
-   "titel": "Begroting Volkshuisvesting en Ruimtelijke Ordening 2027",
-   "datum": "2026-12-03",
-   "soort": "Plenair debat",
-   "duur": "01:26:39",
-   "categorie": "overig",
-   "start": "2026-12-03T14:17:48+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-volkshuisvesting-en-ruimtelijke-ordening-2027-voortzettting-13-55",
-   "m": "Geen ministerie gekoppeld",
-   "o": [
-    "wonen"
-   ]
-  },
-  {
-   "titel": "Spoor",
-   "datum": "2026-12-03",
-   "soort": "Commissiedebat",
-   "duur": "03:41:32",
-   "categorie": "infrastructuur-waterstaat",
-   "start": "2026-12-03T13:00:56+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/infrastructuur-waterstaat/suze-groenewegzaal/spoor-13-00",
-   "m": "Infrastructuur en Waterstaat",
-   "o": [
-    "verkeer"
-   ]
-  },
-  {
-   "titel": "Begroting Volkshuisvesting en Ruimtelijke Ordening 2027",
-   "datum": "2026-12-03",
-   "soort": "Plenair debat",
-   "duur": "03:59:28",
-   "categorie": "overig",
-   "start": "2026-12-03T10:15:50+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/overig/plenaire-zaal/begroting-volkshuisvesting-en-ruimtelijke-ordening-37020-xxii-voortzettting-10-16",
-   "m": "Geen ministerie gekoppeld",
-   "o": [
-    "wonen"
-   ]
-  },
-  {
-   "titel": "Leveringszekerheid",
-   "datum": "2026-12-03",
-   "soort": "Commissiedebat",
-   "duur": "04:04:19",
-   "categorie": "klimaat",
-   "start": "2026-12-03T10:02:44+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/klimaat/thorbeckezaal/leveringszekerheid-10-00",
-   "m": "Klimaat en Groene Groei",
-   "o": [
-    "klimaat"
-   ]
-  },
-  {
-   "titel": "Eurogroep/Ecofin-Raad d.d. 10 en 11 december 2026",
-   "datum": "2026-12-03",
-   "soort": "Commissiedebat",
-   "duur": "02:32:57",
-   "categorie": "financien",
-   "start": "2026-12-03T10:01:10+0100",
-   "link": "https://debatdirect.tweedekamer.nl/2026-12-03/financien/troelstrazaal/eurogroep-ecofinraad-dd-10-en-vrijdag-11-december-2026-10-00",
-   "m": "Financiën",
-   "o": [
-    "economie-inkomen"
    ]
   }
  ],
