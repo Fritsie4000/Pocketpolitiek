@@ -18,7 +18,7 @@ VAN, TOT = "2023-12-31T23:00:00Z", A.SINDS
 def main():
     oud = json.loads(BESTAND.read_text(encoding="utf-8")) if BESTAND.exists() else {}
     vandaag = datetime.date.today()
-    if oud.get("bijgewerkt") == vandaag.isoformat() and "nu" not in sys.argv:
+    if oud.get("bijgewerkt") == vandaag.isoformat() and any("ek" in w for w in oud["wetten"]) and "nu" not in sys.argv:
         print("Oudere wetten: vandaag al bijgewerkt")
         return
     eerder = {w["k"]: w for w in oud.get("wetten", [])}
