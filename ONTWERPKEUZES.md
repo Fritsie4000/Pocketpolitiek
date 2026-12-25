@@ -65,3 +65,11 @@ wijzigingen staat in Git.
 - **Wetten volgen** kan zonder account; de lijst blijft op het apparaat.
 - **Verversen:** vier kansen per uur, overslaan als het korter dan 50 minuten geleden is. GitHub slaat geplande rondes soms over.
 - **Gebruik door anderen:** teksten en beelden zijn gratis te gebruiken met naamsvermelding.
+
+## 25 december 2026: Lijn
+- De oprichter koos uit drie nieuwe ontwerpen de stijl Lijn: gebroken wit, donkergrijs als nachtmodus, overal dezelfde dunne lijn, geen ronde hoeken en een rood accent.
+- Iconen zijn dunne lijntekeningen met een klein onderdeel in rood. De Hofvijver en de knikkers zijn vervallen.
+- Een stemming ziet eruit als de zaal: 150 stoelen in een halve kring. Kies een partij en haar stoelen lichten op.
+- De zetels in de broekzak blijven het logo, maar alleen bovenin en als app-icoon.
+- Navigatie zoals mensen die van apps als Instagram kennen: elke knop onderin onthoudt je plek, nog eens tikken brengt je naar het begin, een pijl of een veeg naar rechts gaat een stap terug.
+- Home kiest onderwerpen op wat mensen ervan merken, met de reden erbij. AI stelt voor, een mens beslist.

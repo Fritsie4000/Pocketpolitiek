@@ -17,6 +17,8 @@ API = "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/"
 SINDS = "2026-02-22T23:00:00Z"
 BEGIN = "2026-02-23"
 GEEN = "Geen ministerie gekoppeld"
+RAAD = [(r"energieraad", "Klimaat en Groene Groei"), (r"telecomraad", "Economische Zaken en Klimaat"), (r"landbouw- en visserijraad", "Landbouw, Visserij, Voedselzekerheid en Natuur"),
+        (r"ecofin|eurogroep", "Financiën"), (r"jbz-raad", "Justitie en Veiligheid"), (r"transportraad", "Infrastructuur en Waterstaat"), (r"raad voor concurrentievermogen", "Economische Zaken en Klimaat")]
 
 # Begrotingshoofdstuk -> ministerie
 HOOFDSTUK = {"III": "Algemene Zaken", "I": "Algemene Zaken", "IV": "Binnenlandse Zaken en Koninkrijksrelaties", "H": "Binnenlandse Zaken en Koninkrijksrelaties",
@@ -205,10 +207,35 @@ def main():
             if m:
                 for d in z["Kamerstukdossier"]:
                     per_dossier[sleutel(d)][m] += 1
-    act_min = {}
+    act_min, act_alle = {}, {}  # act_alle: alle ministeries die bij het debat aan tafel zaten
+
+    def hoofdmin(a, mins):
+        """Eén ministerie als eerste, met vaste stappen: het begrotingshoofdstuk in de titel, de commissie,
+        de commissie van het debat dat hieraan voorafging, de woorden in de titel, en anders de eerste minister op de lijst."""
+        t = schoon(a["Onderwerp"])
+        h = re.search(r"\(?\d{2} ?\d{3}[- ]\(?([IVXLCABHJKMF]+)\b", t)
+        if h and h.group(1) in HOOFDSTUK and "begroting" in t.lower():
+            return HOOFDSTUK[h.group(1)]
+        if len(mins) == 1:
+            return mins[0]
+        eigen = van_commissie(a["Voortouwnaam"])
+        eerder = van_commissie((voorganger.get(a["Nummer"]) or {}).get("Voortouwnaam"))
+        if not mins:
+            return eigen or eerder
+        for c in (eigen, eerder):
+            if c in mins:
+                return c
+        treffers = sorted((m.start(), o) for o, r in WOORDEN for m in [r.search(t)] if m)
+        for _, o in treffers:
+            for m in mins:
+                if BASIS.get(m) == o:
+                    return m
+        return mins[0]
+
     for a in acts:
-        mins = [m for m in (van_functie(x["Functie"]) for x in a["ActiviteitActor"]) if m]
-        act_min[a["Nummer"]] = mins[0] if len(set(mins)) == 1 else van_commissie(a["Voortouwnaam"]) or (mins[0] if mins else None)
+        mins = list(dict.fromkeys(m for m in (van_functie(x["Functie"]) for x in a["ActiviteitActor"]) if m))
+        act_alle[a["Nummer"]] = mins
+        act_min[a["Nummer"]] = hoofdmin(a, mins)
 
     def ministerie(z):
         d = dossier_van(z)
@@ -266,6 +293,8 @@ def main():
     for z in zaken["Motie"]:
         x, d = basis(z, "Motie")
         x["u"] = uitslag(z["Besluit"])
+        x["_o"] = (re.sub(r"^(Gewijzigde |Nader gewijzigde )?motie van (het lid|de leden) .+? over ", "", x["t"], flags=re.I), schoon(d.get("Titel")))
+        x["_vast"] = d.get("Toevoeging") in HOOFDSTUK and "begroting" in (d.get("Titel") or "").lower()
         if z.get("Kabinetsappreciatie"):
             x["p"] = z["Kabinetsappreciatie"]
         ind = [a for a in z["ZaakActor"] if a["Relatie"] == "Indiener"]
@@ -323,6 +352,32 @@ def main():
                     x["b"] = m[0]
                 telling["alleen naam" if m else "onbekend"] += 1
     print("Moties bij een debat:", dict(telling))
+    # Het ministerie van een motie volgt uit het debat waar zij bij hoort. Dat weten we pas nu:
+    # een gewijzigde motie komt later binnen en staat zelf niet op de agenda van dat debat.
+    # Het dossiernummer is alleen een noodgreep, want onder een nummer als 21501-33 vallen meer ministeries.
+    for x in moties:
+        if x.pop("_vast", None):
+            x["mb"] = "begroting"
+            ook = [q for q in dict.fromkeys([act_min.get(x.get("a")), *act_alle.get(x.get("a"), [])]) if q and q != x["m"]]
+            if ook:
+                x["mo"] = ook
+        elif x.get("a") and act_min.get(x["a"]):
+            m = act_min[x["a"]]
+            if m != x["m"]:
+                x["m"] = m
+                x["o"] = onderwerpen(*x["_o"], m)
+            x["mb"] = "debat"
+            ook = [q for q in act_alle.get(x["a"], []) if q != m]
+            if ook:
+                x["mo"] = ook
+        else:
+            # Geen debat gevonden. Noemt de stemlijst een Europese raad, dan weten we het ministerie alsnog.
+            m = next((q for r, q in RAAD if re.search(r, (x.get("b") or "") + " " + x["t"], re.I)), None)
+            if m:
+                x["m"] = m
+                x["o"] = onderwerpen(*x["_o"], m)
+            x["mb"] = "raad" if m else "dossier" if x["m"] != GEEN else "geen"
+        x.pop("_o", None)
     # Documentnummer erbij, zodat de link meteen bij de brief zelf uitkomt en niet bij een zoekpagina.
     # Nummers van oudere brieven veranderen niet meer: die onthouden we, dan is dit elk uur snel klaar.
     oud = DATA / "brieven.json"
@@ -363,6 +418,9 @@ def main():
         if m == GEEN and nr and per_dossier.get((int(nr.group(1)), None)):
             m = per_dossier[(int(nr.group(1)), None)].most_common(1)[0][0]
         x = {"s": "debat", "n": a["Nummer"], "t": t, "d": (a["Datum"] or "")[:10], "m": m, "o": onderwerpen(re.sub(r"\(CD [^)]*\)", "", t), "", m), "v": a["Soort"]}
+        ook = [q for q in act_alle.get(a["Nummer"], []) if q != m]
+        if ook:
+            x["mo"] = ook
         if nr and "begroting" not in t.lower():
             x["k"] = nr.group(1)
             if waarom.get(x["k"], {}).get("k"):

@@ -43,6 +43,9 @@ jobs:
       - run: python scripts/archief.py
         if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
+      - name: Staat elke motie bij het juiste ministerie? Zo niet, dan blijven de vorige gegevens staan
+        if: steps.nodig.outputs.ja == 'true'
+        run: python scripts/toets_ministerie.py || git checkout -- data/moties.json data/archief.json
       - run: python scripts/oudewetten.py
         if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
