@@ -170,7 +170,7 @@ def dossier_van(z):
 
 def main():
     zaakf = "Verwijderd eq false and Soort eq '{}' and GestartOp ge " + SINDS
-    rest = ("$select=Id,Nummer,Soort,Titel,Citeertitel,Onderwerp,GestartOp,Kabinetsappreciatie&$expand=ZaakActor($select=ActorNaam,ActorFractie,Functie,Relatie),"
+    rest = ("$select=Id,Nummer,Soort,Titel,Citeertitel,Onderwerp,GestartOp,Kabinetsappreciatie,Volgnummer&$expand=ZaakActor($select=ActorNaam,ActorFractie,Functie,Relatie),"
             "Kamerstukdossier($select=Nummer,Toevoeging,Titel),Besluit($select=BesluitSoort),Agendapunt($select=Id,Onderwerp;$expand=Activiteit($select=Nummer,Soort,Datum,Voortouwnaam))")
     zaken, controle = {}, {}
     for soort in ("Wetgeving", "Initiatiefwetgeving", "Begroting", "Verdrag", "Initiatiefnota", "Brief regering", "Motie"):
@@ -231,6 +231,8 @@ def main():
         x = {"n": z["Nummer"], "t": titel, "d": (z["GestartOp"] or "")[:10], "m": m}
         if d.get("Nummer"):
             x["k"] = f"{d['Nummer']}" + (f"-{d['Toevoeging']}" if d.get("Toevoeging") else "")
+            if (z.get("Volgnummer") or 0) > 0:
+                x["v"] = z["Volgnummer"]  # ondernummer, zoals 36200 nr. 45
         kern = re.sub(r"^(Gewijzigde |Nader gewijzigde )?motie van (het lid|de leden) .+? over ", "", titel, flags=re.I) if soort == "Motie" else titel
         dt = schoon(d.get("Titel"))
         x["o"] = onderwerpen(kern if soort != "Wetgeving" else kern + " " + dt, dt, m)
@@ -327,6 +329,16 @@ def main():
     vast = {y["n"]: y["x"] for y in json.loads(oud.read_text(encoding="utf-8"))["stukken"] if y.get("x")} if oud.exists() else {}
     vanaf = SINDS if len(vast) < 500 else (datetime.date.today() - datetime.timedelta(days=21)).isoformat() + "T00:00:00Z"
     docs = {z["Nummer"]: z["Document"] for z in haal("Zaak", f"Verwijderd eq false and Soort eq 'Brief regering' and GestartOp ge {vanaf}", "$select=Id,Nummer&$expand=Document($select=DocumentNummer,Soort;$filter=Verwijderd eq false)")}
+    oudm = DATA / "moties.json"
+    vastm = {y["n"]: y["x"] for y in json.loads(oudm.read_text(encoding="utf-8"))["stukken"] if y.get("x")} if oudm.exists() else {}
+    vanaf = SINDS if len(vastm) < 500 else (datetime.date.today() - datetime.timedelta(days=21)).isoformat() + "T00:00:00Z"
+    for z in haal("Zaak", f"Verwijderd eq false and Soort eq 'Motie' and GestartOp ge {vanaf}", "$select=Id,Nummer&$expand=Document($select=DocumentNummer,Soort;$filter=Verwijderd eq false)"):
+        l = [y["DocumentNummer"] for y in z["Document"] if y["Soort"].startswith("Motie") and y["DocumentNummer"]]
+        if l:
+            vastm[z["Nummer"]] = min(l)
+    for x in moties:
+        if x["n"] in vastm:
+            x["x"] = vastm[x["n"]]
     brieven = []
     for z in zaken["Brief regering"]:
         x = basis(z, "Brief regering")[0]

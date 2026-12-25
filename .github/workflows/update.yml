@@ -43,6 +43,9 @@ jobs:
       - run: python scripts/archief.py
         if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
+      - run: python scripts/oudewetten.py
+        if: steps.nodig.outputs.ja == 'true'
+        continue-on-error: true
       - name: Tekst van nieuwe moties
         if: steps.nodig.outputs.ja == 'true'
         run: |
