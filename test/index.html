@@ -106,7 +106,7 @@ main{flex:1;min-width:0}
 .kaart{display:block;width:100%;text-align:left;margin:8px 16px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);border-left:4px solid;background:var(--bg)}
 .kaart small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
 .kaart span{font-size:14px;line-height:1.35}
-body[data-tab="onderwerpen"] .agendaknop,body[data-tab="resultaten"] .agendaknop,body[data-tab="uitleg"] .agendaknop,body[data-tab="meer"] .agendaknop{display:none!important}
+body:not([data-tab="agenda"]) .agendaknop{display:none!important}
 .tegels{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-top:14px}
 .tegel{border:1px solid var(--line);padding:12px 14px;background:var(--bg);text-align:left;display:flex;flex-direction:column;gap:6px}
 .tegel{border-top:3px solid var(--c);border-radius:10px;transition:box-shadow .2s}
@@ -881,7 +881,7 @@ body:not([data-tab="agenda"]) #agenda{display:none!important}
   <button class="waarom-strook" data-hoe="waarom"><span><b>Hoe gaat het met onze democratie?</b><small>Wat onderzoekers en adviesraden zien, met alle bronnen.</small></span><i aria-hidden="true">&#8250;</i></button>
 </div>
 
-<footer class="voet"><p>© 2026 Pocketpolitiek. Teksten en beelden mag je gratis gebruiken, met de naam Pocketpolitiek erbij.</p><p>Gegevens: <a href="https://opendata.tweedekamer.nl" target="_blank" rel="noopener">open data van de Tweede Kamer</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">Eerste Kamer</a>. Iconen: Phosphor Icons (MIT). Lettertype: Hanken Grotesk (OFL).</p></footer>
+<footer class="voet"><p>© 2026 Pocketpolitiek. Gratis en niet-commercieel.</p><p>Gegevens: <a href="https://opendata.tweedekamer.nl" target="_blank" rel="noopener">open data van de Tweede Kamer</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">Eerste Kamer</a>. Iconen: Phosphor Icons (MIT). Lettertype: Hanken Grotesk (OFL).</p></footer>
 
 <div id="kies" role="dialog" aria-modal="true" aria-labelledby="k-kop" hidden>
   <div class="k-binnen">
