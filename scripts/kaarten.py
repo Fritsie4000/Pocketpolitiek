@@ -211,7 +211,57 @@ body{{background:transparent}}main{{padding:0;max-width:none}}.vak{{margin:0;bor
 """
 
 
+def edities():
+    """Elke week een vast adres met een eigen deelbeeld. De app beslist zelf of er die week is vergaderd."""
+    import datetime
+    from PIL import Image, ImageDraw
+    dag_, nu = datetime.date(2026, 2, 23), datetime.date.today()
+    druk = {}
+    for x in lees("archief.json")["stukken"]:
+        if x["s"] == "debat":
+            d = datetime.date.fromisoformat(x["d"])
+            if d <= nu:
+                m = d - datetime.timedelta(days=d.weekday())
+                druk[m] = druk.get(m, 0) + 1
+    while dag_ <= nu:
+        if druk.get(dag_, 0) >= 3:
+            e = dag_ + datetime.timedelta(days=4)
+            per = f"{dag_.day}{'' if dag_.month == e.month else ' ' + MAAND[dag_.month - 1]} tot en met {e.day} {MAAND[e.month - 1]} {e.year}"
+            u, naam = f"{PAD}editie/{dag_}/", f"editie-{dag_}.jpg"
+            if not (KAART / naam).exists():
+                im = Image.new("RGBA", (1200, 630), (10, 23, 34, 255))
+                d = ImageDraw.Draw(im)
+                for y in range(630):
+                    t = y / 630
+                    d.line((0, y, 1200, y), fill=(round(8 + 14 * t), round(20 + 24 * t), round(33 + 32 * t), 255))
+                for k, kl in (("b", BLAUW), ("o", ORANJE)):
+                    if k not in _bol:
+                        _bol[k] = bol(kl, 13)
+                hoop(im, 91, 960, 300, 13, _bol["b"])
+                hoop(im, 37, 1080, 480, 13, _bol["o"])
+                d.text((64, 50), "Pocketpolitiek", font=letter(34, 600), fill=(247, 249, 251))
+                y = 190
+                for r in ("Dit deed", "Den Haag"):
+                    d.text((60, y), r, font=letter(112, 600), fill=(247, 249, 251))
+                    y += 112
+                d.text((64, y + 34), per, font=letter(34, 500), fill=(255, 201, 138))
+                im.convert("RGB").save(KAART / naam, quality=84, optimize=True, progressive=True)
+            p = APP / "editie" / str(dag_) / "index.html"
+            p.parent.mkdir(parents=True, exist_ok=True)
+            tekst = f"""<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+{ROBOTS}<title>Dit deed Den Haag, {per} | Pocketpolitiek</title><meta name="description" content="Wat de Tweede en Eerste Kamer besloten, in een paar minuten lezen."><link rel="canonical" href="{u}">
+<meta property="og:type" content="article"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="Pocketpolitiek"><meta property="og:url" content="{u}"><meta property="og:title" content="Dit deed Den Haag, {per}"><meta property="og:description" content="Wat de Tweede en Eerste Kamer besloten, in een paar minuten lezen.">
+<meta property="og:image" content="https://pocketpolitiek.nl/kaart/{naam}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<script>location.replace("../../#editie/{dag_}")</script></head><body><p><a href="../../#editie/{dag_}">Lees de editie van {per}</a></p></body></html>
+"""
+            if not p.exists() or p.read_text(encoding="utf-8") != tekst:
+                p.write_text(tekst, encoding="utf-8")
+        dag_ += datetime.timedelta(days=7)
+
+
 def main():
+    edities()
     boek = BASIS / "kaart" / "stand.json"
     oud = json.loads(boek.read_text()) if boek.exists() else {}
     nieuw, n = {}, 0

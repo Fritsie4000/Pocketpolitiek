@@ -1,8 +1,11 @@
 name: Update Kamerdata
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+concurrency:
+  group: kamerdata
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -13,31 +16,50 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # GitHub slaat geplande rondes vaak over. Daarom vier kansen per uur, en overslaan als het net is gebeurd.
+      - name: Is het nodig?
+        id: nodig
+        run: |
+          python - >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, datetime, os
+          t = json.load(open("data/kamer.json")).get("tijd")
+          oud = 999 if not t else (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(t.replace("Z", "+00:00"))).total_seconds() / 60
+          print("ja=" + ("true" if oud > 50 or os.environ["GITHUB_EVENT_NAME"] != "schedule" else "false"))
+          EOF
       - run: python scripts/update_data.py
+        if: steps.nodig.outputs.ja == 'true'
       - run: python scripts/zetels.py
+        if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
       - run: python scripts/werk.py
+        if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
       - run: python scripts/eerstekamer.py
+        if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
       - run: python scripts/debatdirect.py
+        if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
       - run: python scripts/archief.py
+        if: steps.nodig.outputs.ja == 'true'
         continue-on-error: true
       - name: Tekst van nieuwe moties
+        if: steps.nodig.outputs.ja == 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
           python scripts/motietekst.py
           python scripts/zoekindex.py
         continue-on-error: true
       - name: Eigen pagina en deelplaatje per wet
+        if: steps.nodig.outputs.ja == 'true'
         run: |
           pip install -q pillow fonttools brotli
           python scripts/kaarten.py
         continue-on-error: true
       - name: Commit als er iets gewijzigd is
+        if: steps.nodig.outputs.ja == 'true'
         run: |
           git config user.name "kamerdata-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/ kaart/ test/wet/ test/embed/
+          git add data/ kaart/ test/wet/ test/embed/ test/editie/
           git diff --cached --quiet || (git commit -m "Update Kamerdata" && for i in 1 2 3; do git push && break; git pull --rebase -X theirs; done)

@@ -199,6 +199,7 @@ def main():
     out = {
         "bron": "live",
         "bijgewerkt": datetime.date.today().isoformat(),
+        "tijd": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     for sleutel, soort in SETS.items():
         out[sleutel] = [item(z) for z in haal_op(soort)]

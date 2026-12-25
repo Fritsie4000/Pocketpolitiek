@@ -33,16 +33,16 @@
  ],
  "shortcuts": [
   {
-   "name": "Den Haag in 1 minuut",
-   "url": "./#minuut"
+   "name": "Zoeken",
+   "url": "./#zoeken"
   },
   {
    "name": "Agenda",
    "url": "./#agenda"
   },
   {
-   "name": "Het parlement",
-   "url": "./#parlement"
+   "name": "Stem mee",
+   "url": "./#stem-mee"
   }
  ]
 }
