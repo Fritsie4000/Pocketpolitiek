@@ -3,13 +3,14 @@
 <head>
 <!-- © 2026 Pocketpolitiek. Gratis en niet-commercieel. Zie LICENSE en LICENTIES-DERDEN.md -->
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Pocketpolitiek</title>
-<meta name="description" content="Zie wat de Tweede en Eerste Kamer voor het land doen, in gewone taal. Zonder account.">
+<meta name="description" content="Lees in een paar minuten wat de Tweede en Eerste Kamer doen. In gewone taal, met alle bronnen. Voor thuis en voor je werk.">
 <link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="app/kleur-180.png"><meta name="apple-mobile-web-app-title" content="Pocketpolitiek"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta property="og:title" content="Pocketpolitiek: Den Haag in je broekzak">
-<meta property="og:description" content="Zie wat de Tweede en Eerste Kamer voor het land doen, in gewone taal.">
+<meta property="og:description" content="Lees in een paar minuten wat de Tweede en Eerste Kamer doen. In gewone taal, met alle bronnen. Voor thuis en voor je werk.">
 <meta property="og:type" content="website"><meta property="og:locale" content="nl_NL">
 <meta property="og:image" content="https://pocketpolitiek.nl/deel-kleur.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="app/kleur-192.png">
@@ -43,7 +44,7 @@ aside label{display:flex;gap:8px;align-items:center;padding:4px 0;cursor:pointer
 .acties a{color:var(--accent);text-decoration:none}
 .filterknop{display:none}
 .vak{width:12px;height:12px;border-radius:3px;display:inline-block}
-main{flex:1;min-width:0}
+.lijstkant{flex:1;min-width:0}
 .grid{display:grid;grid-template-columns:repeat(7,1fr)}
 .dag{border-right:1px solid var(--line);min-height:70vh;padding-bottom:10px}
 .dag:last-child{border-right:0}
@@ -801,6 +802,11 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
 .afk{all:unset;cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--accent);-webkit-tap-highlight-color:transparent}.afk:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 .afk-u{display:inline;margin-left:6px;padding:2px 8px;border-radius:8px;background:#ffd166;color:#1a1d45;font-size:15px;line-height:1.7;font-weight:500;letter-spacing:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .afk-alle{scroll-margin-top:calc(var(--kop,64px) + 12px)}.woordlijst+.afk-alle{max-width:820px;margin-top:0;border-top:0}#afk-lijst{margin:0;padding:4px 0 20px}#afk-lijst div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}#afk-lijst dt{font-weight:700}#afk-lijst dd{margin:0;color:var(--muted)}
+.vooraf{margin:0 0 14px}.vooraf summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer;list-style:none;color:var(--muted);font-size:15px;font-weight:500}.vooraf summary::-webkit-details-marker{display:none}.vooraf summary::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}.vooraf[open] summary::after{transform:rotate(-135deg)}.vooraf .weg{padding:8px 0 4px}
+.voorwie{margin:40px 0}.voorwie>h2{margin:0 0 16px}.voorwie>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.voorwie>div>div{background:var(--vlak);border-radius:26px;padding:24px}.voorwie h3{margin:0 0 6px;font-size:20px;line-height:1.2;letter-spacing:-.03em}.voorwie p{margin:0;color:var(--zacht);line-height:1.5}@media (max-width:800px){.voorwie>div{grid-template-columns:minmax(0,1fr)}}
+.weg span a{display:flex;align-items:center;width:fit-content;min-height:36px;margin:0;padding:0}
+.hoofd{display:contents}.stil{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.v-feiten dd.v-b{order:1;font-size:14px;line-height:1.4;font-weight:400;letter-spacing:0;margin:8px 0 0}
+.tekstknop i{color:var(--muted)!important;opacity:1!important}
 </style>
 <meta name="theme-color" content="#14162f">
 </head>
@@ -809,7 +815,7 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
 
 <header>
   <button class="terug" id="terug" aria-label="Terug" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button><span id="kop-titel"></span>
-  <button class="logo" data-tab="onderwerpen" aria-label="Pocketpolitiek, naar home"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g style="fill:var(--voor)"><circle cx="4.8" cy="20.0" r="2.7"/><circle cx="6.8" cy="12.4" r="2.7"/><circle cx="12.4" cy="6.8" r="2.7"/><circle cx="20.0" cy="4.8" r="2.7"/><circle cx="12.4" cy="20.0" r="2.7"/><circle cx="16.2" cy="13.4" r="2.7"/></g><g style="fill:var(--tegen)"><circle cx="27.6" cy="6.8" r="2.7"/><circle cx="33.2" cy="12.4" r="2.7"/><circle cx="35.2" cy="20.0" r="2.7"/><circle cx="23.8" cy="13.4" r="2.7"/><circle cx="27.6" cy="20.0" r="2.7"/></g><path d="M4.6 24.6H35.4Q36.6 24.6 36.6 25.8V33.2Q36.6 34.7 35.2 35.1L21 39.3Q20 39.6 19 39.3L4.8 35.1Q3.4 34.7 3.4 33.2V25.8Q3.4 24.6 4.6 24.6Z" fill="currentColor"/></svg><span>Pocketpolitiek</span></button>
+  <button class="logo" data-tab="onderwerpen"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g style="fill:var(--voor)"><circle cx="4.8" cy="20.0" r="2.7"/><circle cx="6.8" cy="12.4" r="2.7"/><circle cx="12.4" cy="6.8" r="2.7"/><circle cx="20.0" cy="4.8" r="2.7"/><circle cx="12.4" cy="20.0" r="2.7"/><circle cx="16.2" cy="13.4" r="2.7"/></g><g style="fill:var(--tegen)"><circle cx="27.6" cy="6.8" r="2.7"/><circle cx="33.2" cy="12.4" r="2.7"/><circle cx="35.2" cy="20.0" r="2.7"/><circle cx="23.8" cy="13.4" r="2.7"/><circle cx="27.6" cy="20.0" r="2.7"/></g><path d="M4.6 24.6H35.4Q36.6 24.6 36.6 25.8V33.2Q36.6 34.7 35.2 35.1L21 39.3Q20 39.6 19 39.3L4.8 35.1Q3.4 34.7 3.4 33.2V25.8Q3.4 24.6 4.6 24.6Z" fill="currentColor"/></svg><span>Pocketpolitiek</span></button>
   <nav class="tabs">
     <button class="on" data-tab="onderwerpen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-6v-6h-4v6H4z"/></svg>Home</button>
     <button data-tab="agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Agenda</button>
@@ -831,8 +837,8 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
   </div>
   </div>
 </header>
-
-<div class="wrap" id="agenda">
+<div role="main" class="hoofd">
+<div class="wrap" id="agenda"><h1 class="stil">Agenda</h1>
   <aside id="filters">
     <h4>Soort</h4>
     <div id="soorten">
@@ -844,12 +850,12 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
     <h4>Ministeries <span class="acties"><a href="#" id="alles-aan">alles</a> · <a href="#" id="alles-uit">geen</a></span></h4>
     <div id="ministeries"></div>
   </aside>
-  <main>
+  <div class="lijstkant">
     <div class="grid" id="grid"></div>
     <div class="maand" id="maand" style="display:none"></div>
     <div id="strip"></div>
     <div id="lijst"></div>
-  </main>
+  </div>
 </div>
 
 <div id="resultaten" class="paneel" style="display:none">
@@ -906,7 +912,7 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
     <header class="v-kop"><h2>Hoe gaat het met onze democratie?</h2>
     <p>Nederlanders geven om de democratie. Toch hebben weinig mensen vertrouwen in de Tweede Kamer, en denkt bijna de helft geen invloed te hebben. Dit schrijven onderzoekers en adviesraden daarover.</p></header>
     <section class="v-deel"><h2>De basis is sterk</h2>
-      <dl class="v-feiten"><div><dt>stemde bij de Tweede Kamerverkiezingen van 2025</dt><dd>78%</dd><small><a href="https://verkiezingsuitslagen.nl/verkiezingen?s=Tweede+Kamer" target="_blank" rel="noopener">Kiesraad</a></small></div><div><dt>is zeer of tamelijk geïnteresseerd in politiek</dt><dd>63%</dd><small><a href="https://www.dpes.nl/wp-content/uploads/2026/06/Veelstemmig.-Publieksrapport-NKO2025.pdf" target="_blank" rel="noopener">Nationaal Kiezersonderzoek 2025, p. 35</a></small></div><div><dt>gaf de democratie in de zomer van 2025 een 6 of hoger</dt><dd>65%</dd><small><a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/03/03/burgerperspectieven-bericht-1-2026-de-stemming/burgerperspectieven-2026-bericht-1-de-stemming.pdf" target="_blank" rel="noopener">SCP, maart 2026</a></small></div></dl>
+      <dl class="v-feiten"><div><dt>stemde bij de Tweede Kamerverkiezingen van 2025</dt><dd>78%</dd><dd class="v-b"><a href="https://verkiezingsuitslagen.nl/verkiezingen?s=Tweede+Kamer" target="_blank" rel="noopener">Kiesraad</a></dd></div><div><dt>is zeer of tamelijk geïnteresseerd in politiek</dt><dd>63%</dd><dd class="v-b"><a href="https://www.dpes.nl/wp-content/uploads/2026/06/Veelstemmig.-Publieksrapport-NKO2025.pdf" target="_blank" rel="noopener">Nationaal Kiezersonderzoek 2025, p. 35</a></dd></div><div><dt>gaf de democratie in de zomer van 2025 een 6 of hoger</dt><dd>65%</dd><dd class="v-b"><a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/03/03/burgerperspectieven-bericht-1-2026-de-stemming/burgerperspectieven-2026-bericht-1-de-stemming.pdf" target="_blank" rel="noopener">SCP, maart 2026</a></dd></div></dl>
       <p>Vrije verkiezingen, gelijke behandeling door de rechter en vrijheid van meningsuiting krijgen brede steun, wat mensen ook stemmen (<a href="https://www.scp.nl/publicaties-scp/2024/01/burgers-over-democratie-en-rechtsstaat" target="_blank" rel="noopener">SCP, 2024</a>). Dat is bijzonder: maar 7% van de wereldbevolking leeft in een liberale democratie, een land met vrije verkiezingen én sterke bescherming van rechten (<a href="https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf" target="_blank" rel="noopener">V-Dem, 2026</a>).</p>
       <p>De tevredenheid met de democratie daalde wel: van 71% in het voorjaar van 2025 naar 65% in de zomer (<a href="https://www.scp.nl/site/binaries/site-content/collections/documents/2026/03/03/burgerperspectieven-bericht-1-2026-de-stemming/burgerperspectieven-2026-bericht-1-de-stemming.pdf" target="_blank" rel="noopener">SCP, maart 2026</a>).</p></section>
     <section class="v-deel v-twee"><div><h2>Het vertrouwen in de Tweede Kamer is laag</h2>
@@ -944,9 +950,12 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
 <div id="uitleg" class="paneel" style="display:none">
   <div class="over" id="over"><div><h1>Den Haag in je broekzak</h1>
   <p>Je huur, je zorg, de school om de hoek: Den Haag beslist erover mee. Maar wie heeft er na een volle dag nog tijd om dat allemaal te volgen?</p>
-  <p>Daarom maken wij het klein genoeg voor je broekzak. In drie minuten in de trein lees je wat er in de Kamer is gebeurd. Je hoeft niet in te loggen en niet mee te stemmen. Geen politicus of journalist die er een draai aan geeft. Gewoon klip-en-klare politiek.</p>
+  <p>Daarom maken wij het klein genoeg voor je broekzak. In drie minuten in de trein lees je wat er in de Tweede en Eerste Kamer is gebeurd. Je hoeft niet in te loggen en niet mee te stemmen. Geen politicus of journalist die er een draai aan geeft. Gewoon klip-en-klare politiek.</p>
   <p>We werken met de openbare gegevens van het parlement. AI helpt om die in gewone taal uit te leggen. Pocketpolitiek is niet-commercieel en geen website van de overheid.</p>
   </div><div class="muur" id="u-muur"></div></div>
+  <section class="voorwie"><h2>Voor thuis en voor je werk</h2><div>
+    <div><h3>Je wilt weten wat er speelt</h3><p>Elke week de belangrijkste besluiten, in gewone taal. En wat jij ervan merkt.</p></div>
+    <div><h3>Je werkt met beleid of wetten</h3><p>Ben je bijvoorbeeld ambtenaar, beleidsmaker, advocaat, lobbyist, journalist of student? Zoek op onderwerp, ministerie of Kamernummer. Lees moties woord voor woord en ga met één tik naar het officiële stuk.</p></div></div></section>
   <section id="waaromwij" class="v-wij"><h2>Dit vind je hier</h2>
     <ul class="v-lijst"><li><b>Heldere uitleg</b><span>In gewone taal lees je wat een wet doet en waarom die er komt.</span></li><li><b>In jouw tempo</b><span>Kies je onderwerpen en zie in een paar minuten wat daar speelt.</span></li><li><b>Besluiten die blijven</b><span>We laten zien wat het land echt verandert, ook op de lange termijn.</span></li><li><b>Het werk van beide Kamers</b><span>Volg een wet van plan tot stemming, en zie welke partijen voor en tegen waren.</span></li><li><b>Altijd na te lezen</b><span>Elk stuk linkt naar de officiële bron. Waar AI schrijft, staat dat erbij.</span></li></ul>
     <div class="v-eerlijk"><h3>Jij vormt je eigen mening</h3><p>Weten hoe een besluit tot stand komt, is een goed begin. De Raad voor het Openbaar Bestuur vindt heldere uitleg ook belangrijk, maar ziet dat vertrouwen in de politiek van meer afhangt (<a href="https://www.raadopenbaarbestuur.nl/site/binaries/site-content/collections/documents/2025/9/11/naar-een-sterkere-democratie/rob-signalement-naar-een-sterkere-democratie.pdf" target="_blank" rel="noopener">Raad voor het Openbaar Bestuur, p. 32</a>). Daarom geven wij de feiten en de bronnen, en laten we het oordeel aan jou.</p></div></section>
@@ -955,7 +964,8 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
   <button class="waarom-strook" data-hoe="waarom"><span><b>Hoe gaat het met onze democratie?</b><small>Wat onderzoekers en adviesraden zien, met alle bronnen.</small></span><i aria-hidden="true">&#8250;</i></button>
 </div>
 
-<footer class="voet"><p>© 2026 Pocketpolitiek. Gratis en niet-commercieel.</p><p>Gegevens: <a href="https://opendata.tweedekamer.nl" target="_blank" rel="noopener">open data van de Tweede Kamer</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">Eerste Kamer</a>. Iconen: Phosphor Icons (MIT). Lettertype: Hanken Grotesk (OFL).</p></footer>
+</div>
+<footer class="voet"><p>© 2026 Pocketpolitiek. Gratis en niet-commercieel.</p><p>Gegevens: <a href="https://opendata.tweedekamer.nl" target="_blank" rel="noopener">open data van de Tweede Kamer</a> en <a href="https://www.eerstekamer.nl" target="_blank" rel="noopener">Eerste Kamer</a>. Iconen: Phosphor Icons (MIT). Lettertype: Onest (OFL).</p></footer>
 
 <div id="kies" role="dialog" aria-modal="true" aria-labelledby="k-kop" hidden>
   <div class="k-binnen">
@@ -1251,7 +1261,7 @@ function stuk(i){ const sub=[i.type==='motie'?onder(i):datumNl(i.key), oZoek&&i.
   return `<button class="stuk" ${doel(i)}><span><b>${oZoek?merk(nette(i)):esc(nette(i))}</b><small>${esc(sub)}</small></span>${uit(i)}</button>`; }
 function lijstHtml(id){ const L=LIJST[id], l=L.filter?L.l.filter(i=>i.uitslag===L.filter):L.l, deelL=l.slice(0,L.n), f=L.vorm==='plaat', teken1=f?plaat:L.vorm==='wet'?wetrij:stuk;
   const knoppen=L.keuze?`<div class="k-chips keuze">${[['','Alle'],['aangenomen','Aangenomen'],['verworpen','Verworpen']].map(([k,t])=>`<button class="knop${L.filter===k?' on':''}" aria-pressed="${L.filter===k}" data-lfilter="${id}" data-w="${k}">${t} <i>${k?L.l.filter(i=>i.uitslag===k).length:L.l.length}</i></button>`).join('')}</div>`:'';
-  return knoppen+`<div class="${f?'raster':'stukken'}">${deelL.map(teken1).join('')}</div>`+(l.length>L.basis?`<div class="meerbalk">${l.length>L.n?`<button class="tekstknop" data-meer="${id}">Toon meer <i>nog ${l.length-L.n}</i></button>`:''}${L.n>L.basis?`<button class="tekstknop" data-minder="${id}">Toon minder</button>`:''}</div>`:''); }
+  return knoppen+`<div class="${f?'raster':'stukken'}">${deelL.map(teken1).join('')}</div>`+(l.length>L.basis?`<div class="meerbalk">${l.length>L.n?`<button class="tekstknop" data-meer="${id}">Toon meer <i style="opacity:1">nog ${l.length-L.n}</i></button>`:''}${L.n>L.basis?`<button class="tekstknop" data-minder="${id}">Toon minder</button>`:''}</div>`:''); }
 function lijst(id,l,vorm,keuze){ const basis=vorm==='plaat'?(mobiel.matches?6:10):8; LIJST[id]={l,vorm,basis,n:basis,filter:'',keuze}; return `<div class="lijst" data-lijst="${id}">${lijstHtml(id)}</div>`; }
 const vouw=(t,n,open,html)=>n?`<details class="vouw"${open?' open':''}><summary>${t} <i>${n}</i></summary>${html}</details>`:'';
 function overzicht(past,terug){ // zelfde opbouw voor elk onderwerp en elk ministerie
@@ -1412,21 +1422,37 @@ function bouwAangenomen(){
   aangenomen=((werk&&werk.wetten)||[]).map((w,n)=>{ const p=PLAT[w.dossier]||uitlegVan(w.dossier)||{}, kort=w.titel.match(/\(([^()]*[Ww]et[^()]*)\)\s*$/);
     return {type:'wet',key:w.aangenomen,titel:p.t||(kort?kort[1]:w.titel),uitleg:p.u||'',officieel:w.titel,topics:p.k,icoon:p.i,k:String(w.dossier),soort:'wet',initiatief:w.initiatief,min:(stemmen[w.dossier]||{}).m||'',nummer:w.nummer,link:w.dossier?`https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A${w.dossier}`:`https://www.tweedekamer.nl/zoeken?qry=${w.nummer}`,status:'',label:'Wetsvoorstel',w,aan:n}; });
 }
+// ---- Wat gebeurde er voordat de Tweede Kamer de wet kreeg? Alleen wat in de officiële stukken staat (data/voortraject.json).
+let voortraject={};
+const RAAD={geen:'Geen opmerkingen.',opmerkingen:'Er waren opmerkingen. Het advies: houd daar rekening mee.',bezwaren:'Er waren bezwaren. Het advies: dien het voorstel zo niet in, pas het eerst aan.',ernstig:'Er waren ernstige bezwaren. Het advies: dien het voorstel niet in.'};
+const tkStuk=n=>`https://www.tweedekamer.nl/kamerstukken/detail?id=${n}&did=${n}`;
+const raadStap=v=>[1,'Raad van State geeft advies',`${datumNl(v.r)}. ${RAAD[v.o]||''} <a href="${tkStuk(v.d)}" target="_blank" rel="noopener">Lees het advies</a>`];
+const wegLijst=s=>`<ol class="weg">${s.map(x=>`<li class="${x[0]===1?'klaar':x[0]===2?'nee':''}"><b>${x[1]}</b><span>${x[2]}</span></li>`).join('')}</ol>`;
+function vooraf(k,ingediend){ const v=voortraject[k]; if(!v) return ''; const s=[], c=v.c, bron=v.t?` <a href="${tkStuk(v.t)}" target="_blank" rel="noopener">Lees de toelichting</a>`:'';
+  if(c===false) s.push([0,'Geen internetconsultatie','Het plan is niet vooraf online voorgelegd.'+bron]); else if(c) s.push([1,'Internetconsultatie',(Array.isArray(c)?`${datumNl(c[0])} tot en met ${datumNl(c[1])}. `:'')+'Iedereen kon online reageren op het plan.'+bron]);
+  if(v.r&&v.r<=ingediend) s.push(raadStap(v));
+  return s.length?`<details class="vooraf"><summary>Wat ging eraan vooraf?</summary>${wegLijst(s)}</details>`:''; }
+const raadLater=(k,ingediend)=>{ const v=voortraject[k]; return v&&v.r&&v.r>ingediend?[raadStap(v)]:[]; };
+// Wetten waar nog niet over is gestemd, en wetten van voor het kabinet-Jetten.
+function wegVan(i){ if(i.type!=='wet'||i.soort!=='wet') return ''; if(i.w) return weg(i.w); const b=(voortraject[i.k]||{}).i||i.begon||i.key, e=i.ek, st=i.st, s=[[1,'Ingediend bij de Tweede Kamer',datumNl(b)],...raadLater(i.k,b)];
+  if(!st) s.push([0,'Nu bij de Tweede Kamer','Er is nog niet over gestemd.']); else s.push(st.u==='verworpen'?[2,'Tweede Kamer stemt tegen',datumNl(i.key)+'. Het voorstel gaat niet door.']:[1,st.z?'Tweede Kamer neemt aan zonder stemming':'Tweede Kamer stemt voor',datumNl(i.key)]);
+  if(st&&st.u!=='verworpen'&&e&&e.datum) s.push(e.status==='aangenomen'?[1,'Eerste Kamer stemt voor',datumNl(e.datum)]:e.status==='verworpen'?[2,'Eerste Kamer stemt tegen',datumNl(e.datum)+'. Het voorstel gaat niet door.']:[0,'Nu bij de Eerste Kamer','Nog geen besluit bekend']);
+  return vooraf(i.k,b)+wegLijst(s); }
 function weg(w){
   const e=(ek&&ek.wetten[w.dossier])||{}, ja=e.status==='aangenomen', nee=e.status==='verworpen';
   const link=e.link?`<a class="ek-knop" href="${e.link}" target="_blank" rel="noopener">Bekijk bij de Eerste Kamer</a>`:'';
-  const s=[[1,'Ingediend bij de Tweede Kamer',datumNl(w.ingediend)],
+  const s=[[1,'Ingediend bij de Tweede Kamer',datumNl(w.ingediend)],...raadLater(w.dossier,w.ingediend),
     [1,'Tweede Kamer past aan',w.wijzigingen_voorgesteld?`${w.wijzigingen_voorgesteld} ${w.wijzigingen_voorgesteld===1?'wijziging':'wijzigingen'} voorgesteld, ${w.wijzigingen_aangenomen} aangenomen`:'Geen wijzigingen voorgesteld'],
     [1,(stemmen[w.dossier]||{}).z?'Tweede Kamer neemt aan zonder stemming':'Tweede Kamer stemt voor',datumNl(w.aangenomen)],
     ja?[1,'Eerste Kamer stemt voor',datumNl(e.datum)]:nee?[2,'Eerste Kamer stemt tegen',datumNl(e.datum)+'. Het voorstel gaat niet door.']:[0,'Nu bij de Eerste Kamer',e.volgende||'Nog geen datum bekend'],
     ...(nee?[]:[[0,'De wet gaat in',ja?(e.ingang||'De regering bepaalt de datum'):'Pas als ook de Eerste Kamer akkoord is']])];
-  return `<ol class="weg">${s.map(x=>`<li class="${x[0]===1?'klaar':x[0]===2?'nee':''}"><b>${x[1]}</b><span>${x[2]}</span></li>`).join('')}</ol>${link}`;
+  return vooraf(w.dossier,w.ingediend)+wegLijst(s)+link;
 }
 function rij(titel,inhoud){
   return inhoud?`<section class="rij"><div class="rij-kop"><h2>${titel}</h2><button class="schuif klap" data-alles aria-expanded="false" aria-label="${titel}: toon alles" title="Toon alles"></button><button class="schuif" data-schuif="-1" aria-label="Terug in ${titel}">&#8249;</button><button class="schuif" data-schuif="1" aria-label="Verder in ${titel}">&#8250;</button></div><div class="baan">${inhoud}</div></section>`:'';
 }
 const KORTNAAM={overig:'Van Kamerleden',natuur:'Natuur',veiligheid:'Veiligheid',verkeer:'Verkeer',klimaat:'Klimaat',samenleven:'Samenleving',landbouw:'Landbouw','politiek-bestuur':'Bestuur','migratie-integratie':'Migratie','economie-inkomen':'Economie','digitalisering-ai':'Digitaal, AI'};
-function muur(max=99){return MUUR.slice(0,max).map((t,i)=>{const o=onderwerpen.onderwerpen.find(x=>x.id===t);return o?`<button aria-label="${esc(o.naam)}" data-topic="${t}"><span class="hoes">${hoes(t,t)}<em>${esc(KORTNAAM[t]||(t==='overig'?'Van Kamerleden':o.naam))}</em></span></button>`:'';}).join('');}
+function muur(max=99){return MUUR.slice(0,max).map((t,i)=>{const o=onderwerpen.onderwerpen.find(x=>x.id===t);return o?`<button aria-label="${esc(KORTNAAM[t]||(t==='overig'?'Van Kamerleden':o.naam))}" data-topic="${t}"><span class="hoes">${hoes(t,t)}<em>${esc(KORTNAAM[t]||(t==='overig'?'Van Kamerleden':o.naam))}</em></span></button>`:'';}).join('');}
 // Interesses: alleen op dit apparaat bewaard, nooit verstuurd.
 let interesses=null;
 try{ interesses=JSON.parse(localStorage.getItem('pp-interesses')); if(!Array.isArray(interesses)) interesses=null; }catch(e){}
@@ -1555,7 +1581,7 @@ function tekenHome(inhoud){
   inhoud.innerHTML=`<div class="hm">
   <div class="hm-kop"><p>${E.laatste?'De week van':'Eerdere editie, de week van'}</p><h1>${E.laatste?'':'Eerdere editie: '}${E.per}</h1></div>
   ${vn.map(i=>`<button class="hm-volg" ${doel(i)} data-gezien="${wetNr(i)}"><small>Een wet die jij volgt: ${volgStand(i)}</small><b>${esc(nette(i))}</b></button>`).join('')}
-  <button class="hm-tel" data-lees="1" aria-label="De week in het kort: ${weekZin(E)}"><span class="hm-cel"><b>${E.deb.length}</b>${E.deb.length===1?'debat':'debatten'}</span><span class="hm-cel"><b>${E.wet.length}</b>${E.wet.length===1?'wet':'wetten'} aangenomen</span><span class="hm-cel"><b>${E.ja}</b>${E.ja===1?'motie':'moties'} aangenomen</span><span class="hm-kort">De week in het kort<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></button>
+  <button class="hm-tel" data-lees="1" ><span class="hm-cel"><b>${E.deb.length}</b>${E.deb.length===1?'debat':'debatten'}</span><span class="hm-cel"><b>${E.wet.length}</b>${E.wet.length===1?'wet':'wetten'} aangenomen</span><span class="hm-cel"><b>${E.ja}</b>${E.ja===1?'motie':'moties'} aangenomen</span><span class="hm-kort">De week in het kort<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></button>
   ${[E.T[0]].map(i=>{ const z=i.type==='wet'&&E.stand(i); return `<button class="hm-held" data-lees="2"><span class="hoes kobalt">${hoesVan(i)}</span>${z?`<span class="hm-balk"><i style="flex:${z[0]}"></i><i style="flex:${z[1]}"></i></span><span class="hm-stand"><span>${z[0]} voor</span><span>${z[1]} tegen</span></span>`:`<small>${regelBoven(i)}</small>`}<b>${esc(nette(i))}</b><em>${esc(regelVan(i))}</em></button>`; }).join('')}
   <ol class="hm-lijst">${E.T.slice(1).map((i,n)=>`<li><button data-lees="${n+3}"><span class="hoes">${hoesVan(i)}</span><span><small>${regelBoven(i)}</small><b>${esc(nette(i))}</b><em>${esc(regelVan(i))}</em></span></button></li>`).join('')}</ol>
   ${ook.length?`<details class="hm-rest hm-ook"><summary>Wat gebeurde er nog meer?</summary><ul class="wk">${ook.map(i=>`<li><button ${doel(i)}>${esc(nette(i))}</button><p>${i.type==='debat'?'Debat. ':ekVan(i)&&ekVan(i).status==='aangenomen'&&E.eerste.includes(i)?'Ook de Eerste Kamer is akkoord. ':'De Tweede Kamer is akkoord. '}${esc(regelVan(i))}</p></li>`).join('')}</ul></details>`:''}
@@ -1576,7 +1602,7 @@ function weekBlad(E){ const kort=(i,t)=>`<li><button ${doel(i)}>${esc(nette(i))}
   ${b.length?`<h3>Bijzonder</h3><ul class="wk">${b.join('')}</ul>`:''}`; }
 const redenHtml=i=>ED&&ED.reden.get(i)?`<div class="reden"><b>Waarom staat dit hier?</b><p>${esc(ED.reden.get(i))}</p></div>`:'';
 function wetBlad(i){ const w=i.w, b=burgerHtml(i), d=!w&&debatVan(i);
-  return `<span class="hoes b-beeld${i===ED.T[0]?' kobalt':''}">${beeldVan(i)}</span><p class="b-naam">${soortNaam(i)}</p><h2>${heel(nette(i))}</h2><p class="b-klein">${standHtml(i)}</p>${redenHtml(i)}${b||`<p>${esc(i.uitleg||i.officieel)}</p>`}<div class="d-waarom">${waaromHtml(i)}</div>${kantenHtml(i)}${w?stemHtml(i):''}${w?`<h4>De weg van deze wet</h4>${weg(w)}`:''}${verbandHtml(i)}<div class="volgvak">${volgHtml(i)}</div><p class="bl-link"><a class="tekstlink" href="${i.link}" target="_blank" rel="noopener">Lees het officiële dossier bij de Tweede Kamer</a></p>`; }
+  return `<span class="hoes b-beeld${i===ED.T[0]?' kobalt':''}">${beeldVan(i)}</span><p class="b-naam">${soortNaam(i)}</p><h2>${heel(nette(i))}</h2><p class="b-klein">${standHtml(i)}</p>${redenHtml(i)}${b||`<p>${esc(i.uitleg||i.officieel)}</p>`}<div class="d-waarom">${waaromHtml(i)}</div>${kantenHtml(i)}${w?stemHtml(i):''}${i.type==='wet'&&i.soort==='wet'?`<h4>De weg van deze wet</h4>${wegVan(i)}`:''}${verbandHtml(i)}<div class="volgvak">${volgHtml(i)}</div><p class="bl-link"><a class="tekstlink" href="${i.link}" target="_blank" rel="noopener">Lees het officiële dossier bij de Tweede Kamer</a></p>`; }
 function debatBlad(i,n){ const m=items.filter(x=>x.type==='motie'&&x.debat===i.nummer).sort((a,b)=>(a.uitslag==='aangenomen'?0:1)-(b.uitslag==='aangenomen'?0:1)), ja=m.filter(x=>x.uitslag==='aangenomen'), v=videoVan(i), w=wetBij(i.k), a=w&&argumenten[w.k], bg=BEGRIP[begripVan(i)], uw=w&&uitlegVan(wetNr(w));
   return `<span class="hoes b-beeld${i===ED.T[0]?' kobalt':''}">${beeldVan(i)}</span><p class="b-naam">Debat</p><h2>${heel(nette(i))}</h2><p class="b-klein">${hoofd(dag(i.key).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'}))}. ${esc(i.label)}${i.min&&i.min!==GEENMIN?`, over het werk van ${esc(opsom(minsVan(i)))}`:''}.</p>${redenHtml(i)}
   ${debatTekst[i.nummer]?`<h4>Wat kwam eruit?</h4><p>${esc(debatTekst[i.nummer].v)}</p><p class="klein">Geschreven met AI op basis van de moties en de uitslagen. Er kan een fout in staan.</p>`:''}${uw&&uw.v?`<h4>Waar ging het over?</h4><p>${esc(uw.v)}</p>`:''}
@@ -1588,7 +1614,7 @@ function feitBlad(E){ const f=feitVan(E.start); return `<div class="ft"><p class
   <div class="ft-slot"><p><b>Je bent bij.</b></p><button class="knop on groot" data-klaar>Terug naar home</button>${E.vorige?`<button class="ft-vorige" data-week="${E.vorige}">Lees ook de week van ${dagMaand(dag(E.vorige))}</button>`:''}</div>`; }
 const GEENMIN='Geen ministerie gekoppeld';
 function tekenLezer(inhoud){ const E=ED, P=[['Weekoverzicht',weekBlad(E)],...E.T.map((i,n)=>[soortNaam(i),i.type==='debat'?debatBlad(i,n):wetBlad(i)]),['Fun fact',feitBlad(E)]], volgt1=n=>P[n+1]?(n+1===P.length-1?'fun fact':nette(E.T[n])):'';
-  inhoud.innerHTML=`<section class="editie" aria-roledescription="editie" aria-label="Den Haag, ${E.per}"><div class="lezer" id="lezer" tabindex="-1">${P.map(([naam,html],n)=>`<div class="blad${n===P.length-1?' feit donker':''}" role="group" aria-label="Pagina ${n+1} van ${P.length}: ${naam}"><div class="blad-in">${n===P.length-1?html:`<article class="diep">${html}</article><button class="b-hierna" data-edstap="1"><span><small>Hierna</small>${esc(volgt1(n))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>`}</div></div>`).join('')}</div>
+  inhoud.innerHTML=`<section class="editie" aria-roledescription="editie" aria-label="Den Haag, ${E.per}"><h1 class="stil">Den Haag, ${E.per}</h1><div class="lezer" id="lezer" tabindex="-1">${P.map(([naam,html],n)=>`<div class="blad${n===P.length-1?' feit donker':''}" role="group" aria-label="Pagina ${n+1} van ${P.length}: ${naam}"><div class="blad-in">${n===P.length-1?html:`<article class="diep">${html}</article><button class="b-hierna" data-edstap="1"><span><small>Hierna</small>${esc(volgt1(n))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>`}</div></div>`).join('')}</div>
   <div class="ed-top"><button data-klaar aria-label="Terug naar home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button><span id="ed-plek"></span><button data-eddeel="1">Deel</button><ol class="ed-stukjes" aria-hidden="true">${P.map(()=>"<li></li>").join("")}</ol></div><div class="ed-balk"><button class="ed-pijl" data-edstap="-1" aria-label="Vorige pagina">&#8249;</button><ol>${P.map(([naam],n)=>`<li><button data-ga="${n+1}" aria-label="Pagina ${n+1}: ${naam}"><i></i><span>${naam}</span></button></li>`).join('')}</ol><button class="ed-deel" data-eddeel="1">Deel</button><button class="ed-pijl verder" data-edstap="1" aria-label="Volgende pagina">&#8250;</button></div></section>`;
   const L=document.getElementById('lezer'); kaartjes(L); L.scrollLeft=(edPag-1)*L.clientWidth; edStand(); lezerLuister(L); }
 // Het feitje staat op een donker vlak; de balken kleuren mee.
@@ -1725,7 +1751,7 @@ function tekenZetels(){
   const F=zFracties(); if(!F.length) return; const aan=F.filter(f=>zKeuze.has(f.kort)), uit=F.filter(f=>!zKeuze.has(f.kort));
   const rijtje=[...aan,...uit].flatMap(f=>f.leden.map(()=>f)), n=aan.reduce((s,f)=>s+f.leden.length,0);
   const sv=document.getElementById('z-svg');
-  if(sv.dataset.kamer!==kamer){ sv.dataset.kamer=kamer; sv.innerHTML='<path d="M200 0V126" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 4"/>'+stoelen(zTotaal()).map(s=>`<circle cx="${s[1].toFixed(1)}" cy="${s[2].toFixed(1)}" r="${kamer==='ek'?8.4:6.3}"/>`).join(''); }
+  if(sv.dataset.welk!==kamer){ sv.dataset.welk=kamer; sv.innerHTML='<path d="M200 0V126" style="stroke:var(--muted)" stroke-width="1" stroke-dasharray="3 4"/>'+stoelen(zTotaal()).map(s=>`<circle cx="${s[1].toFixed(1)}" cy="${s[2].toFixed(1)}" r="${kamer==='ek'?8.4:6.3}"/>`).join(''); }
   sv.querySelectorAll('circle').forEach((c,i)=>{ const f=rijtje[i]; c.style.fill=f?pk(f):'var(--dim)'; c.style.opacity=f&&zKeuze.has(f.kort)?1:.26; });
   document.getElementById('z-tel').textContent=n;
   document.getElementById('z-stand').textContent=!n?'Kies een of meer partijen':n>=zNodig()?'zetels: een meerderheid':`zetels, ${zNodig()-n} te weinig voor een meerderheid`;
@@ -1819,7 +1845,7 @@ function merkAfk(vak){ if(!afkRe) return; const al=new Set([...vak.querySelector
   const w=document.createTreeWalker(vak,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.data.trim()&&!n.parentElement.closest('button,a,summary,svg,.afk-u,[hidden]')?1:2}), l=[]; while(w.nextNode()) l.push(w.currentNode);
   for(const n of l){ const deel=[]; let p=0; for(const m of n.data.matchAll(afkRe)){ const a=m[1]||m[3]||m[4]; if(al.has(a)||tekst.includes(`(${a})`)) continue; al.add(a); const b=document.createElement('button'); b.className='afk'; b.dataset.afk=a; b.setAttribute('aria-expanded','false'); b.textContent=m[0]; deel.push(n.data.slice(p,m.index),b); p=m.index+m[0].length; }
     if(p){ deel.push(n.data.slice(p)); n.replaceWith(...deel); } } }
-{ let wacht=0; const kijk=new MutationObserver(()=>{ if(!wacht) wacht=requestAnimationFrame(()=>{ wacht=0; document.querySelectorAll('#detail .d-in,#lezer .blad').forEach(merkAfk); }); });
+{ let wacht=0; const kijk=new MutationObserver(()=>{ if(!wacht) wacht=requestAnimationFrame(()=>{ wacht=0; document.querySelectorAll('#detail .d-in,#lezer .blad').forEach(merkAfk); document.querySelectorAll('#lezer h4:not([aria-level])').forEach(h=>h.setAttribute('aria-level',3)); }); });
   kijk.observe(document.body,{childList:true,subtree:true}); }
 document.addEventListener('click',e=>{ const b=e.target.closest('.afk'); if(!b) return; e.stopPropagation(); const u=b.nextElementSibling, open=u&&u.classList.contains('afk-u'); if(open) u.remove(); else { const s=document.createElement('span'); s.className='afk-u'; s.setAttribute('role','status'); s.textContent=afkUitleg(b.dataset.afk); b.after(s); } b.setAttribute('aria-expanded',!open); },true);
 
@@ -1867,7 +1893,7 @@ function toon(i,stil){
   { const w=i.type==='wet'&&i.soort==='wet'; el('d-beeld').innerHTML=w?`<span class="hoes">${beeldVan(i)}</span>`:''; el('d-stand').innerHTML=standHtml(i); if(w) el('d-soort').textContent=i.w||i.uitslag==='aangenomen'?'Aangenomen wet':'Wetsvoorstel'; } el('d-volg').innerHTML=volgHtml(i); const v=videoVan(i); el('d-video').innerHTML=v?`<a class="kijk" href="${v.url}" target="_blank" rel="noopener">Bekijk op Debat Direct</a>${v.duur?`<small class="klein">De video duurt ${v.duur}. Je gaat naar de videosite van de Tweede Kamer, in een nieuw tabblad.</small>`:'<small class="klein">Je gaat naar de videosite van de Tweede Kamer, in een nieuw tabblad.</small>'}`:'';
   el('d-tekst').innerHTML=motieHtml(i); if(i.type==='motie'&&!motieTekst) laadMoties().then(()=>{ if(detailNu===i) el('d-tekst').innerHTML=motieHtml(i); });
   el('d-waarom').innerHTML=waaromHtml(i); el('d-kanten').innerHTML=kantenHtml(i); el('d-stem').innerHTML=i.soort==='wet'&&(i.w||i.st)?stemHtml(i):'';
-  el('d-weg').innerHTML=i.w?`<h4 style="margin-bottom:16px">De weg van deze wet</h4>${weg(i.w)}`:''; el('d-verband').innerHTML=verbandHtml(i);
+  { const g=wegVan(i); el('d-weg').innerHTML=g?`<h4 style="margin-bottom:16px">De weg van deze wet</h4>${g}`:''; } el('d-verband').innerHTML=verbandHtml(i);
   const m=i.type==='debat'?items.filter(x=>x.type==='motie'&&x.debat===i.nummer).sort((a,b)=>(a.uitslag==='aangenomen'?0:1)-(b.uitslag==='aangenomen'?0:1)):[];
   el('d-moties').innerHTML=m.length?`<h4>${m.length===1?'1 motie':m.length+' moties'} bij dit debat</h4>${lijst('dm',m,'',m.length>8)}`:'';
   el('d-bron').innerHTML=bronHtml(i); el('d-wat').innerHTML=wat(begripVan(i))+(i.type==='wet'&&i.soort==='wet'?`<button class="tekstknop" data-hoe="hoe">Hoe wordt een plan een wet?</button>`:'');
@@ -1970,7 +1996,7 @@ function naarTab(n){ const nu=groep();
   if(!p){ ga(n==='onderwerpen'?{tab:n,week:null}:n==='zoeken'?{tab:'onderwerpen',oWeergave:'zoeken'}:{tab:n}); return; }
   if(!detailNu) onthoud(); dicht(); sluitFilter(); dagKeuze=null; ({tab,oKeuze,mKeuze,oWeergave}=p); zF={...p.zF}; oZoek=p.zoek; document.getElementById('o-zoek').value=oZoek; weekStart=p.week; edPag=p.edPag; leesVan=false; stapVooruit(false); teken(); scrollTo(0,p.y); const i=opSid(p.det); if(i) toon(i); }
 let beweeg='vooruit';
-const hoofdvlak=()=>[...document.querySelectorAll('.paneel')].find(x=>x.offsetParent)||document.querySelector('main');
+const hoofdvlak=()=>[...document.querySelectorAll('.paneel')].find(x=>x.offsetParent)||document.querySelector('.lijstkant');
 function schuif(){ const m=hoofdvlak(), k=beweeg; beweeg='vooruit'; if(!k||!mobiel.matches||!m.animate||matchMedia('(prefers-reduced-motion:reduce)').matches) return; m.animate([{transform:`translateX(${k==='terug'?-28:44}px)`,opacity:.4},{transform:'none',opacity:1}],{duration:220,easing:'cubic-bezier(.2,.8,.2,1)'}); }
 function ga(nieuw){ const hadHome=opHome()&&!edPag; if(!detailNu) onthoud(); leegZoek(); dicht(); sluitFilter(); dagKeuze=null; if('tab' in nieuw) tab=nieuw.tab; oKeuze=nieuw.oKeuze||null; mKeuze=nieuw.mKeuze||null; oWeergave=nieuw.oWeergave||'onderwerpen'; edPag=nieuw.edPag||0; if('week' in nieuw) weekStart=nieuw.week; leesVan=!!edPag&&hadHome; if(edPag) beweeg=''; stapVooruit(false); teken(); scrollTo(0,0); schuif(); }
 function terug(){
@@ -2097,7 +2123,9 @@ document.getElementById('c-mail').innerHTML=CONTACT?`<a class="knop on groot" hr
 const TEST=location.pathname.includes('/test'), DATA=TEST?'../data/':'data/';
 if(TEST) document.querySelector('.logo span').insertAdjacentHTML('beforeend',' <small class="testlabel">test</small>');
 // Altijd even vragen of er nieuwere gegevens zijn, anders mengt de browser oud en nieuw.
-const haalData=x=>fetch(DATA+x,{cache:'no-cache'});
+// Lukt het niet meteen (een tunnel, een haperende server), dan nog twee keer proberen.
+const haalData=async(x,n=0)=>{ try{ const r=await fetch(DATA+x,{cache:'no-cache'}); if(r.ok) return r; throw new Error(x+' '+r.status); }catch(e){ if(n>1) throw e; await new Promise(k=>setTimeout(k,500*(n+1))); return haalData(x,n+1); } };
+const KAALTJES={brieven:{stukken:[]},waarom:{wetten:{}},argumenten:{wetten:{}}}; // zonder deze drie werkt de rest gewoon door
 Promise.all([
   haalData('kamer.json').then(r=>r.json()),
   haalData('onderwerpen.json').then(r=>r.json()).catch(()=>null),
@@ -2106,7 +2134,7 @@ Promise.all([
   haalData('werk.json').then(r=>r.json()).catch(()=>null),
   haalData('eerstekamer.json').then(r=>r.json()).catch(()=>null),
   haalData('profielen.json').then(r=>r.json()).catch(()=>null),
-  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>haalData(n+'.json').then(r=>r.json())), haalData('oudewetten.json').then(r=>r.json()).catch(()=>null), haalData('afkortingen.json').then(r=>r.json()).then(zetAfk).catch(()=>null), haalData('keuze.json').then(r=>r.json()).then(d=>{ keuze=d.weken||{}; }).catch(()=>null), haalData('debatten.json').then(r=>r.json()).then(d=>{ debatTekst=d.debatten||{}; }).catch(()=>null)
+  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>haalData(n+'.json').then(r=>r.json()).catch(e=>{ if(KAALTJES[n]) return KAALTJES[n]; throw e; })), haalData('oudewetten.json').then(r=>r.json()).catch(()=>null), haalData('voortraject.json').then(r=>r.json()).then(d=>{ voortraject=d.wetten||{}; }).catch(()=>null), haalData('afkortingen.json').then(r=>r.json()).then(zetAfk).catch(()=>null), haalData('keuze.json').then(r=>r.json()).then(d=>{ keuze=d.weken||{}; }).catch(()=>null), haalData('debatten.json').then(r=>r.json()).then(d=>{ debatTekst=d.debatten||{}; }).catch(()=>null)
 ]).then(([d,o,tk,zz,wk,ee,pr,ar,mo,br,wa,st,arg,ow])=>{
   oudBron=ow; if(ow) ow.wetten.forEach(w=>{ if(w.tt) oudTitel[w.k]=w; });
   archief=ar; moties=mo.stukken; brieven=br.stukken; waarom=wa.wetten; stemmen=st.wetten; argumenten=arg.wetten;
@@ -2114,6 +2142,8 @@ Promise.all([
   zetels=zz; werk=wk; ek=ee;
   data=d; onderwerpen=o; 
   bouwItems();
+  // de registratie loopt soms weken achter, daarom de datum op het stuk zelf
+  for(const w of (werk&&werk.wetten)||[]){ const v=voortraject[w.dossier]; if(v&&v.i&&v.i<=w.aangenomen) w.ingediend=v.i; } if(ow) for(const w of ow.wetten){ const v=voortraject[w.k]; if(v&&v.i&&!(w.s&&v.i>w.s.d)) w.d=v.i; }
   bouwAangenomen();
   bouwOud();
   bouwTerug(tk);

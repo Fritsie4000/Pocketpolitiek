@@ -1,7 +1,7 @@
 {
  "name": "Pocketpolitiek",
  "short_name": "Pocketpolitiek",
- "description": "Lees elke week in een paar minuten wat de Tweede en Eerste Kamer doen. In gewone taal.",
+ "description": "Lees elke week in een paar minuten wat de Tweede en Eerste Kamer doen. In gewone taal, met alle bronnen. Voor thuis en voor je werk.",
  "lang": "nl",
  "id": "./",
  "start_url": "./?bron=app",

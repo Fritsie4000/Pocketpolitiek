@@ -1,6 +1,6 @@
 # Pocketpolitiek
 
-Den Haag in je broekzak: begrijpelijk overzicht van wat de Tweede en Eerste Kamer doen.
+Den Haag in je broekzak: begrijpelijk overzicht van wat de Tweede en Eerste Kamer doen. Voor iedereen die het wil weten, en voor wie het voor het werk moet weten: ambtenaren, beleidsmakers, advocaten, lobbyisten, journalisten en studenten.
 
 - `index.html` is de openbare homepage, `test/index.html` de site in aanbouw.
 - `scripts/` haalt de gegevens op, `.github/workflows/update.yml` draait dat automatisch.

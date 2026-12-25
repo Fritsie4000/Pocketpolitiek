@@ -84,3 +84,9 @@ wijzigingen staat in Git.
 - In onze eigen teksten schrijven we een afkorting voluit, met de afkorting tussen haakjes. In titels gebruiken we alleen bekende afkortingen, zoals mbo.
 - Titels en moties van de Tweede Kamer veranderen we niet. Daar staat een stippellijn onder de afkorting: tik voor de betekenis, tik nog eens om te sluiten.
 - Alle betekenissen staan in data/afkortingen.json en op de pagina Parlement. Weten we de betekenis niet zeker, dan staat de afkorting er niet in.
+
+## 26 december 2026: doelgroep, voortraject en controle
+- Doelgroep: iedereen die wil weten wat er speelt, en mensen die het voor hun werk moeten weten (ambtenaren, beleidsmakers, advocaten, lobbyisten, journalisten, studenten). Eén app voor beide, dezelfde gewone taal. Professionals krijgen diepte: Kamernummer, letterlijke tekst, voortraject en bron.
+- Voortraject: ingeklapt onder "Wat ging eraan vooraf?". Alleen wat letterlijk in de stukken staat (scripts/voortraject.py). Niet zeker? Dan staat het er niet.
+- "Ingediend" is de datum op het stuk zelf. De registratiedatum van de Tweede Kamer liep soms weken achter.
+- Een los gegevensbestand dat niet laadt, mag de app niet stilleggen. Een pagina mag alleen verbinding maken met de eigen site (Content-Security-Policy). Bij Cloudflare Web Analytics moet die regel worden aangepast.
