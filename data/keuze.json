@@ -1,0 +1,35 @@
+{
+ "uitleg": "Per week: de vier onderwerpen op Home met de reden, en twee reserves. AI stelt voor, een mens beslist.",
+ "weken": {
+  "2026-12-14": {
+   "gekozen": [
+    {
+     "wet": "37022",
+     "w": "Iedereen die belasting betaalt, merkt dit. De meeste regels gelden al vanaf 1 januari 2027. De Tweede Kamer was sterk verdeeld: 76 voor en 74 tegen."
+    },
+    {
+     "wet": "36713",
+     "w": "Dit raakt mensen die hulp krijgen van hun gemeente, zoals hulp in huis. De Tweede Kamer was verdeeld: 82 voor en 68 tegen."
+    },
+    {
+     "wet": "37052",
+     "w": "Deze wet is belangrijk voor boeren, bouwers en de natuur. De Tweede Kamer stemde erover op 17 december."
+    },
+    {
+     "debat": "2026A08334",
+     "w": "Dit gaat over mensen die moeite hebben om hun energierekening te betalen. Bij geen ander debat dienden Tweede Kamerleden deze week zoveel moties in."
+    }
+   ],
+   "reserve": [
+    {
+     "wet": "37103",
+     "w": "Veel ouders krijgen ermee te maken, maar het is nog een voorstel."
+    },
+    {
+     "debat": "2026A08078",
+     "w": "Veel moties over asiel. Er veranderde deze week nog geen wet."
+    }
+   ]
+  }
+ }
+}
