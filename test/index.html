@@ -676,6 +676,10 @@ body[data-tab=onderwerpen] .voet,body[data-tab=agenda] .voet{display:none}@media
 /* meer politiek */
 #meer{max-width:760px;margin-left:auto;margin-right:auto}.mp{margin:0 0 48px}#meer .mp>h2{font-size:28px;color:var(--txt);margin:0;letter-spacing:-.035em}.mp .k-chips{margin:0 0 16px}.mp-weken small{display:block}.m-lijst>li>button>span{min-width:0}.mp .zk-muur{grid-template-columns:repeat(5,1fr);margin:14px 0 10px}
 .mp-tekst{display:flex;gap:8px;flex-wrap:wrap}.mp-tekst button{border:1px solid var(--dim);background:none;border-radius:16px;min-height:56px;padding:0 18px;flex:1 0 auto;color:var(--txt)}.mp-tekst button[aria-pressed=true]{background:var(--txt);color:var(--bg);border-color:var(--txt)}.mp-nacht{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;min-height:56px;margin-top:10px;padding:0;font-size:17px}.vw h4{font-size:18px;margin:18px 0 4px}.vw h4:first-child{margin-top:0}.m-lijst details p+p{margin-top:12px}.zk-uitleg{font-size:17px;line-height:1.5;color:var(--zacht);margin:0 0 22px}.zk-uitleg .tekstlink,.zk-los .tekstlink{font-size:inherit}
+/* losse pagina's */
+.los{max-width:680px;margin:0 auto}.los h1{margin-bottom:10px!important}.los h2{font-size:24px;letter-spacing:-.03em;margin:38px 0 6px}.los p,.los li{font-size:18px;line-height:1.55;color:var(--zacht);text-wrap:pretty}.los p{margin:0 0 12px}.los .los-in{font-size:21px;line-height:1.45;color:var(--txt);margin-bottom:8px}.los ul{margin:0 0 12px;padding-left:20px}.los li{margin:0 0 6px}.los a{color:var(--accent)}
+.voetrij{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;margin:34px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}.voetrij button{border:0;background:none;min-height:44px;padding:0;font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}.voetrij [aria-current]{color:var(--txt);text-decoration:none;font-weight:600}
+[data-tekst=groot] .los{zoom:1.13}[data-tekst=extra] .los{zoom:1.27}
 /* tekstgrootte: de tekst groeit, de balken blijven gelijk */
 [data-tekst=groot] .hm,[data-tekst=groot] .diep,[data-tekst=groot] .ft,[data-tekst=groot] .d-in,[data-tekst=groot] #m-inhoud,[data-tekst=groot] #uitleg>*{zoom:1.13}[data-tekst=extra] .hm,[data-tekst=extra] .diep,[data-tekst=extra] .ft,[data-tekst=extra] .d-in,[data-tekst=extra] #m-inhoud,[data-tekst=extra] #uitleg>*{zoom:1.27}
 @media (max-width:800px){.leest .blad-in{padding:calc(78px + env(safe-area-inset-top)) 20px 26px}.diep .b-beeld{height:300px;width:calc(100% + 40px)!important;margin:calc(-78px - env(safe-area-inset-top)) -20px 22px!important;border-radius:0}.b-hierna{width:calc(100% + 40px);margin:40px -20px -26px;border-radius:0;padding:24px 20px}.hm-lijst button{grid-template-columns:72px minmax(0,1fr);gap:16px}.hm-lijst b{font-size:20px}.hm em{font-size:16px}.mp .zk-muur{grid-template-columns:repeat(3,1fr)}.feit .blad-in{padding-top:calc(96px + env(safe-area-inset-top))}.ft{margin:0}}
@@ -860,6 +864,8 @@ body:not([data-tab="agenda"]) #agenda{display:none!important}
 </div>
 
 <div id="meer" class="paneel" style="display:none"><h1>Meer politiek</h1><div id="m-inhoud"></div></div>
+
+<div id="los" class="paneel" style="display:none"></div>
 
 <div id="uitleg" class="paneel" style="display:none">
   <div class="over" id="over"><div><h1>Den Haag in je broekzak</h1>
@@ -1069,7 +1075,7 @@ function teken(){
   if(tab==='agenda'){
     document.getElementById('agenda').style.display='flex'; document.getElementById('meer').style.display='none';
     document.getElementById('resultaten').style.display='none';
-    document.getElementById('uitleg').style.display='none';
+    document.getElementById('uitleg').style.display='none'; document.getElementById('los').style.display='none';
     const maandAan=view==='maand'; if(maandAan) dagKeuze=null;
     document.getElementById('agenda').classList.toggle('dagmodus',!!dagKeuze);
     document.getElementById('onderwerpen').style.display='none';
@@ -1085,9 +1091,9 @@ function teken(){
     document.getElementById('uitleg').style.display=tab==='uitleg'?'block':'none';
     document.getElementById('onderwerpen').style.display=tab==='onderwerpen'?'block':'none';
     document.getElementById('meer').style.display=tab==='meer'?'block':'none'; if(tab==='meer') tekenMeer();
-    if(tab==='onderwerpen') tekenOnderwerpen();
+    if(tab==='onderwerpen') tekenOnderwerpen(); { const l=document.getElementById('los'); l.style.display=LOS[tab]?'block':'none'; if(LOS[tab]) l.innerHTML=`<article class="los"><h1>${LOS[tab][0]}</h1>${LOS[tab][1]()}</article>${voetRij(tab)}`; }
   }
-  const navNu=tab==='uitleg'?'meer':tab!=='onderwerpen'?tab:opHome()||oWeergave==='mee'?'onderwerpen':'zoeken'; document.querySelectorAll('.tabs button').forEach(b=>{b.classList.toggle('on',b.dataset.tab===navNu); if(b.dataset.tab===navNu) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');});
+  const navNu=tab==='uitleg'||LOS[tab]?'meer':tab!=='onderwerpen'?tab:opHome()||oWeergave==='mee'?'onderwerpen':'zoeken'; document.querySelectorAll('.tabs button').forEach(b=>{b.classList.toggle('on',b.dataset.tab===navNu); if(b.dataset.tab===navNu) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');});
   if(onderwerpen) paginaTitel();
   document.querySelectorAll('.wissel button').forEach(b=>b.classList.toggle('on',b.dataset.view===view));
 }
@@ -1577,7 +1583,7 @@ function tekenHome(inhoud){
   <button class="hm-een" id="vijver" data-lees="1"><canvas id="v-doek" aria-hidden="true"></canvas><span><small>Weekoverzicht</small><b>De week in het kort</b><em>${weekZin(E)}</em></span></button>
   <ol class="hm-lijst">${E.T.map((i,n)=>`<li><button data-lees="${n+2}"><span class="hoes">${hoesVan(i)}</span><span><small>${soortNaam(i)}</small><b>${esc(nette(i))}</b><em>${esc(regelVan(i))}</em></span></button></li>`).join('')}</ol>
   ${video.length?`<section class="hm-deel"><h2>Debatten van de week</h2><p>Kijk ze terug bij Debat Direct.</p><ul class="b-lijst">${video.slice(0,4).map(rijV).join('')}</ul>${video.length>4?`<details class="hm-rest"><summary>Nog ${tel(video.length-4,'video','video’s')}</summary><ul class="b-lijst">${video.slice(4).map(rijV).join('')}</ul></details>`:''}</section>`:''}
-  <section class="hm-slot"><h2>${E.laatste?'Dit was de week in Den Haag.':'Dit was Den Haag, '+E.per+'.'}</h2><p>Meer weten? Duik in de wetten, onderwerpen en eerdere weken.</p><button class="knop on groot" data-tab="meer">Meer politiek</button><small>${E.laatste?bijgewerkt():`<button class="tekstlink" data-week="">Naar de nieuwste editie</button>`}</small></section></div>`;
+  <section class="hm-slot"><h2>${E.laatste?'Dit was de week in Den Haag.':'Dit was Den Haag, '+E.per+'.'}</h2><p>Meer weten? Duik in de wetten, onderwerpen en eerdere weken.</p><button class="knop on groot" data-tab="meer">Meer politiek</button><small>${E.laatste?bijgewerkt():`<button class="tekstlink" data-week="">Naar de nieuwste editie</button>`}</small></section>${voetRij('')}</div>`;
   startVijver(); }
 // ---- De pagina's
 function weekBlad(E){ const kort=(i,t)=>`<li><button ${doel(i)}>${esc(nette(i))}</button><p>${t}</p></li>`, W3=E.zwaar(E.wet), ekl=E.zwaar(E.eerste.filter(i=>!E.wet.includes(i))), zonder=E.wet.filter(i=>(stemmen[i.k]||{}).z).length, b=[];
@@ -1678,14 +1684,30 @@ function tekenMeer(){ const W=wekenMetDebat().reverse(), mijn=(interesses||[]).f
   <section class="mp"><h2>Zelf aan de slag</h2><ul class="m-lijst">${rij1('Stem mee','Wat zou jij doen als Tweede Kamerlid?','data-tab="mee"')}${rij1('Moeilijke woorden','Van amendement tot verdrag','data-hoe="woorden"')}</ul></section>
   <section class="mp"><h2>Instellingen</h2><ul class="m-lijst">${open('Tekstgrootte','',`<div class="mp-tekst" role="group" aria-label="Tekstgrootte">${[['','Normaal',18],['groot','Groot',21],['extra','Extra groot',24]].map(([k,t,p])=>`<button data-tekstknop="${k}" aria-pressed="${tekst===k}" style="font-size:${p}px">${t}</button>`).join('')}</div><button class="mp-nacht" data-themaknop><span>Donkere achtergrond</span><i class="m-schuif" aria-hidden="true"></i></button>`,'m-tekst')}
    ${open('Notificaties','Komt eraan','<p>Je krijgt straks een bericht als er een wet is aangenomen die bij jouw onderwerpen past. Dat werkt nu nog niet. Volg alvast een wet: verandert er iets, dan zie je dat op Home.</p>')}${alsApp()||!ECHT?'':rij1('Zet op je telefoon','Als app, gratis en zonder app store','data-app')}</ul></section>
-  <section class="mp"><h2>Pocketpolitiek</h2><ul class="m-lijst">${rij1('Over ons','Waarom we dit maken','data-tab="uitleg"')}${open('Bronnen en keuzes',bijgewerkt(),'<p>Alles komt uit de open data van de Tweede Kamer, de website van de Eerste Kamer en Debat Direct. Titels en uitleg zijn geschreven met AI, op basis van de officiële stukken.</p><p>We kiezen niet op mening, maar met vaste regels. In de editie staan de wetten waar Kamerleden het meest aan wilden veranderen of die het krapst werden aangenomen, het debat met de meeste moties en een voorstel dat binnenkort in debat komt. Moties tellen mee in de week waarin ze zijn ingediend.</p>')}
-   ${open('Gebruiksvoorwaarden','',VOORWAARDEN)}${open('Contact','','<p>Heb je een vraag of mis je een onderwerp? We horen het graag.</p>'+mailLink('Mail ons','Vraag over Pocketpolitiek'))}${open('Feedback op de app','','<p>Werkt er iets niet, of klopt een tekst niet? Vertel wat je zag en op welke pagina. Zo maken we de app beter.</p>'+mailLink('Geef feedback','Feedback op de app'))}</ul></section>`; }
-const VOORWAARDEN=`<div class="vw"><h4>Wat is Pocketpolitiek?</h4><p>Een gratis en niet-commerciële uitleg van het werk van de Tweede en Eerste Kamer. We zijn geen onderdeel van de overheid en horen niet bij een partij.</p>
-<h4>Klopt alles?</h4><p>We doen ons best om alles precies en actueel te houden. AI schrijft een groot deel van de uitleg, en die kan fouten bevatten. Het officiële stuk is altijd leidend. Daarom staat er een link bij. Gebruik onze uitleg niet als juridisch of financieel advies.</p>
-<h4>Wat bewaren we van jou?</h4><p>Je hebt geen account. Je keuzes, zoals onderwerpen, gevolgde wetten en tekstgrootte, blijven op je eigen apparaat. We plaatsen geen advertenties en volgen je niet. GitHub, waar de site staat, verwerkt wel technische gegevens zoals je IP-adres.</p>
-<h4>Mag je iets overnemen?</h4><p>Je mag naar elke pagina linken en er kort uit citeren, met Pocketpolitiek als bron. Wil je meer gebruiken, vraag het ons dan eerst.</p>
-<h4>Links naar andere sites</h4><p>We linken naar de Tweede Kamer, de Eerste Kamer, Debat Direct en andere bronnen. Voor die sites gelden hun eigen regels.</p>
-<h4>Veranderingen</h4><p>We kunnen de app en deze voorwaarden aanpassen. De nieuwste versie staat altijd hier. Nederlands recht is van toepassing. Laatst gewijzigd op 25 december 2026.</p></div>`;
+  <section class="mp"><h2>Pocketpolitiek</h2><ul class="m-lijst">${rij1('Over ons','Waarom we dit maken','data-tab="uitleg"')}${rij1('Bronnen en werkwijze',bijgewerkt(),'data-tab="werkwijze"')}${rij1('Privacy','','data-tab="privacy"')}${rij1('Gebruiksvoorwaarden','','data-tab="voorwaarden"')}${open('Contact','','<p>Heb je een vraag of mis je een onderwerp? We horen het graag.</p>'+mailLink('Mail ons','Vraag over Pocketpolitiek'))}${open('Feedback op de app','','<p>Werkt er iets niet, of klopt een tekst niet? Vertel wat je zag en op welke pagina. Zo maken we de app beter.</p>'+mailLink('Geef feedback','Feedback op de app'))}</ul></section>`; }
+const voetRij=nu=>`<nav class="voetrij" aria-label="Over deze site">${[['uitleg','Over ons'],['privacy','Privacy'],['werkwijze','Bronnen en werkwijze']].map(([k,t])=>`<button data-tab="${k}"${k===nu?' aria-current="page"':''}>${t}</button>`).join('')}</nav>`;
+// ---- Losse pagina's: privacy, bronnen en werkwijze, voorwaarden. Elk met een eigen adres.
+const uitLink=(t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const LOS={
+werkwijze:['Bronnen en werkwijze',()=>`<p class="los-in">Alles hier komt uit officiële stukken. Een computer haalt ze op, vaste regels kiezen, en AI helpt met de uitleg.</p>
+<h2>Waar komt het vandaan?</h2><ul><li>Wetten, debatten, moties, brieven en stemmingen: ${uitLink('open data van de Tweede Kamer','https://opendata.tweedekamer.nl/')}.</li><li>De behandeling in de Eerste Kamer: ${uitLink('eerstekamer.nl','https://www.eerstekamer.nl/')}.</li><li>Video’s van debatten: ${uitLink('Debat Direct','https://debatdirect.tweedekamer.nl/')}.</li><li>Feitjes: per feitje twee bronnen, die staan eronder.</li></ul><p>We proberen elk uur te verversen. ${bijgewerkt()}.</p>
+<h2>Wat doet AI?</h2><p>AI schrijft de korte titels, de uitleg van wetten en de argumenten voor en tegen. Dat gebeurt op basis van het officiële stuk of het verslag van het debat. AI kan fouten maken. Bij twijfel geldt altijd het officiële stuk. Daarom staat er een link bij.</p><p>Datums, stemmingen en zetels komen rechtstreeks uit de open data. Daar komt geen AI aan te pas. De tekst van een motie is letterlijk.</p>
+<h2>Hoe controleren we?</h2><p>Een computer zoekt elk getal uit onze uitleg van wetten vanaf februari 2026 op in de officiële stukken. Een getal dat daar niet staat, kijken we na. Ook tellen we elke keer of we evenveel stukken hebben als de Tweede Kamer zelf. Kloppen de aantallen niet, dan tonen we de nieuwe gegevens niet.</p><p>Niet elke tekst is door een mens nagelezen.</p>
+<h2>Hoe kiezen we?</h2><p>Niet op mening, maar met vaste regels. In de editie van de week staan:</p><ul><li>de wetten waar Kamerleden het meest aan wilden veranderen, of die het krapst werden aangenomen;</li><li>het debat met de meeste moties;</li><li>een voorstel dat binnenkort in debat komt.</li></ul><p>Is er in een week te weinig van het een, dan vullen we aan met het ander. Moties tellen mee in de week waarin ze zijn ingediend.</p>
+<h2>Wat vind je hier?</h2><p>Wetten vanaf 2024. Debatten, moties en brieven vanaf 23 februari 2026, toen het kabinet-Jetten begon.</p>
+<h2>Zie je een fout?</h2><p>Laat het ons weten, met de link naar de pagina. Dan zoeken we het uit en passen we het aan.</p>${mailLink('Meld een fout','Fout op Pocketpolitiek')}`],
+privacy:['Privacy',()=>`<p class="los-in">Je hebt geen account nodig en we volgen je niet.</p>
+<h2>Wat blijft op je eigen apparaat?</h2><p>Je onderwerpen, de wetten die je volgt, je tekstgrootte, waar je was gebleven en over welke wetten je al hebt meegestemd. Wij kunnen dat niet zien. Of je voor of tegen stemde, bewaren we nergens. Wis je de gegevens van je browser, dan is alles weg.</p>
+<h2>Wat meten we?</h2><p>Nu niets. We gebruiken geen cookies en geen advertenties, en we houden geen bezoekcijfers bij. Verandert dat, dan staat het hier.</p>
+<h2>Wat ziet de hosting?</h2><p>De site staat bij GitHub. Dat bedrijf verwerkt technische gegevens, zoals je IP-adres, om de site te tonen en te beveiligen. Lees meer in de ${uitLink('privacyverklaring van GitHub','https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement')}.</p>
+<h2>Wat gebeurt er met wat je zoekt?</h2><p>Zoeken gebeurt in je eigen browser. We bewaren niet wat je intikt. In het adres van de pagina staat je zoekwoord wel, zodat je de link kunt delen.</p>
+<h2>Vragen?</h2><p>Je kunt ons altijd vragen wat we van je weten. Met een klacht kun je terecht bij de ${uitLink('Autoriteit Persoonsgegevens','https://www.autoriteitpersoonsgegevens.nl/')}.</p>${mailLink('Stel je vraag','Vraag over privacy')}`],
+voorwaarden:['Gebruiksvoorwaarden',()=>`<p class="los-in">Pocketpolitiek is gratis en niet-commercieel. We zijn geen onderdeel van de overheid en horen niet bij een partij.</p>
+<h2>Klopt alles?</h2><p>We doen ons best om alles precies en actueel te houden. AI schrijft een groot deel van de uitleg, en die kan fouten bevatten. Het officiële stuk gaat altijd voor. Gebruik onze uitleg niet als juridisch of financieel advies.</p>
+<h2>Mag je iets overnemen?</h2><p>Je mag naar elke pagina linken en er kort uit citeren, met Pocketpolitiek als bron. Wil je meer gebruiken, vraag het ons dan eerst.</p>
+<h2>Links naar andere sites</h2><p>We linken naar de Tweede Kamer, de Eerste Kamer, Debat Direct en andere bronnen. Voor die sites gelden hun eigen regels.</p>
+<h2>Veranderingen</h2><p>We kunnen de app en deze voorwaarden aanpassen. De nieuwste versie staat altijd hier. Nederlands recht is van toepassing. Laatst gewijzigd op 25 december 2026.</p>`]};
+
 function pijlen(r){ const b=r.querySelector('.baan'), k=r.querySelectorAll('[data-schuif]'); if(!b||k.length<2) return; const past=b.scrollWidth<=b.clientWidth+4;
   k.forEach(x=>{ x.hidden=past; x.disabled=+x.dataset.schuif<0?b.scrollLeft<4:b.scrollLeft+b.clientWidth>b.scrollWidth-4; }); }
 const allePijlen=()=>document.querySelectorAll('.rij').forEach(pijlen);
@@ -1917,16 +1939,16 @@ let kanTerug=true, bezig=0;
 function achteruit(k){ const n=(history.state||{}).n||0; if(bezig||!k||k>n) return false; bezig=setTimeout(()=>{ bezig=0; },600); history.go(-k); return true; }
 const pad=()=>({tab,oKeuze,mKeuze,oWeergave,zoek:oZoek,zF:{...zF},week:weekStart,edPag});
 // Elke pagina heeft een eigen adres, zodat verversen, bewaren en delen werkt.
-const adres=()=>detailNu?'#'+sid(detailNu):tab==='agenda'?'#agenda':tab==='resultaten'?'#parlement':tab==='uitleg'?'#over-ons':tab==='meer'?'#meer':oWeergave==='ministerie'?(mKeuze?'#ministerie/'+encodeURIComponent(mKeuze):'#ministeries'):oWeergave==='zoeken'?'#zoeken'+(oZoek?'/'+encodeURIComponent(oZoek):''):oWeergave==='mee'?'#stem-mee':oKeuze?'#onderwerp/'+oKeuze:weekStart&&(edPag||oudeWeek())?'#editie/'+weekStart+(edPag?'/'+edPag:''):location.pathname+location.search;
+const adres=()=>detailNu?'#'+sid(detailNu):tab==='agenda'?'#agenda':tab==='resultaten'?'#parlement':tab==='uitleg'?'#over-ons':LOS[tab]?'#'+tab:tab==='meer'?'#meer':oWeergave==='ministerie'?(mKeuze?'#ministerie/'+encodeURIComponent(mKeuze):'#ministeries'):oWeergave==='zoeken'?'#zoeken'+(oZoek?'/'+encodeURIComponent(oZoek):''):oWeergave==='mee'?'#stem-mee':oKeuze?'#onderwerp/'+oKeuze:weekStart&&(edPag||oudeWeek())?'#editie/'+weekStart+(edPag?'/'+edPag:''):location.pathname+location.search;
 function leesAdres(){ let h=''; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(e){} const [a,...r]=h.split('/'), b=r.join('/'), p={tab:'onderwerpen',oKeuze:null,mKeuze:null,oWeergave:'onderwerpen'};
   if(a==='wet'||a==='stuk'||a==='video') startStuk=h;
-  if(a==='agenda') p.tab='agenda'; else if(a==='parlement') p.tab='resultaten'; else if(a==='over-ons'||a==='uitleg') p.tab='uitleg'; else if(a==='meer') p.tab='meer';
+  if(a==='agenda') p.tab='agenda'; else if(a==='parlement') p.tab='resultaten'; else if(a==='over-ons'||a==='uitleg') p.tab='uitleg'; else if(a==='meer') p.tab='meer'; else if(LOS[a]) p.tab=a;
   else if(a==='zoeken'||a==='voor-jou'){ p.oWeergave='zoeken'; oZoek=b.trim().toLowerCase(); document.getElementById('o-zoek').value=b; } else if(a==='stem-mee') p.oWeergave='mee';
   else if(a==='editie'){  weekStart=/^\d{4}-\d\d-\d\d$/.test(r[0])?r[0]:null; edPag=+r[1]||0; }
   else if(a==='ministeries') p.oWeergave='ministerie'; else if(a==='ministerie'&&b){ p.oWeergave='ministerie'; p.mKeuze=b; }
   else if(a==='onderwerp'&&onderwerpen&&onderwerpen.onderwerpen.some(o=>o.id===b)) p.oKeuze=b;
   ({tab,oKeuze,mKeuze,oWeergave}=p); }
-function paginaTitel(){ const t=tab==='agenda'?'Agenda':tab==='resultaten'?'Het parlement':tab==='uitleg'?'Over ons':tab==='meer'?'Meer politiek':mKeuze||(oWeergave==='ministerie'?'Ministeries':oWeergave==='zoeken'?'Zoek':oWeergave==='mee'?'Stem mee':oKeuze?(oKeuze==='overig'?'Voorstellen van Kamerleden':(onderwerpen.onderwerpen.find(o=>o.id===oKeuze)||{}).naam):''); document.title=(t?t+' | ':'')+'Pocketpolitiek'; }
+function paginaTitel(){ const t=tab==='agenda'?'Agenda':tab==='resultaten'?'Het parlement':tab==='uitleg'?'Over ons':LOS[tab]?LOS[tab][0]:tab==='meer'?'Meer politiek':mKeuze||(oWeergave==='ministerie'?'Ministeries':oWeergave==='zoeken'?'Zoek':oWeergave==='mee'?'Stem mee':oKeuze?(oKeuze==='overig'?'Voorstellen van Kamerleden':(onderwerpen.onderwerpen.find(o=>o.id===oKeuze)||{}).naam):''); document.title=(t?t+' | ':'')+'Pocketpolitiek'; }
 const opHome=()=>tab==='onderwerpen'&&!oKeuze&&oWeergave==='onderwerpen'&&!oZoek;
 function stapVooruit(det){ const h=history.state||{}; if(det&&!h.d) onthoudY(); try{ history.pushState({...pad(),n:(h.n||0)+1,det:det||'',d:det?(h.d||0)+1:0,y:det?h.y||0:0},'',adres()); }catch(e){ kanTerug=false; } }
 function onthoudY(){ try{ history.replaceState({...(history.state||{}),y:scrollY},''); }catch(e){} }

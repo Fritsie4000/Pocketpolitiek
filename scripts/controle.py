@@ -3,7 +3,7 @@
 Voor elke wet met uitleg: haal wetstekst, toelichting en wijzigingen op en zoek elk getal uit onze tekst daarin terug.
 Schrijft data/controle.json: per wet "ok" of de getallen die een mens moet nakijken.
 """
-import concurrent.futures, json, re, sys, urllib.parse
+import concurrent.futures, json, re, sys, unicodedata, urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -24,6 +24,7 @@ def getallen(t):
 
 
 def alles(t):
+    t = unicodedata.normalize("NFC", t)
     t = re.sub(r"(\d)[ \u00a0](?=\d{3}\b)", r"\1", t)
     uit = getallen(t)
     for w, n in WOORD.items():
