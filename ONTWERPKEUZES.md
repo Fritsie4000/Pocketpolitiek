@@ -73,3 +73,9 @@ wijzigingen staat in Git.
 - De zetels in de broekzak blijven het logo, maar alleen bovenin en als app-icoon.
 - Navigatie zoals mensen die van apps als Instagram kennen: elke knop onderin onthoudt je plek, nog eens tikken brengt je naar het begin, een pijl of een veeg naar rechts gaat een stap terug.
 - Home kiest onderwerpen op wat mensen ervan merken, met de reden erbij. AI stelt voor, een mens beslist.
+
+## 25 december 2026, later: Kleurstaal
+- Na het zien van Lijn in de echte app koos de oprichter toch voor Kleurstaal: Lijn was strakker, maar niet duidelijker.
+- Elk onderwerp heeft een eigen kleurvlak met een gevuld pictogram. Het belangrijkste onderwerp van de week staat groot op kobaltblauw.
+- Teksten staan op witte kaarten met ronde hoeken. De nachtmodus is donkerblauw. Blauw is voor, oranje is tegen.
+- De zaal bij stemmingen, de navigatie en het logo met de zetels in de broekzak blijven. Lettertype: Onest.

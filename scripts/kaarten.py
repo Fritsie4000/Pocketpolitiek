@@ -5,7 +5,7 @@ kaart/<nummer>.jpg            het plaatje dat X, LinkedIn, WhatsApp en nieuwssit
 test/embed/<nummer>/          een klein blok dat een nieuwssite in een artikel kan zetten
 
 Zonder AI: alles komt uit data/. Alleen wat is veranderd, wordt opnieuw gemaakt.
-Nodig: pillow, fonttools, brotli. Stijl: Lijn (gebroken wit, donkergrijs, een rood accent).
+Nodig: pillow, fonttools, brotli. Stijl: Kleurstaal (kobalt, koraal, witte kaarten).
 """
 import hashlib, html, io, json, math, re, sys
 from pathlib import Path
@@ -16,7 +16,7 @@ APP = BASIS / "test"           # bij de lancering: BASIS
 PAD = "https://pocketpolitiek.nl/test/"
 ROBOTS = '<meta name="robots" content="noindex, nofollow">\n'  # bij de lancering: leeg
 MAAND = "januari februari maart april mei juni juli augustus september oktober november december".split()
-VERSIE = "5"
+VERSIE = "6"
 
 
 def lees(naam):
@@ -59,7 +59,7 @@ def letter(maat, dik):
     from fontTools.ttLib import TTFont
     from fontTools.varLib.instancer import instantiateVariableFont
     if dik not in _letter:
-        f = instantiateVariableFont(TTFont(BASIS / "fonts" / "instrument.woff2"), {"wght": dik})
+        f = instantiateVariableFont(TTFont(BASIS / "fonts" / "onest.woff2"), {"wght": dik})
         f.flavor = None
         b = io.BytesIO()
         f.save(b)
@@ -67,7 +67,7 @@ def letter(maat, dik):
     return ImageFont.truetype(io.BytesIO(_letter[dik]), maat)
 
 
-WIT, INKT, GRIJS, ROOD = (245, 243, 237), (38, 39, 42), (98, 97, 91), (184, 59, 25)
+GROND, WIT, INKT, GRIJS, BLAUW, KORAAL, DONKER = (236, 238, 250), (255, 255, 255), (26, 29, 69), (84, 90, 132), (49, 64, 216), (255, 127, 92), (179, 58, 24)
 
 
 def zetels(n=150, rijen=7):
@@ -79,7 +79,7 @@ def zetels(n=150, rijen=7):
 
 
 def zaal(im, voor, tegen, cx, cy, schaal):
-    """Tekent de stemming als de zaal: rood is voor, donker is tegen, open stemde niet mee."""
+    """Tekent de stemming als de zaal: blauw is voor, oranje is tegen, open stemde niet mee."""
     from PIL import Image, ImageDraw
     q, B, H = 3, round(420 * schaal), round(215 * schaal)
     laag = Image.new("RGB", (B * q, H * q), WIT)
@@ -89,26 +89,25 @@ def zaal(im, voor, tegen, cx, cy, schaal):
         x, y, s = (210 + r * math.cos(h)) * schaal * q, (205 - r * math.sin(h)) * schaal * q, 6.1 * schaal * q
         vak = (x - s, y - s, x + s, y + s)
         if i < voor:
-            d.ellipse(vak, fill=ROOD)
+            d.ellipse(vak, fill=BLAUW)
         elif i >= n - tegen:
-            d.ellipse(vak, fill=INKT)
+            d.ellipse(vak, fill=KORAAL)
         else:
             d.ellipse(vak, outline=GRIJS, width=q)
     im.paste(laag.resize((B, H), Image.LANCZOS), (round(cx - B / 2), round(cy - 205 * schaal)))
 
 
 def merk(im, d):
-    """Het logo met de naam, met een lijn eronder."""
+    """Het logo met de naam."""
     from PIL import Image, ImageDraw
     q = 4
-    g = Image.new("RGB", (52 * q, 52 * q), WIT)
+    g = Image.new("RGB", (52 * q, 52 * q), GROND)
     e, k = ImageDraw.Draw(g), 52 * q / 40
     for i, (x, y) in enumerate([(4.8, 20), (6.8, 12.4), (12.4, 6.8), (20, 4.8), (12.4, 20), (16.2, 13.4), (27.6, 6.8), (33.2, 12.4), (35.2, 20), (23.8, 13.4), (27.6, 20)]):
-        e.ellipse([(x - 2.7) * k, (y - 2.7) * k, (x + 2.7) * k, (y + 2.7) * k], fill=ROOD if i < 6 else INKT)
-    e.line([(p * k, r * k) for p, r in [(3.4, 24.6), (36.6, 24.6), (36.6, 34.6), (20, 39.2), (3.4, 34.6), (3.4, 24.6)]], fill=INKT, width=round(1.5 * k), joint="curve")
+        e.ellipse([(x - 2.7) * k, (y - 2.7) * k, (x + 2.7) * k, (y + 2.7) * k], fill=BLAUW if i < 6 else KORAAL)
+    e.polygon([(p * k, r * k) for p, r in [(3.4, 24.6), (36.6, 24.6), (36.6, 34.6), (20, 39.4), (3.4, 34.6)]], fill=INKT)
     im.paste(g.resize((52, 52), Image.LANCZOS), (56, 24))
-    d.text((122, 50), "Pocketpolitiek", font=letter(32, 600), fill=INKT, anchor="lm")
-    d.line((0, 100, 1200, 100), fill=INKT, width=2)
+    d.text((122, 50), "Pocketpolitiek", font=letter(32, 700), fill=INKT, anchor="lm")
 
 
 def breek(d, tekst, f, breed):
@@ -125,14 +124,14 @@ def breek(d, tekst, f, breed):
 def kaart(w):
     from PIL import Image, ImageDraw
     B, H = 1200, 630
-    im = Image.new("RGB", (B, H), WIT)
+    im = Image.new("RGB", (B, H), GROND)
     d = ImageDraw.Draw(im)
     merk(im, d)
-    d.text((B - 56, 50), w["stand"].split(",")[0], font=letter(25, 500), fill=ROOD, anchor="rm")
+    d.text((B - 56, 50), w["stand"].split(",")[0], font=letter(25, 600), fill=BLAUW, anchor="rm")
     stem = w["voor"] is not None
     breed = 500 if stem else 1080
     for maat in (68, 62, 56, 50, 45, 40):
-        f = letter(maat, 500)
+        f = letter(maat, 700)
         r = breek(d, w["titel"], f, breed)
         if len(r) <= (6 if stem else 3) and max(d.textlength(x, font=f) for x in r) <= breed:
             break
@@ -141,10 +140,10 @@ def kaart(w):
         d.text((54, y), x, font=f, fill=INKT)
         y += round(maat * 1.08)
     if stem:
-        d.line((590, 100, 590, H), fill=INKT, width=2)
-        zaal(im, w["voor"], w["tegen"], 895, 430, 1.36)
-        d.text((640, 545), f"{w['voor']} voor", font=letter(46, 600), fill=ROOD, anchor="lm")
-        d.text((1150, 545), f"{w['tegen']} tegen", font=letter(46, 600), fill=INKT, anchor="rm")
+        d.rounded_rectangle((590, 104, 1176, 606), 34, fill=WIT)
+        zaal(im, w["voor"], w["tegen"], 883, 440, 1.28)
+        d.text((632, 545), f"{w['voor']} voor", font=letter(42, 700), fill=BLAUW, anchor="lm")
+        d.text((1134, 545), f"{w['tegen']} tegen", font=letter(42, 700), fill=DONKER, anchor="rm")
     else:
         f2, y = letter(32, 400), max(y + 24, 340)
         for x in breek(d, w["v"], f2, 1050)[:5]:
@@ -154,12 +153,12 @@ def kaart(w):
     im.convert("RGB").save(KAART / f"{w['k']}.jpg", quality=84, optimize=True, progressive=True)
 
 
-STIJL = """@font-face{font-family:Instrument;src:url(../../../fonts/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{color-scheme:light dark;--bg:#f5f3ed;--vak:transparent;--t:#26272a;--m:#62615b;--l:#b83b19;--b:#b83b19;--o:#26272a;--r:#26272a}@media (prefers-color-scheme:dark){:root{--bg:#212224;--t:#ece9e1;--m:#a9a7a0;--l:#ff8a66;--b:#ff8a66;--o:#ece9e1;--r:#5c5b58}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 Instrument,system-ui,sans-serif}a{color:var(--l)}main{max-width:760px;margin:0 auto;padding:28px 20px 64px}
-.merk{font-weight:600;font-size:20px;text-decoration:none;color:var(--t);display:block;border-bottom:1px solid var(--r);padding-bottom:20px}.stand{color:var(--l);font-weight:600;margin:32px 0 6px}h1{font-size:clamp(34px,6vw,54px);line-height:1.04;letter-spacing:-.045em;font-weight:500;margin:0 0 28px;text-wrap:balance}h2{font-size:20px;margin:0 0 4px}
-.vak{border-top:1px solid var(--r);padding:22px 0;margin:0}.vak p{margin:0 0 18px}.vak p:last-child{margin:0}.balk{display:flex;gap:3px;height:14px;margin:14px 0 10px}.balk i{background:var(--b)}.balk i+i{background:var(--o)}
-.tel{display:flex;justify-content:space-between;font-weight:600}.tel b{font-size:40px;line-height:1;letter-spacing:-.05em}.p{color:var(--m);font-size:15px;margin:8px 0 0}.knop{display:inline-block;background:var(--t);color:var(--bg);text-decoration:none;font-weight:600;padding:14px 24px;margin:4px 0 24px}small{color:var(--m);display:block;font-size:14px}"""
+STIJL = """@font-face{font-family:Onest;src:url(../../../fonts/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#eceefa;--vak:#fff;--t:#1a1d45;--m:#545a84;--l:#3140d8;--b:#3140d8;--o:#ff7f5c;--r:#d5d9f0}@media (prefers-color-scheme:dark){:root{--bg:#14162f;--vak:#1f2246;--t:#eef0ff;--m:#b4b8dc;--l:#9ba7ff;--b:#8e9bff;--o:#ff8d6b;--r:#343860}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 Onest,system-ui,sans-serif}a{color:var(--l)}main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+.merk{font-weight:700;font-size:20px;letter-spacing:-.04em;text-decoration:none;color:var(--t);display:block}.stand{color:var(--l);font-weight:600;margin:30px 0 6px}h1{font-size:clamp(34px,6vw,54px);line-height:1.04;letter-spacing:-.055em;font-weight:700;margin:0 0 24px;text-wrap:balance}h2{font-size:19px;letter-spacing:-.03em;margin:0 0 4px}
+.vak{background:var(--vak);border-radius:22px;padding:20px;margin:0 0 8px}.vak p{margin:0 0 18px}.vak p:last-child{margin:0}.balk{display:flex;gap:4px;height:12px;margin:14px 0 10px}.balk i{background:var(--b);border-radius:6px}.balk i+i{background:var(--o)}
+.tel{display:flex;justify-content:space-between;font-weight:600}.tel b{font-size:40px;line-height:1;letter-spacing:-.05em}.p{color:var(--m);font-size:15px;margin:8px 0 0}.knop{display:inline-block;background:#3140d8;color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:99px;margin:12px 0 24px}small{color:var(--m);display:block;font-size:14px}"""
 
 
 def heel(t):
@@ -203,7 +202,7 @@ def embed(w):
     return f"""<!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>{esc(w['titel'])}</title><style>{STIJL}
-body{{background:transparent}}main{{padding:0;max-width:none}}.vak{{margin:0;border:1px solid var(--r);background:var(--bg);padding:20px}}.vak h1{{font-size:24px;letter-spacing:-.03em;margin:2px 0 10px}}.stand{{margin:0;font-size:14px}}.vak p.v{{margin:0 0 12px;font-size:16px}}.tel b{{font-size:28px}}.balk{{height:12px;margin:8px 0}}.voet{{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px}}@media (max-width:480px){{.vak{{padding:18px}}.vak h1{{font-size:20px}}.vak p.v{{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}}}</style></head>
+body{{background:transparent}}main{{padding:0;max-width:none}}.vak{{margin:0;border:1px solid var(--r)}}.vak h1{{font-size:24px;letter-spacing:-.03em;margin:2px 0 10px}}.stand{{margin:0;font-size:14px}}.vak p.v{{margin:0 0 12px;font-size:16px}}.tel b{{font-size:28px}}.balk{{height:12px;margin:8px 0}}.voet{{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px}}@media (max-width:480px){{.vak{{padding:18px}}.vak h1{{font-size:20px}}.vak p.v{{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}}}</style></head>
 <body><main><div class="vak"><p class="stand">{esc(w['stand'])}</p><h1>{esc(w['titel'])}</h1><p class="v">{esc(w['v'])}</p>
 {'' if w['voor'] is None else f'<div class="balk"><i style="flex:{w["voor"]}"></i>' + (f'<i style="flex:{w["tegen"]}"></i>' if w['tegen'] else '') + f'</div><div class="tel"><span><b>{w["voor"]}</b> voor</span><span><b>{w["tegen"]}</b> tegen</span></div>'}
 <div class="voet"><a href="{PAD}wet/{w['k']}/" target="_blank" rel="noopener">Lees verder op Pocketpolitiek</a><span class="p" style="margin:0">Bron: Tweede Kamer</span></div></div></main></body></html>
@@ -228,16 +227,16 @@ def edities():
             per = f"{dag_.day}{'' if dag_.month == e.month else ' ' + MAAND[dag_.month - 1]} tot en met {e.day} {MAAND[e.month - 1]} {e.year}"
             u, naam = f"{PAD}editie/{dag_}/", f"editie-{dag_}.jpg"
             if not (KAART / naam).exists():
-                im = Image.new("RGB", (1200, 630), WIT)
+                im = Image.new("RGB", (1200, 630), GROND)
                 d = ImageDraw.Draw(im)
                 merk(im, d)
                 y = 170
                 for r in ("Dit deed", "Den Haag"):
-                    d.text((52, y), r, font=letter(116, 500), fill=INKT)
+                    d.text((52, y), r, font=letter(108, 700), fill=INKT)
                     y += 112
-                d.line((0, 500, 1200, 500), fill=INKT, width=2)
-                d.text((56, 565), per, font=letter(36, 500), fill=ROOD, anchor="lm")
-                zaal(im, 150, 0, 930, 420, 1.1)
+                d.rounded_rectangle((664, 104, 1176, 606), 34, fill=WIT)
+                d.text((56, 480), per, font=letter(31, 600), fill=BLAUW, anchor="lm")
+                zaal(im, 150, 0, 920, 455, 1.12)
                 im.convert("RGB").save(KAART / naam, quality=84, optimize=True, progressive=True)
             p = APP / "editie" / str(dag_) / "index.html"
             p.parent.mkdir(parents=True, exist_ok=True)

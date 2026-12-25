@@ -5,8 +5,8 @@
 | Gegevens over stukken, stemmingen en Kamerleden | Tweede Kamer, Open Data Portaal | CC0, vrij te gebruiken |
 | Status van wetten bij de Eerste Kamer | eerstekamer.nl | Feiten met bronlink |
 | Videolinks | Debat Direct, Tweede Kamer | Alleen links |
-| Iconen (dunne versie, bewerkt met een rood onderdeel) | Phosphor Icons | MIT |
-| Lettertype | Instrument Sans | SIL Open Font License 1.1 |
+| Iconen | Phosphor Icons | MIT |
+| Lettertype | Onest | SIL Open Font License 1.1 |
 
 De cijfers op de pagina over de democratie zijn feiten uit onderzoek. Elke bron staat erbij.
 

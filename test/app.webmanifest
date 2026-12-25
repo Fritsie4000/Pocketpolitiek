@@ -7,25 +7,25 @@
  "start_url": "./?bron=app",
  "scope": "./",
  "display": "standalone",
- "background_color": "#f5f3ed",
- "theme_color": "#f5f3ed",
+ "background_color": "#eceefa",
+ "theme_color": "#eceefa",
  "categories": [
   "news",
   "education"
  ],
  "icons": [
   {
-   "src": "app/lijn-192.png",
+   "src": "app/kleur-192.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "app/lijn-512.png",
+   "src": "app/kleur-512.png",
    "sizes": "512x512",
    "type": "image/png"
   },
   {
-   "src": "app/lijn-512m.png",
+   "src": "app/kleur-512m.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
