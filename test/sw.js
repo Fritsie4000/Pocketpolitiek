@@ -1,5 +1,5 @@
 // Pocketpolitiek als app: altijd eerst het nieuwste van internet, en zonder internet de laatst opgeslagen versie.
-const KLUIS='pp-4', BASIS=['./','../fonts/hanken.woff2','app/192.png'];
+const KLUIS='pp-5', BASIS=['./','../fonts/hanken.woff2','app/192.png'];
 self.addEventListener('install',e=>{ e.waitUntil(caches.open(KLUIS).then(c=>c.addAll(BASIS)).then(()=>self.skipWaiting())); });
 self.addEventListener('activate',e=>{ e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k!==KLUIS).map(k=>caches.delete(k)))).then(()=>self.clients.claim())); });
 self.addEventListener('fetch',e=>{ const r=e.request, u=new URL(r.url); if(r.method!=='GET'||u.origin!==location.origin) return;

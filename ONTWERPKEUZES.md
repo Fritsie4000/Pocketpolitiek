@@ -60,8 +60,8 @@ wijzigingen staat in Git.
 - **Home is een editie van hooguit zes pagina's** en daarna ben je klaar. Vaste volgorde: in het kort, het besluit, voor en tegen, de stemming, de Eerste Kamer, straks. Gekozen met vaste regels, niet op mening. In een dunne week zijn het er minder.
 - **Per vergaderweek, niet per dag.** Zo blijven we weg van de waan van de dag. Elke editie heeft een vast adres: /editie/<maandag>/.
 - **Rust.** Eén kleurvlak voor de cijfers en het einde, verder wit. Vervallen: Den Haag in 1 minuut, het weekblok, de rijen op home.
-- **Zoeken is een eigen pagina** met filters. De zin "Wat besluit Den Haag over..." is daar het zoekveld.
-- **Meer** bevat alles wat je niet elke dag nodig hebt: volgen, onderwerpen, eerdere edities, weergave, app, over ons, bronnen.
+- **Voor jou** (eerst: Zoeken) is een eigen pagina met zoekveld, filters, jouw onderwerpen, gevolgde wetten en stem mee. De zin "Wat besluit Den Haag over..." is daar het zoekveld.
+- **Meer** bevat alles wat je niet elke dag nodig hebt: eerdere edities, weergave, app, over ons, bronnen.
 - **Wetten volgen** kan zonder account; de lijst blijft op het apparaat.
 - **Verversen:** vier kansen per uur, overslaan als het korter dan 50 minuten geleden is. GitHub slaat geplande rondes soms over.
 - **Gebruik door anderen:** teksten en beelden zijn gratis te gebruiken met naamsvermelding.
