@@ -68,7 +68,7 @@ def main():
     print(len(al), "wetten |", len(met), "met getallen |", sum(al[k]["g"] for k in met), "getallen |", sum(len(al[k]["mis"]) for k in met), "niet teruggevonden")
     for k in met:
         if al[k]["mis"]:
-            print(k, al[k]["mis"], al[k].get("bron", ""), "|", wetten[k]["t"], "|", " ".join(z for z in re.split(r"(?<=[.?!]) ", al[k]["t"]) if any(m in z.replace(".", "") for m in al[k]["mis"]))[:300])
+            print(k, al[k]["mis"], al[k].get("bron", ""), "|", wetten[k].get("t", ""), "|", " ".join(z for z in re.split(r"(?<=[.?!]) ", al[k].get("t","")) if any(m in z.replace(".", "") for m in al[k]["mis"]))[:300])
 
 
 if __name__ == "__main__":
