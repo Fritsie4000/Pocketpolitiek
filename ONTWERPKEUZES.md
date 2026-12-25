@@ -79,3 +79,8 @@ wijzigingen staat in Git.
 - Elk onderwerp heeft een eigen kleurvlak met een gevuld pictogram. Het belangrijkste onderwerp van de week staat groot op kobaltblauw.
 - Teksten staan op witte kaarten met ronde hoeken. De nachtmodus is donkerblauw. Blauw is voor, oranje is tegen.
 - De zaal bij stemmingen, de navigatie en het logo met de zetels in de broekzak blijven. Lettertype: Onest.
+
+## 25 december 2026: afkortingen
+- In onze eigen teksten schrijven we een afkorting voluit, met de afkorting tussen haakjes. In titels gebruiken we alleen bekende afkortingen, zoals mbo.
+- Titels en moties van de Tweede Kamer veranderen we niet. Daar staat een stippellijn onder de afkorting: tik voor de betekenis, tik nog eens om te sluiten.
+- Alle betekenissen staan in data/afkortingen.json en op de pagina Parlement. Weten we de betekenis niet zeker, dan staat de afkorting er niet in.

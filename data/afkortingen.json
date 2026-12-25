@@ -1,0 +1,673 @@
+{
+ "uitleg": "Afkorting: betekenis, en als dat nodig is een korte uitleg. Alleen afkortingen waarvan de betekenis vaststaat.",
+ "afkortingen": {
+  "EU": [
+   "Europese Unie"
+  ],
+  "AI": [
+   "kunstmatige intelligentie"
+  ],
+  "btw": [
+   "belasting toegevoegde waarde",
+   "de belasting op wat je koopt"
+  ],
+  "mbo": [
+   "middelbaar beroepsonderwijs"
+  ],
+  "vmbo": [
+   "voorbereidend middelbaar beroepsonderwijs"
+  ],
+  "hbo": [
+   "hoger beroepsonderwijs"
+  ],
+  "zzp": [
+   "zelfstandige zonder personeel"
+  ],
+  "mkb": [
+   "midden- en kleinbedrijf"
+  ],
+  "ov": [
+   "openbaar vervoer"
+  ],
+  "cao": [
+   "collectieve arbeidsovereenkomst",
+   "afspraken over loon en werk voor een hele groep"
+  ],
+  "pgb": [
+   "persoonsgebonden budget",
+   "geld om zelf zorg in te kopen"
+  ],
+  "ggz": [
+   "geestelijke gezondheidszorg"
+  ],
+  "ngo": [
+   "niet-gouvernementele organisatie",
+   "een organisatie die niet van de overheid is"
+  ],
+  "bbp": [
+   "bruto binnenlands product",
+   "wat Nederland in een jaar samen verdient"
+  ],
+  "bni": [
+   "bruto nationaal inkomen"
+  ],
+  "AOW": [
+   "Algemene Ouderdomswet",
+   "het basispensioen van de overheid"
+  ],
+  "AIO": [
+   "Aanvullende inkomensvoorziening ouderen"
+  ],
+  "WW": [
+   "Werkloosheidswet",
+   "de uitkering als je je baan verliest"
+  ],
+  "WIA": [
+   "Wet werk en inkomen naar arbeidsvermogen",
+   "de uitkering als je lang ziek bent"
+  ],
+  "Wajong": [
+   "Wet arbeidsongeschiktheidsvoorziening jonggehandicapten"
+  ],
+  "IOW": [
+   "Inkomensvoorziening oudere werklozen"
+  ],
+  "LIV": [
+   "lage-inkomensvoordeel",
+   "geld voor werkgevers met lage lonen"
+  ],
+  "WKR": [
+   "werkkostenregeling"
+  ],
+  "KIA": [
+   "kleinschaligheidsinvesteringsaftrek",
+   "belastingvoordeel voor kleine bedrijven"
+  ],
+  "Wmo": [
+   "Wet maatschappelijke ondersteuning",
+   "hulp van je gemeente, zoals hulp in huis"
+  ],
+  "Wlz": [
+   "Wet langdurige zorg",
+   "zorg voor wie altijd hulp nodig heeft"
+  ],
+  "Zvw": [
+   "Zorgverzekeringswet"
+  ],
+  "Woo": [
+   "Wet open overheid",
+   "hiermee kun je stukken van de overheid opvragen"
+  ],
+  "Awb": [
+   "Algemene wet bestuursrecht"
+  ],
+  "AVG": [
+   "Algemene verordening gegevensbescherming",
+   "de privacywet"
+  ],
+  "AMvB": [
+   "algemene maatregel van bestuur",
+   "regels waarin het kabinet een wet uitwerkt"
+  ],
+  "WNT": [
+   "Wet normering topinkomens",
+   "grens aan salarissen bij de overheid"
+  ],
+  "WOZ": [
+   "Wet waardering onroerende zaken",
+   "de waarde van een huis, voor de belasting"
+  ],
+  "WWS": [
+   "woningwaarderingsstelsel",
+   "de punten die de huurprijs bepalen"
+  ],
+  "UBO": [
+   "uiteindelijk belanghebbende",
+   "wie echt de baas is van een bedrijf"
+  ],
+  "VOG": [
+   "Verklaring Omtrent het Gedrag"
+  ],
+  "UWV": [
+   "Uitvoeringsinstituut Werknemersverzekeringen",
+   "regelt uitkeringen bij werkloosheid en ziekte"
+  ],
+  "SVB": [
+   "Sociale Verzekeringsbank",
+   "betaalt onder meer AOW en kinderbijslag"
+  ],
+  "DUO": [
+   "Dienst Uitvoering Onderwijs",
+   "regelt onder meer studiefinanciering"
+  ],
+  "CAK": [
+   "Centraal Administratie Kantoor",
+   "int eigen bijdragen voor zorg"
+  ],
+  "CJIB": [
+   "Centraal Justitieel Incassobureau",
+   "int boetes"
+  ],
+  "ACM": [
+   "Autoriteit Consument en Markt",
+   "let op eerlijke concurrentie"
+  ],
+  "AFM": [
+   "Autoriteit Financiële Markten"
+  ],
+  "AP": [
+   "Autoriteit Persoonsgegevens",
+   "let op privacy"
+  ],
+  "ANVS": [
+   "Autoriteit Nucleaire Veiligheid en Stralingsbescherming"
+  ],
+  "ATKM": [
+   "Autoriteit online Terroristisch en Kinderpornografisch Materiaal"
+  ],
+  "NVWA": [
+   "Nederlandse Voedsel- en Warenautoriteit",
+   "let op veilig voedsel en dierenwelzijn"
+  ],
+  "NZa": [
+   "Nederlandse Zorgautoriteit",
+   "let op de kosten en regels in de zorg"
+  ],
+  "IGJ": [
+   "Inspectie Gezondheidszorg en Jeugd"
+  ],
+  "ILT": [
+   "Inspectie Leefomgeving en Transport"
+  ],
+  "NLA": [
+   "Nederlandse Arbeidsinspectie"
+  ],
+  "IOB": [
+   "Inspectie Ontwikkelingssamenwerking en Beleidsevaluatie"
+  ],
+  "OM": [
+   "Openbaar Ministerie",
+   "beslist wie voor de rechter moet komen"
+  ],
+  "DJI": [
+   "Dienst Justitiële Inrichtingen",
+   "de gevangenissen"
+  ],
+  "IND": [
+   "Immigratie- en Naturalisatiedienst",
+   "beslist over asiel en verblijf"
+  ],
+  "COA": [
+   "Centraal Orgaan opvang asielzoekers"
+  ],
+  "NCTV": [
+   "Nationaal Coördinator Terrorismebestrijding en Veiligheid"
+  ],
+  "AIVD": [
+   "Algemene Inlichtingen- en Veiligheidsdienst"
+  ],
+  "MIVD": [
+   "Militaire Inlichtingen- en Veiligheidsdienst"
+  ],
+  "CTIVD": [
+   "Commissie van Toezicht op de Inlichtingen- en Veiligheidsdiensten"
+  ],
+  "ME": [
+   "Mobiele Eenheid",
+   "de politie bij rellen"
+  ],
+  "BOA": [
+   "buitengewoon opsporingsambtenaar",
+   "een handhaver, bijvoorbeeld van de gemeente"
+  ],
+  "RVO": [
+   "Rijksdienst voor Ondernemend Nederland"
+  ],
+  "RDW": [
+   "Dienst Wegverkeer",
+   "let op voertuigen en rijbewijzen"
+  ],
+  "SBB": [
+   "Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven"
+  ],
+  "NWO": [
+   "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+  ],
+  "RIVM": [
+   "Rijksinstituut voor Volksgezondheid en Milieu"
+  ],
+  "GGD": [
+   "Gemeentelijke Gezondheidsdienst"
+  ],
+  "WODC": [
+   "Wetenschappelijk Onderzoek- en Datacentrum"
+  ],
+  "CBS": [
+   "Centraal Bureau voor de Statistiek"
+  ],
+  "CPB": [
+   "Centraal Planbureau",
+   "rekent uit wat plannen kosten"
+  ],
+  "PBL": [
+   "Planbureau voor de Leefomgeving"
+  ],
+  "SCP": [
+   "Sociaal en Cultureel Planbureau"
+  ],
+  "SER": [
+   "Sociaal-Economische Raad",
+   "adviseert over werk en economie"
+  ],
+  "AIV": [
+   "Adviesraad Internationale Vraagstukken"
+  ],
+  "ATR": [
+   "Adviescollege toetsing regeldruk"
+  ],
+  "AcICT": [
+   "Adviescollege ICT-toetsing"
+  ],
+  "ADR": [
+   "Auditdienst Rijk",
+   "controleert de ministeries"
+  ],
+  "VNG": [
+   "Vereniging van Nederlandse Gemeenten"
+  ],
+  "VNO": [
+   "Verbond van Nederlandse Ondernemingen",
+   "een club van werkgevers"
+  ],
+  "FNV": [
+   "Federatie Nederlandse Vakbeweging",
+   "een vakbond"
+  ],
+  "NS": [
+   "Nederlandse Spoorwegen"
+  ],
+  "NOS": [
+   "Nederlandse Omroep Stichting"
+  ],
+  "NPO": [
+   "Nederlandse Publieke Omroep"
+  ],
+  "NLPO": [
+   "Stichting Nederlandse Lokale Publieke Omroepen"
+  ],
+  "NAM": [
+   "Nederlandse Aardolie Maatschappij",
+   "won het gas in Groningen"
+  ],
+  "IMG": [
+   "Instituut Mijnbouwschade Groningen",
+   "regelt schade door gaswinning"
+  ],
+  "NCG": [
+   "Nationaal Coördinator Groningen",
+   "versterkt huizen in Groningen"
+  ],
+  "CSG": [
+   "Centrum Seksueel Geweld"
+  ],
+  "MRS": [
+   "Maatschappelijke Raad Schiphol"
+  ],
+  "NLDD": [
+   "Nederlandse Digitale Dienst"
+  ],
+  "VWS": [
+   "Ministerie van Volksgezondheid, Welzijn en Sport"
+  ],
+  "OCW": [
+   "Ministerie van Onderwijs, Cultuur en Wetenschap"
+  ],
+  "SZW": [
+   "Ministerie van Sociale Zaken en Werkgelegenheid"
+  ],
+  "JenV": [
+   "Ministerie van Justitie en Veiligheid"
+  ],
+  "BZK": [
+   "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties"
+  ],
+  "IenW": [
+   "Ministerie van Infrastructuur en Waterstaat"
+  ],
+  "VRO": [
+   "Ministerie van Volkshuisvesting en Ruimtelijke Ordening"
+  ],
+  "LVVN": [
+   "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur"
+  ],
+  "KGG": [
+   "Ministerie van Klimaat en Groene Groei"
+  ],
+  "EZ": [
+   "Ministerie van Economische Zaken"
+  ],
+  "EZK": [
+   "Ministerie van Economische Zaken en Klimaat"
+  ],
+  "BHO": [
+   "Buitenlandse Handel en Ontwikkelingssamenwerking"
+  ],
+  "PAS": [
+   "Programma Aanpak Stikstof",
+   "oude regels voor stikstof, door de rechter afgekeurd"
+  ],
+  "KRW": [
+   "Kaderrichtlijn Water",
+   "Europese regels voor schoon water"
+  ],
+  "GLB": [
+   "Gemeenschappelijk Landbouwbeleid",
+   "Europese regels en geld voor boeren"
+  ],
+  "ANLb": [
+   "Agrarisch Natuur- en Landschapsbeheer",
+   "geld voor boeren die natuur beheren"
+  ],
+  "MER": [
+   "milieueffectrapport",
+   "onderzoek naar de gevolgen voor het milieu"
+  ],
+  "PFAS": [
+   "per- en polyfluoralkylstoffen",
+   "chemische stoffen die bijna niet afbreken"
+  ],
+  "TFA": [
+   "trifluorazijnzuur",
+   "een stof die bijna niet afbreekt"
+  ],
+  "ETS": [
+   "Europees emissiehandelssysteem",
+   "bedrijven betalen voor hun uitstoot"
+  ],
+  "CBAM": [
+   "heffing op CO2 aan de grens van de Europese Unie"
+  ],
+  "NPE": [
+   "Nationaal Plan Energiesysteem"
+  ],
+  "SDE": [
+   "Stimulering Duurzame Energieproductie",
+   "subsidie voor schone energie"
+  ],
+  "SMR": [
+   "kleine kerncentrale",
+   "in het Engels: small modular reactor"
+  ],
+  "EBN": [
+   "Energie Beheer Nederland"
+  ],
+  "SAF": [
+   "duurzame brandstof voor vliegtuigen"
+  ],
+  "LVB": [
+   "Luchthavenverkeerbesluit",
+   "de regels voor vliegverkeer rond een vliegveld"
+  ],
+  "MIRT": [
+   "Meerjarenprogramma Infrastructuur, Ruimte en Transport",
+   "geld voor grote wegen en spoor"
+  ],
+  "WoMo": [
+   "Woningbouw en Mobiliteit",
+   "geld voor wegen en spoor bij nieuwe huizen"
+  ],
+  "ERTMS": [
+   "European Rail Traffic Management System",
+   "nieuw systeem voor veiligheid op het spoor"
+  ],
+  "NPRD": [
+   "Nationaal Programma Ruimte voor Defensie"
+  ],
+  "NPLV": [
+   "Nationaal Programma Leefbaarheid en Veiligheid"
+  ],
+  "BOPA": [
+   "buitenplanse omgevingsplanactiviteit",
+   "bouwen buiten de regels van het omgevingsplan om"
+  ],
+  "SPUK": [
+   "specifieke uitkering",
+   "geld van het Rijk voor een vast doel in de gemeente"
+  ],
+  "BOSA": [
+   "subsidie voor bouw en onderhoud van sportaccommodaties"
+  ],
+  "IZA": [
+   "Integraal Zorgakkoord"
+  ],
+  "AZWA": [
+   "Aanvullend Zorg- en Welzijnsakkoord"
+  ],
+  "HLO": [
+   "Hoofdlijnenakkoord ouderenzorg"
+  ],
+  "SEH": [
+   "spoedeisende hulp"
+  ],
+  "PTSS": [
+   "posttraumatische stressstoornis"
+  ],
+  "PAIS": [
+   "postacute infectieuze syndromen",
+   "lang ziek na een infectie, zoals long covid"
+  ],
+  "OVV": [
+   "regeling voor zorg aan onverzekerbare vreemdelingen"
+  ],
+  "LLO": [
+   "leven lang ontwikkelen",
+   "blijven leren tijdens je werk"
+  ],
+  "RI&E": [
+   "risico-inventarisatie en -evaluatie",
+   "een lijst met gevaren op het werk"
+  ],
+  "ICT": [
+   "informatie- en communicatietechnologie"
+  ],
+  "NAVO": [
+   "Noord-Atlantische Verdragsorganisatie",
+   "landen die elkaar militair helpen"
+  ],
+  "VN": [
+   "Verenigde Naties"
+  ],
+  "VS": [
+   "Verenigde Staten"
+  ],
+  "VK": [
+   "Verenigd Koninkrijk"
+  ],
+  "VAE": [
+   "Verenigde Arabische Emiraten"
+  ],
+  "BES": [
+   "Bonaire, Sint Eustatius en Saba"
+  ],
+  "EVRM": [
+   "Europees Verdrag voor de Rechten van de Mens"
+  ],
+  "ICC": [
+   "Internationaal Strafhof"
+  ],
+  "IAEA": [
+   "Internationaal Atoomenergieagentschap"
+  ],
+  "ICAO": [
+   "Internationale Burgerluchtvaartorganisatie"
+  ],
+  "WHO": [
+   "Wereldgezondheidsorganisatie"
+  ],
+  "IMF": [
+   "Internationaal Monetair Fonds"
+  ],
+  "ILO": [
+   "Internationale Arbeidsorganisatie"
+  ],
+  "OESO": [
+   "Organisatie voor Economische Samenwerking en Ontwikkeling"
+  ],
+  "ASEAN": [
+   "samenwerking van landen in Zuidoost-Azië"
+  ],
+  "UNRWA": [
+   "organisatie van de Verenigde Naties voor Palestijnse vluchtelingen"
+  ],
+  "UNESCO": [
+   "organisatie van de Verenigde Naties voor onderwijs, wetenschap en cultuur"
+  ],
+  "OCCAR": [
+   "Gezamenlijke Organisatie voor Samenwerking op Defensie-materieelgebied"
+  ],
+  "ECB": [
+   "Europese Centrale Bank"
+  ],
+  "EFSA": [
+   "Europese Autoriteit voor Voedselveiligheid"
+  ],
+  "JBZ": [
+   "Justitie en Binnenlandse Zaken",
+   "overleg van Europese ministers"
+  ],
+  "RBZ": [
+   "Raad Buitenlandse Zaken",
+   "overleg van Europese ministers"
+  ],
+  "MFK": [
+   "Meerjarig Financieel Kader",
+   "de Europese begroting voor zeven jaar"
+  ],
+  "RRF": [
+   "Europees herstelfonds"
+  ],
+  "ODA": [
+   "geld voor ontwikkelingshulp"
+  ],
+  "ISDS": [
+   "regeling waarmee bedrijven een land kunnen aanklagen"
+  ],
+  "CSDDD": [
+   "Europese wet tegen misstanden bij leveranciers"
+  ],
+  "DSA": [
+   "Digital Services Act",
+   "Europese regels voor grote websites"
+  ],
+  "EHDS": [
+   "Europese regels voor het delen van gezondheidsgegevens"
+  ],
+  "ECRIS": [
+   "Europees systeem voor het uitwisselen van strafbladen"
+  ],
+  "IPCEI": [
+   "groot Europees project waar landen subsidie voor mogen geven"
+  ],
+  "RTB": [
+   "Richtlijn Tijdelijke Bescherming",
+   "opvang voor vluchtelingen uit Oekraïne"
+  ],
+  "BNC": [
+   "Beoordeling Nieuwe Commissievoorstellen",
+   "wat het kabinet vindt van een Europees plan"
+  ],
+  "DAEB": [
+   "dienst van algemeen economisch belang"
+  ],
+  "IBO": [
+   "Interdepartementaal Beleidsonderzoek"
+  ],
+  "c.s.": [
+   "en anderen"
+  ],
+  "t.v.v.": [
+   "ter vervanging van",
+   "deze motie komt in de plaats van een eerdere"
+  ],
+  "CD": [
+   "commissiedebat"
+  ],
+  "DNB": [
+   "De Nederlandsche Bank",
+   "let op banken en verzekeraars"
+  ],
+  "KNAW": [
+   "Koninklijke Nederlandse Akademie van Wetenschappen"
+  ],
+  "ACOI": [
+   "Adviescollege Openbaarheid en Informatiehuishouding"
+  ],
+  "NCW": [
+   "Nederlands Christelijk Werkgeversverbond",
+   "hoort bij werkgeversclub VNO-NCW"
+  ],
+  "AERIUS": [
+   "het rekenprogramma van de overheid voor stikstof"
+  ],
+  "COVID": [
+   "coronavirus-ziekte"
+  ],
+  "OV": [
+   "openbaar vervoer"
+  ],
+  "GGZ": [
+   "geestelijke gezondheidszorg"
+  ],
+  "MKB": [
+   "midden- en kleinbedrijf"
+  ],
+  "PGB": [
+   "persoonsgebonden budget",
+   "geld om zelf zorg in te kopen"
+  ],
+  "PHS": [
+   "Programma Hoogfrequent Spoorvervoer",
+   "meer treinen op drukke lijnen"
+  ],
+  "HGIS": [
+   "Homogene Groep Internationale Samenwerking",
+   "al het geld voor het buitenland bij elkaar"
+  ],
+  "EMU": [
+   "Economische en Monetaire Unie",
+   "de landen en afspraken rond de euro"
+  ],
+  "WSB": [
+   "Raad Werkgelegenheid en Sociaal Beleid",
+   "overleg van Europese ministers"
+  ],
+  "BHOS": [
+   "Buitenlandse Handel en Ontwikkelingshulp"
+  ],
+  "OJCS": [
+   "Onderwijs-, Jeugd-, Cultuur- en Sportraad",
+   "overleg van Europese ministers"
+  ],
+  "IBTD": [
+   "Inspectie belastingen, toeslagen en douane"
+  ],
+  "NPV": [
+   "Non-Proliferatieverdrag",
+   "afspraken tegen de verspreiding van kernwapens"
+  ],
+  "TMS": [
+   "Toekomstige Marktordening Spoor"
+  ],
+  "CBb": [
+   "College van Beroep voor het bedrijfsleven",
+   "een hoge rechter"
+  ],
+  "ROB": [
+   "Raad voor het Openbaar Bestuur"
+  ],
+  "EG": [
+   "Europese Gemeenschap",
+   "de voorloper van de Europese Unie"
+  ]
+ }
+}
