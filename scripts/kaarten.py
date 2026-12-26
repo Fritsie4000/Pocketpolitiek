@@ -190,7 +190,7 @@ def pagina(w):
 <meta property="og:image" content="https://pocketpolitiek.nl/kaart/{w['k']}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(w['titel'])}. {esc(w['stand'])}{'' if w['voor'] is None else f". {w['voor']} voor, {w['tegen']} tegen"}.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>
-<style>{STIJL}</style></head><body><main><a class="merk" href="../../">Pocketpolitiek</a>
+<style>{STIJL}</style><script src="../../../meting.js" defer></script></head><body><main><a class="merk" href="../../">Pocketpolitiek</a>
 <p class="stand">{esc(w['stand'])}</p><h1>{heel(w['titel'])}</h1>
 <div class="vak"><h2>{vraag[0]}</h2><p>{esc(w['v'])}</p><h2>{vraag[1]}</h2><p>{esc(w['j'])}</p>{'<small>De Tweede Kamer heeft dit voorstel nog aangepast. Deze uitleg gaat over de hoofdlijn.</small>' if w['wijz'] else ''}</div>
 {stemblok(w)}<a class="knop" href="../../#wet/{w['k']}">Bekijk alles over deze wet</a>
