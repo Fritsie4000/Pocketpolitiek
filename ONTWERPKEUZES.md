@@ -110,3 +110,5 @@ wijzigingen staat in Git.
 - `scripts/toets_uitleg.py` draait bij elke verversing. Is een wet na onze uitleg gewijzigd, dan waarschuwt de app de lezer tot de uitleg is nagelezen.
 - Het label naast het logo heet nu bèta.
 - **Bezoekers tellen** kan met Cloudflare Web Analytics (meting.js, een schakelaar: leeg is uit). De privacypagina leest dezelfde schakelaar, dus de tekst klopt altijd. Bladeren, zoeken en meestemmen worden niet geteld. Wie in de browser aangeeft niet gevolgd te willen worden, telt niet mee.
+- **Lettertype in losse bestanden per dikte** (400 tot 800). Het variabele bestand toonde op een iPhone alle tekst even dun. Dat bestand blijft alleen nodig voor scripts/kaarten.py.
+- **Geparkeerd, op de radar:** link naar bipolariteit.org bij debatten, een pagina over onze eigen controles, en vanuit een argument naar het moment in de video. Pas bouwen na akkoord.
