@@ -855,6 +855,9 @@ body{letter-spacing:-.005em}h1,h2,.hm-held b,.hm-lijst b,.blad h2{font-weight:80
 .blad.donker h2{color:#FFCB45!important}
 @media (min-width:801px){body>header{background:var(--basis-bg)!important;--txt:var(--basis-txt);--muted:var(--basis-muted);--accent:var(--basis-accent);color:var(--basis-txt);z-index:40}}
 @media (min-width:801px){#d-deel,#sluit{color:var(--basis-txt)!important}}
+/* Home sluit onderaan netjes aan op de balk */
+.toelichting:empty{display:none!important}@media (max-width:800px){body.thuis .paneel{padding-bottom:0!important}body.thuis .hm .voetrij{margin:6px 0 0;padding:0}body.thuis .hm{padding-bottom:8px!important}}
+@media (display-mode:standalone) and (max-width:800px){body.thuis .dagnacht{top:calc(env(safe-area-inset-top) - 3px)!important}}
 /* Test je kennis */
 .blad.quiz{background:#FFBCD2!important;--op:#4C0A26;--txt:#4C0A26;--muted:#4C0A26;--vlak:#fff;color:#4C0A26}
 .blad.quiz .diep h2{color:#4C0A26!important}.quiz .diep h2{font-size:clamp(36px,10.4vw,64px)!important;margin:0 0 14px}.leest .quiz .diep>h2{padding:0 6px}
