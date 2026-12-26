@@ -5,7 +5,7 @@ kaart/<nummer>.jpg            het plaatje dat X, LinkedIn, WhatsApp en nieuwssit
 test/embed/<nummer>/          een klein blok dat een nieuwssite in een artikel kan zetten
 
 Zonder AI: alles komt uit data/. Alleen wat is veranderd, wordt opnieuw gemaakt.
-Nodig: pillow, fonttools, brotli. Stijl: Kleurstaal (kobalt, koraal, witte kaarten).
+Nodig: pillow, fonttools, brotli. Stijl: Blokken (groen, rood, geel, witte kaarten).
 """
 import hashlib, html, io, json, math, re, sys
 from pathlib import Path
@@ -16,7 +16,7 @@ APP = BASIS / "test"           # bij de lancering: BASIS
 PAD = "https://pocketpolitiek.nl/test/"
 ROBOTS = '<meta name="robots" content="noindex, nofollow">\n'  # bij de lancering: leeg
 MAAND = "januari februari maart april mei juni juli augustus september oktober november december".split()
-VERSIE = "6"
+VERSIE = "7"
 
 
 def lees(naam):
@@ -59,7 +59,7 @@ def letter(maat, dik):
     from fontTools.ttLib import TTFont
     from fontTools.varLib.instancer import instantiateVariableFont
     if dik not in _letter:
-        f = instantiateVariableFont(TTFont(BASIS / "fonts" / "onest.woff2"), {"wght": dik})
+        f = instantiateVariableFont(TTFont(BASIS / "fonts" / "schibsted.woff2"), {"wght": dik})
         f.flavor = None
         b = io.BytesIO()
         f.save(b)
@@ -67,7 +67,8 @@ def letter(maat, dik):
     return ImageFont.truetype(io.BytesIO(_letter[dik]), maat)
 
 
-GROND, WIT, INKT, GRIJS, BLAUW, KORAAL, DONKER = (236, 238, 250), (255, 255, 255), (26, 29, 69), (84, 90, 132), (49, 64, 216), (255, 127, 92), (179, 58, 24)
+GEEL = (255, 203, 69)
+GROND, WIT, INKT, GRIJS, GROEN, ROOD, DONKER = (243, 244, 246), (255, 255, 255), (21, 23, 30), (86, 91, 102), (13, 92, 70), (232, 69, 44), (201, 50, 24)
 
 
 def zetels(n=150, rijen=7):
@@ -79,7 +80,7 @@ def zetels(n=150, rijen=7):
 
 
 def zaal(im, voor, tegen, cx, cy, schaal):
-    """Tekent de stemming als de zaal: blauw is voor, oranje is tegen, open stemde niet mee."""
+    """Tekent de stemming als de zaal: groen is voor, rood is tegen, open stemde niet mee."""
     from PIL import Image, ImageDraw
     q, B, H = 3, round(420 * schaal), round(215 * schaal)
     laag = Image.new("RGB", (B * q, H * q), WIT)
@@ -89,9 +90,9 @@ def zaal(im, voor, tegen, cx, cy, schaal):
         x, y, s = (210 + r * math.cos(h)) * schaal * q, (205 - r * math.sin(h)) * schaal * q, 6.1 * schaal * q
         vak = (x - s, y - s, x + s, y + s)
         if i < voor:
-            d.ellipse(vak, fill=BLAUW)
+            d.ellipse(vak, fill=GROEN)
         elif i >= n - tegen:
-            d.ellipse(vak, fill=KORAAL)
+            d.ellipse(vak, fill=ROOD)
         else:
             d.ellipse(vak, outline=GRIJS, width=q)
     im.paste(laag.resize((B, H), Image.LANCZOS), (round(cx - B / 2), round(cy - 205 * schaal)))
@@ -104,8 +105,8 @@ def merk(im, d):
     g = Image.new("RGB", (52 * q, 52 * q), GROND)
     e, k = ImageDraw.Draw(g), 52 * q / 40
     for i, (x, y) in enumerate([(4.8, 20), (6.8, 12.4), (12.4, 6.8), (20, 4.8), (12.4, 20), (16.2, 13.4), (27.6, 6.8), (33.2, 12.4), (35.2, 20), (23.8, 13.4), (27.6, 20)]):
-        e.ellipse([(x - 2.7) * k, (y - 2.7) * k, (x + 2.7) * k, (y + 2.7) * k], fill=BLAUW if i < 6 else KORAAL)
-    e.polygon([(p * k, r * k) for p, r in [(3.4, 24.6), (36.6, 24.6), (36.6, 34.6), (20, 39.4), (3.4, 34.6)]], fill=INKT)
+        e.ellipse([(x - 2.7) * k, (y - 2.7) * k, (x + 2.7) * k, (y + 2.7) * k], fill=ROOD if i < 6 else GEEL)
+    e.polygon([(p * k, r * k) for p, r in [(3.4, 24.6), (36.6, 24.6), (36.6, 34.6), (20, 39.4), (3.4, 34.6)]], fill=GROEN)
     im.paste(g.resize((52, 52), Image.LANCZOS), (56, 24))
     d.text((122, 50), "Pocketpolitiek", font=letter(32, 700), fill=INKT, anchor="lm")
 
@@ -127,7 +128,7 @@ def kaart(w):
     im = Image.new("RGB", (B, H), GROND)
     d = ImageDraw.Draw(im)
     merk(im, d)
-    d.text((B - 56, 50), w["stand"].split(",")[0], font=letter(25, 600), fill=BLAUW, anchor="rm")
+    d.text((B - 56, 50), w["stand"].split(",")[0], font=letter(25, 600), fill=GROEN, anchor="rm")
     stem = w["voor"] is not None
     breed = 500 if stem else 1080
     for maat in (68, 62, 56, 50, 45, 40):
@@ -142,7 +143,7 @@ def kaart(w):
     if stem:
         d.rounded_rectangle((590, 104, 1176, 606), 34, fill=WIT)
         zaal(im, w["voor"], w["tegen"], 883, 440, 1.28)
-        d.text((632, 545), f"{w['voor']} voor", font=letter(42, 700), fill=BLAUW, anchor="lm")
+        d.text((632, 545), f"{w['voor']} voor", font=letter(42, 700), fill=GROEN, anchor="lm")
         d.text((1134, 545), f"{w['tegen']} tegen", font=letter(42, 700), fill=DONKER, anchor="rm")
     else:
         f2, y = letter(32, 400), max(y + 24, 340)
@@ -153,12 +154,12 @@ def kaart(w):
     im.convert("RGB").save(KAART / f"{w['k']}.jpg", quality=84, optimize=True, progressive=True)
 
 
-STIJL = """@font-face{font-family:Onest;src:url(../../../fonts/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light dark;--bg:#eceefa;--vak:#fff;--t:#1a1d45;--m:#545a84;--l:#3140d8;--b:#3140d8;--o:#ff7f5c;--r:#d5d9f0}@media (prefers-color-scheme:dark){:root{--bg:#14162f;--vak:#1f2246;--t:#eef0ff;--m:#b4b8dc;--l:#9ba7ff;--b:#8e9bff;--o:#ff8d6b;--r:#343860}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 Onest,system-ui,sans-serif}a{color:var(--l)}main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+STIJL = """@font-face{font-family:Schibsted;src:url(../../../fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#F3F4F6;--vak:#fff;--t:#15171E;--m:#565B66;--l:#0D5C46;--b:#0D5C46;--o:#E8452C;--r:#DADDE3}@media (prefers-color-scheme:dark){:root{--bg:#15171E;--vak:#23262F;--t:#F3F4F6;--m:#B4B8C2;--l:#7FD3AE;--b:#7FD3AE;--o:#FF7A5E;--r:#3A3E4A}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 Schibsted,system-ui,sans-serif}a{color:var(--l)}main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
 .merk{font-weight:700;font-size:20px;letter-spacing:-.04em;text-decoration:none;color:var(--t);display:block}.stand{color:var(--l);font-weight:600;margin:30px 0 6px}h1{font-size:clamp(34px,6vw,54px);line-height:1.04;letter-spacing:-.055em;font-weight:700;margin:0 0 24px;text-wrap:balance}h2{font-size:19px;letter-spacing:-.03em;margin:0 0 4px}
 .vak{background:var(--vak);border-radius:22px;padding:20px;margin:0 0 8px}.vak p{margin:0 0 18px}.vak p:last-child{margin:0}.balk{display:flex;gap:4px;height:12px;margin:14px 0 10px}.balk i{background:var(--b);border-radius:6px}.balk i+i{background:var(--o)}
-.tel{display:flex;justify-content:space-between;font-weight:600}.tel b{font-size:40px;line-height:1;letter-spacing:-.05em}.p{color:var(--m);font-size:15px;margin:8px 0 0}.knop{display:inline-block;background:#3140d8;color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:99px;margin:12px 0 24px}small{color:var(--m);display:block;font-size:14px}"""
+.tel{display:flex;justify-content:space-between;font-weight:600}.tel b{font-size:40px;line-height:1;letter-spacing:-.05em}.p{color:var(--m);font-size:15px;margin:8px 0 0}.knop{display:inline-block;background:#0D5C46;color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:99px;margin:12px 0 24px}small{color:var(--m);display:block;font-size:14px}"""
 
 
 def heel(t):
@@ -235,7 +236,7 @@ def edities():
                     d.text((52, y), r, font=letter(108, 700), fill=INKT)
                     y += 112
                 d.rounded_rectangle((664, 104, 1176, 606), 34, fill=WIT)
-                d.text((56, 480), per, font=letter(31, 600), fill=BLAUW, anchor="lm")
+                d.text((56, 480), per, font=letter(31, 600), fill=GROEN, anchor="lm")
                 zaal(im, 150, 0, 920, 455, 1.12)
                 im.convert("RGB").save(KAART / naam, quality=84, optimize=True, progressive=True)
             p = APP / "editie" / str(dag_) / "index.html"

@@ -90,3 +90,11 @@ wijzigingen staat in Git.
 - Voortraject: ingeklapt onder "Wat ging eraan vooraf?". Alleen wat letterlijk in de stukken staat (scripts/voortraject.py). Niet zeker? Dan staat het er niet.
 - "Ingediend" is de datum op het stuk zelf. De registratiedatum van de Tweede Kamer liep soms weken achter.
 - Een los gegevensbestand dat niet laadt, mag de app niet stilleggen. Een pagina mag alleen verbinding maken met de eigen site (Content-Security-Policy). Bij Cloudflare Web Analytics moet die regel worden aangepast.
+
+## 26 december 2026: Blokken
+- Na het terugzien van alle ontwerpen koos de oprichter voor Blokken, het tweede voorstel van 25 december.
+- Home is een muur van affiches: elke wet een kleurvlak met een eigen tekening. De leespagina krijgt dezelfde kleur, de tekst staat op lichte kaarten.
+- 69 eigen tekeningen in vlakke vormen vervangen de iconen van Phosphor. Elke tekening heeft een vaste kleur, dus een onderwerp ziet er overal hetzelfde uit.
+- Donkergroen is voor, rood is tegen. Ze verschillen ook sterk in helderheid, zodat kleurenblinden ze uit elkaar houden. De aantallen staan er altijd in tekst bij.
+- Lettertype: Schibsted Grotesk. Het logo blijft: de zetels rood en geel, de broekzak groen.
+- Terug naar Kleurstaal kan altijd: commit 66297419.
