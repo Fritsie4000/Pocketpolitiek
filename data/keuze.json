@@ -1,5 +1,5 @@
 {
- "uitleg": "Per week: de vier onderwerpen op Home met de reden, en twee reserves. AI stelt voor, een mens beslist.",
+ "uitleg": "Per week: de vier onderwerpen op Home met de reden, en twee reserves. AI stelt voor, een mens beslist. Quiz: per onderwerp een stelling. De app toont een stelling alleen als de zin in bron nog op de pagina staat.",
  "weken": {
   "2026-12-14": {
    "gekozen": [
@@ -28,6 +28,36 @@
     {
      "debat": "2026A08078",
      "w": "Veel moties over asiel. Er veranderde deze week nog geen wet."
+    }
+   ],
+   "quiz": [
+    {
+     "wet": "37022",
+     "s": "De aftrek van zorgkosten verdwijnt helemaal.",
+     "a": 0,
+     "u": "Die blijft, maar wordt vanaf 2028 strenger.",
+     "bron": "De aftrek van zorgkosten blijft, maar wordt vanaf 2028 strenger."
+    },
+    {
+     "wet": "36713",
+     "s": "Met veel spaargeld kun je straks meer betalen voor hulp van je gemeente.",
+     "a": 1,
+     "u": "Als ook de Eerste Kamer akkoord gaat.",
+     "bron": "Voortaan betaal je meer als je een hoger inkomen of veel vermogen hebt."
+    },
+    {
+     "wet": "37052",
+     "s": "Door de stikstofwet krijgen boeren meteen nieuwe regels.",
+     "a": 0,
+     "u": "De wet geeft alleen de overheid opdrachten.",
+     "bron": "de wet geeft alleen de overheid opdrachten"
+    },
+    {
+     "debat": "2026A08334",
+     "s": "De Tweede Kamer wil zorgverleners inzetten tegen energiearmoede.",
+     "a": 1,
+     "u": "Zij kunnen mensen naar hulp leiden.",
+     "bron": "Ook moeten gemeenten zorgverleners kunnen inzetten om mensen naar hulp te leiden."
     }
    ]
   }

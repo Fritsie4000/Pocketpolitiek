@@ -98,3 +98,14 @@ wijzigingen staat in Git.
 - Donkergroen is voor, rood is tegen. Ze verschillen ook sterk in helderheid, zodat kleurenblinden ze uit elkaar houden. De aantallen staan er altijd in tekst bij.
 - Lettertype: Schibsted Grotesk. Het logo blijft: de zetels rood en geel, de broekzak groen.
 - Terug naar Kleurstaal kan altijd: commit 66297419.
+
+## 26 december 2026: Test je kennis en de drievoudige controle
+
+- **Pagina 6 van de weekeditie is een quiz**, de Fun fact schuift naar 7. Vier stellingen, een per onderwerp: waar of onzin? Alles op één pagina, geen tijd, geen account, niets wordt opgeslagen.
+- **Het antwoord staat op pagina 2 tot en met 5**, zonder iets open te klappen. Niet letterlijk in een titel (te makkelijk), en je hoeft er niet naar te graven.
+- We vragen wat er verandert of besloten is, nooit wie gelijk heeft of welke partij wat vond. Onware stellingen verzinnen we zelf; een uitspraak van een politicus noemen we nooit onzin.
+- Bij elke stelling hoort de zin waar het antwoord staat (`bron` in data/keuze.json). Staat die zin er niet meer, dan laat de app de stelling weg. Met minder dan drie stellingen verschijnt de quiz niet.
+- **Drievoudige controle, altijd:** 1. het voorstel en de toelichting; 2. alle nota's van wijziging en aangenomen amendementen; 3. onze zinnen en getallen opnieuw naast het stuk.
+- Aanleiding: onze uitleg bij het Belastingplan zei dat de aftrek van zorgkosten verdween. De derde nota van wijziging had dat teruggedraaid. Daarop zijn alle 84 gewijzigde wetten met uitleg nagelopen en 8 uitleggen verbeterd.
+- `scripts/toets_uitleg.py` draait bij elke verversing. Is een wet na onze uitleg gewijzigd, dan waarschuwt de app de lezer tot de uitleg is nagelezen.
+- Het label naast het logo heet nu bèta.

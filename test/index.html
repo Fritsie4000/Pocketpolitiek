@@ -812,13 +812,13 @@ html,body{overflow-x:clip}.terug{margin:-3px 0}
 :root[data-thema=nacht],:root:not([data-thema=dag]):not([data-thema]){--basis-txt:#F3F4F6;--basis-muted:#B4B8C2;--basis-bg:#15171E;--basis-vlak:#23262F;--basis-accent:#7FD3AE;--basis-line:#3A3E4A}
 body{letter-spacing:-.005em}h1,h2,.hm-held b,.hm-lijst b,.blad h2{font-weight:800!important}
 [data-k="0"]{--g:#0D5C46;--i:#072F25;--a:#FFCB45;--w:#BFE8CF;--op:#F1FBEF}[data-k="1"]{--g:#CFC0F7;--i:#24124F;--a:#E8452C;--w:#fff;--op:#24124F}[data-k="2"]{--g:#FFCB45;--i:#3A2300;--a:#E8452C;--w:#FFF3CC;--op:#3A2300}[data-k="3"]{--g:#A8D1FF;--i:#0B2A63;--a:#E8452C;--w:#fff;--op:#0B2A63}[data-k="4"]{--g:#D63D24;--i:#430C02;--a:#FFCB45;--w:#FFE3DA;--op:#fff}[data-k="5"]{--g:#FFBCD2;--i:#4C0A26;--a:#E8452C;--w:#fff;--op:#4C0A26}[data-k="6"]{--g:#BFE8CF;--i:#072F25;--a:#E8452C;--w:#fff;--op:#072F25}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="0"]){--g:#0D5C46;--i:#072F25;--a:#FFCB45;--w:#BFE8CF;--op:#F1FBEF}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="1"]){--g:#CFC0F7;--i:#24124F;--a:#E8452C;--w:#FFFFFF;--op:#24124F}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="2"]){--g:#FFCB45;--i:#3A2300;--a:#E8452C;--w:#FFF3CC;--op:#3A2300}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="3"]){--g:#A8D1FF;--i:#0B2A63;--a:#E8452C;--w:#FFFFFF;--op:#0B2A63}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="4"]){--g:#D63D24;--i:#430C02;--a:#FFCB45;--w:#FFE3DA;--op:#FFFFFF}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="5"]){--g:#FFBCD2;--i:#4C0A26;--a:#E8452C;--w:#FFFFFF;--op:#4C0A26}
-:is(.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="6"]){--g:#BFE8CF;--i:#072F25;--a:#E8452C;--w:#FFFFFF;--op:#072F25}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="0"]){--g:#0D5C46;--i:#072F25;--a:#FFCB45;--w:#BFE8CF;--op:#F1FBEF}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="1"]){--g:#CFC0F7;--i:#24124F;--a:#E8452C;--w:#FFFFFF;--op:#24124F}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="2"]){--g:#FFCB45;--i:#3A2300;--a:#E8452C;--w:#FFF3CC;--op:#3A2300}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="3"]){--g:#A8D1FF;--i:#0B2A63;--a:#E8452C;--w:#FFFFFF;--op:#0B2A63}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="4"]){--g:#D63D24;--i:#430C02;--a:#FFCB45;--w:#FFE3DA;--op:#FFFFFF}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="5"]){--g:#FFBCD2;--i:#4C0A26;--a:#E8452C;--w:#FFFFFF;--op:#4C0A26}
+:is(.qz-k,.hm-held,.hm-lijst button,.hoes,.blad,#detail,.muur button):has([data-k="6"]){--g:#BFE8CF;--i:#072F25;--a:#E8452C;--w:#FFFFFF;--op:#072F25}
 .hoes,.hoes.kobalt{background:var(--g)!important;color:var(--op)!important}.hoes svg{width:70%!important;height:70%!important}
 .muur .hoes em{color:var(--op)!important}.muur .hoes svg{width:58%!important}
 .logo svg{--v:#E8452C;--t:#FFCB45}
@@ -855,6 +855,17 @@ body{letter-spacing:-.005em}h1,h2,.hm-held b,.hm-lijst b,.blad h2{font-weight:80
 .blad.donker h2{color:#FFCB45!important}
 @media (min-width:801px){body>header{background:var(--basis-bg)!important;--txt:var(--basis-txt);--muted:var(--basis-muted);--accent:var(--basis-accent);color:var(--basis-txt);z-index:40}}
 @media (min-width:801px){#d-deel,#sluit{color:var(--basis-txt)!important}}
+/* Test je kennis */
+.blad.quiz{background:#FFBCD2!important;--op:#4C0A26;--txt:#4C0A26;--muted:#4C0A26;--vlak:#fff;color:#4C0A26}
+.blad.quiz .diep h2{color:#4C0A26!important}.quiz .diep h2{font-size:clamp(36px,10.4vw,64px)!important;margin:0 0 14px}.leest .quiz .diep>h2{padding:0 6px}
+.qz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.qz-k{border-radius:26px;padding:14px;min-height:236px;display:flex;background:var(--g);color:var(--op);outline-offset:3px}.qz-k>div{display:flex;flex-direction:column;flex:1;min-width:0}
+.qz-k .hoes{width:72px!important;height:72px!important;aspect-ratio:auto!important;border-radius:0!important;margin:0 0 8px;display:block!important}.qz-k .hoes svg{width:72px!important;height:72px!important}
+.diep .qz-k p{font-size:17px;line-height:1.2;font-weight:700;letter-spacing:-.025em;margin:0 0 12px;color:inherit;hyphens:auto;text-wrap:wrap}
+.qz-b{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px}.qz-b button{min-height:46px;border:0;border-radius:99px;background:#fff;color:#15171E;font-weight:800;font-size:15px;padding:0}.qz-b button:active{transform:scale(.95)}
+.qz-k.om{background:#fff;color:#15171E}.qz-k b{font-size:28px;line-height:1;font-weight:800;letter-spacing:-.05em;color:#0D5C46;margin:2px 0 10px}.qz-k b.mis{color:#B3301C}.diep .qz-k.om p{font-size:15.5px;line-height:1.28;font-weight:600;letter-spacing:-.01em;margin:0 0 8px}.diep .qz-k p.qz-u{color:#565B66}.qz-k small{margin-top:auto;font-weight:800;font-size:14.5px}
+.diep .qz-s{font-size:19px;line-height:1.25;font-weight:800;letter-spacing:-.03em;color:#4C0A26;margin:16px 6px 0;min-height:24px}.qz-deel{margin:12px 0 0;min-height:52px;width:100%;border:0;border-radius:99px;background:#4C0A26;color:#fff;font-weight:800;font-size:17px}
+.qz-deel[hidden]{display:none}.quiz .b-hierna{margin-top:14px!important}.qz-c{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:5}.qz-c i{position:absolute;top:0;width:12px;height:12px;border-radius:4px}
+@media (min-width:801px){.qz-k{min-height:250px;padding:20px}.diep .qz-k p{font-size:20px}.quiz .blad-in{padding-top:24px}.qz-deel{width:auto;padding:0 28px}}
 </style>
 <meta name="theme-color" content="#15171E">
 </head>
@@ -1552,7 +1563,7 @@ function binnenkomen(el){ if(kijker) kijker.disconnect(); if(!('IntersectionObse
   el.querySelectorAll('.mee,.gedaan,.home .rij,.zij section').forEach(x=>{ if(x.getBoundingClientRect().top>innerHeight){ x.classList.add('komt','nog-niet'); kijker.observe(x); } }); }
 let debatTekst={}, keuze={};
 const minsVan=i=>i.mins||[i.min];
-// ---- De editie: een overzicht met vijf onderwerpen, en als zesde een feitje. Alleen officiële gegevens, gekozen met vaste regels.
+// ---- De editie: een overzicht met vijf onderwerpen, dan een quiz en als laatste een feitje. Alleen officiële gegevens, gekozen met vaste regels.
 let weekStart=null, WEEK=null, ED=null, edPag=0, edNaar=null;
 const weekVan=k=>sleutel(maandag(dag(k)));
 let WKN=null; function wekenMetDebat(){ if(WKN&&WKN.van===items) return WKN.l; const t={}, nu=sleutel(vandaag); items.forEach(i=>{ if(i.type==='debat'&&i.key<=nu) t[weekVan(i.key)]=(t[weekVan(i.key)]||0)+1; }); WKN={van:items,l:Object.keys(t).filter(k=>t[k]>=3).sort()}; return WKN.l; }
@@ -1607,7 +1618,7 @@ function bouwEditie(){
   const reden=new Map(), kz=((keuze[weekStart]||{}).gekozen||[]).map(x=>{ const i=x.debat?items.find(y=>y.type==='debat'&&y.nummer===x.debat):[...wet,...eerste,...nieuw,...items.filter(y=>y.type==='wet')].find(y=>wetNr(y)===x.wet); if(i) reden.set(i,x.w); return i; }).filter(Boolean); if(kz.length===4) T.splice(0,T.length,...kz);
   if(laatste) WEEK={kop:kz[0]||kop||T[0]};
   const lang=kijk.slice().sort((a,b)=>b.lang-a.lang)[0], n=W.indexOf(weekStart);
-  return ED={start:weekStart,laatste,per:weekPer(weekStart),T,wet,eerste,deb,druk,mot,ja,kijk,lang,krap,nieuw,zin,zwaar,stand,komt,reden,vorige:W[n-1]||null,nieuwer:W[n+1]||null,n:T.length+2}; }
+  return ED={start:weekStart,laatste,per:weekPer(weekStart),T,wet,eerste,deb,druk,mot,ja,kijk,lang,krap,nieuw,zin,zwaar,stand,komt,reden,vorige:W[n-1]||null,nieuwer:W[n+1]||null,quiz:quizVan(T,(keuze[weekStart]||{}).quiz),get n(){ return T.length+2+(this.quiz.length?1:0); }}; }
 // De onderkop voegt altijd iets toe aan de kop. Is er geen eigen onderkop, dan kiezen we de eerste zin die de kop niet herhaalt.
 const kernwoord=t=>new Set((t||'').toLowerCase().match(/[a-zà-ü]{5,}/g)?.map(x=>x.slice(0,6))||[]);
 function onderkop(i){ if(i.type!=='wet') return ''; const x=uitlegVan(wetNr(i))||{}; if(x.o) return x.o; const kop=kernwoord(nette(i)), z=[x.v,i.uitleg,x.u,x.w].filter(Boolean).flatMap(t=>t.split(/(?<=[.?!]) /)), her=t=>{ const s=[...kernwoord(t)]; return s.length?s.filter(y=>kop.has(y)).length/Math.max(1,Math.min(s.length,kop.size)):1; }; return z.find(t=>her(t)<.4&&t.length>34&&t.length<170)||z.slice().sort((a,b)=>her(a)-her(b))[0]||''; }
@@ -1662,8 +1673,21 @@ function debatBlad(i,n){ const m=items.filter(x=>x.type==='motie'&&x.debat===i.n
 function feitBlad(E){ const f=feitVan(E.start); return `<div class="ft"><p class="b-naam">Fun fact</p><h2>${esc(f[0])}</h2><p class="ft-tekst">${esc(f[1])}</p><p class="ft-bron">Bronnen: ${f.slice(2).map(b=>`<a href="${b[1]}" target="_blank" rel="noopener">${esc(b[0])}</a>`).join(' en ')}</p></div>
   <div class="ft-slot"><p><b>Je bent bij.</b></p><button class="knop on groot" data-klaar>Terug naar home</button>${E.vorige?`<button class="ft-vorige" data-week="${E.vorige}">Lees ook de week van ${dagMaand(dag(E.vorige))}</button>`:''}</div>`; }
 const GEENMIN='Geen ministerie gekoppeld';
-function tekenLezer(inhoud){ const E=ED, P=[['Weekoverzicht',weekBlad(E)],...E.T.map((i,n)=>[soortNaam(i),i.type==='debat'?debatBlad(i,n):wetBlad(i)]),['Fun fact',feitBlad(E)]], volgt1=n=>P[n+1]?(n+1===P.length-1?'fun fact':nette(E.T[n])):'';
-  inhoud.innerHTML=`<section class="editie" aria-roledescription="editie" aria-label="Den Haag, ${E.per}"><h1 class="stil">Den Haag, ${E.per}</h1><div class="lezer" id="lezer" tabindex="-1">${P.map(([naam,html],n)=>`<div class="blad${n===P.length-1?' feit donker':''}" role="group" aria-label="Pagina ${n+1} van ${P.length}: ${naam}"><div class="blad-in">${n===P.length-1?html:`<article class="diep">${html}</article><button class="b-hierna" data-edstap="1"><span><small>Hierna</small>${esc(volgt1(n))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>`}</div></div>`).join('')}</div>
+// ---- Test je kennis: waar of onzin? Een stelling telt alleen mee als het antwoord nog letterlijk op een van de vorige pagina's staat.
+const QZ={};
+function quizVan(T,l){ const q=(l||[]).map(x=>{ const i=T.find(t=>x.debat?t.type==='debat'&&t.nummer===x.debat:t.type==='wet'&&wetNr(t)===x.wet); if(!i) return null; const u=i.type==='debat'?debatTekst[i.nummer]||{}:uitlegVan(wetNr(i))||{}; return x.bron&&[u.v,u.j].some(t=>(t||'').includes(x.bron))?{...x,i}:null; }).filter(Boolean); return q.length>=3?q:[]; }
+const quizStand=()=>{ const A=QZ[ED.start]||{}, k=Object.keys(A); return {af:k.length,goed:k.filter(n=>A[n]===!!ED.quiz[n].a).length,n:ED.quiz.length}; };
+function quizSlot(){ const {af,goed,n}=quizStand(); return !af?'Tik en test wat je nog weet van deze week.':af<n?`${goed} goed, nog ${n-af} te gaan.`:`${goed} van de ${n} goed. ${goed===n?'Jij hebt opgelet deze week.':goed===n-1?'Jij praat zo mee aan tafel.':goed>=n/2?'Je hebt goed gelezen.':goed?'Eentje te pakken. Blader gerust terug.':'Pittige week. Blader gerust terug.'}`; }
+function quizKaart(x,n){ const a=(QZ[ED.start]||{})[n], goed=a===!!x.a; return a===undefined?`<span class="hoes">${hoesVan(x.i)}</span><p id="qz-${n}">${esc(x.s)}</p><div class="qz-b"><button data-qz="${n}" data-w="1" aria-describedby="qz-${n}">Waar</button><button data-qz="${n}" data-w="0" aria-describedby="qz-${n}">Onzin</button></div>`:`<b class="${goed?'':'mis'}">${goed?'Goed!':'Net niet'}</b><p>${esc(x.s)}</p><p class="qz-u">${esc(x.u)}</p><small>${x.a?'Dit is waar':'Dit is onzin'}</small>`; }
+const quizBlad=E=>`<h2>Waar of onzin?</h2><div class="qz">${E.quiz.map((x,n)=>{ const af=(QZ[E.start]||{})[n]!==undefined, h=hoesVan(x.i).match(/data-k="(\d)"/); return `<div class="qz-k${af?' om':''}" role="group" aria-label="Stelling ${n+1}" tabindex="-1"><i hidden data-k="${h?h[1]:0}"></i><div>${quizKaart(x,n)}</div></div>`; }).join('')}</div><p class="qz-s" aria-live="polite" aria-atomic="true">${quizSlot()}</p><button class="qz-deel" data-qzdeel ${quizStand().af<E.quiz.length?'hidden':''}>Daag iemand uit</button>`;
+function quizTik(b){ const n=+b.dataset.qz, x=ED.quiz[n], A=QZ[ED.start]=QZ[ED.start]||{}; if(A[n]!==undefined) return; A[n]=b.dataset.w==='1'; const goed=A[n]===!!x.a, k=b.closest('.qz-k'), blad=b.closest('.blad'), kalm=matchMedia('(prefers-reduced-motion:reduce)').matches, s=quizStand(); k.focus({preventScroll:true});
+  const draai=()=>{ k.classList.add('om'); k.lastElementChild.innerHTML=quizKaart(x,n); if(!kalm) k.animate(goed?[{transform:'rotateY(90deg)'},{transform:'rotateY(0) scale(1.06) rotate(-2deg)'},{transform:'none'}]:[{transform:'rotateY(90deg)'},{transform:'none'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:420,easing:'ease-out'}); };
+  if(kalm) draai(); else k.animate([{transform:'none'},{transform:'rotateY(90deg)'}],{duration:160,easing:'ease-in'}).onfinish=draai;
+  blad.querySelector('.qz-s').textContent=quizSlot(); if(s.af===s.n){ blad.querySelector('.qz-deel').hidden=false; if(!kalm&&s.goed>=s.n-1) confetti(blad); } }
+function confetti(vak){ const K=['#FFCB45','#7A5AE0','#0D5C46','#E8452C','#3B82E0'], d=document.createElement('div'); d.className='qz-c'; d.setAttribute('aria-hidden','true'); vak.append(d); for(let n=0;n<30;n++){ const i=document.createElement('i'); i.style.left=(n*37)%98+'%'; i.style.background=K[n%5]; d.append(i); i.animate([{transform:'translateY(-20px)'},{transform:`translateY(${vak.clientHeight+30}px) rotate(${300+n*20}deg)`}],{duration:1500+(n*71)%700,delay:350+(n*53)%600,easing:'ease-in',fill:'both'}); } setTimeout(()=>d.remove(),3600); }
+function quizDeel(){ const s=quizStand(), url=location.origin+location.pathname+(ECHT?'editie/'+ED.start+'/':'#editie/'+ED.start), text=`Ik had ${s.goed} van de ${s.n} goed over de week in Den Haag. Weet jij het beter?`; if(navigator.share&&matchMedia('(pointer:coarse)').matches) navigator.share({title:'Pocketpolitiek',text,url}).catch(()=>{}); else kopieer(text+' '+url,'Uitdaging gekopieerd'); }
+function tekenLezer(inhoud){ const E=ED, P=[['Weekoverzicht',weekBlad(E)],...E.T.map((i,n)=>[soortNaam(i),i.type==='debat'?debatBlad(i,n):wetBlad(i)]),...(E.quiz.length?[['Test je kennis',quizBlad(E)]]:[]),['Fun fact',feitBlad(E)]], volgt1=n=>P[n+1]?(n+1===P.length-1?'fun fact':n===E.T.length?'test je kennis':nette(E.T[n])):'';
+  inhoud.innerHTML=`<section class="editie" aria-roledescription="editie" aria-label="Den Haag, ${E.per}"><h1 class="stil">Den Haag, ${E.per}</h1><div class="lezer" id="lezer" tabindex="-1">${P.map(([naam,html],n)=>`<div class="blad${n===P.length-1?' feit donker':naam==='Test je kennis'?' quiz':''}" role="group" aria-label="Pagina ${n+1} van ${P.length}: ${naam}"><div class="blad-in">${n===P.length-1?html:`<article class="diep">${html}</article><button class="b-hierna" data-edstap="1"><span><small>Hierna</small>${esc(volgt1(n))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>`}</div></div>`).join('')}</div>
   <div class="ed-top"><button data-klaar aria-label="Terug naar home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button><span id="ed-plek"></span><button data-eddeel="1">Deel</button><ol class="ed-stukjes" aria-hidden="true">${P.map(()=>"<li></li>").join("")}</ol></div><div class="ed-balk"><button class="ed-pijl" data-edstap="-1" aria-label="Vorige pagina">&#8249;</button><ol>${P.map(([naam],n)=>`<li><button data-ga="${n+1}" aria-label="Pagina ${n+1}: ${naam}"><i></i><span>${naam}</span></button></li>`).join('')}</ol><button class="ed-deel" data-eddeel="1">Deel</button><button class="ed-pijl verder" data-edstap="1" aria-label="Volgende pagina">&#8250;</button></div></section>`;
   const L=document.getElementById('lezer'); kaartjes(L); L.scrollLeft=(edPag-1)*L.clientWidth; edStand(); lezerLuister(L); }
 // Het feitje staat op een donker vlak; de balken kleuren mee.
@@ -1847,7 +1871,7 @@ function motieHtml(i){ if(i.type!=='motie') return ''; const t=motieTekst&&motie
 const AILET='Deze uitleg is met AI gemaakt. Er kan een fout in staan. Bij twijfel geldt het officiële stuk.';
 // Bij elke wet dezelfde twee vragen: wat verandert er, en wat merk jij ervan?
 function burgerHtml(i){ if(i.type!=='wet'||i.soort!=='wet') return ''; const w=uitlegVan((i.k||'').split('-')[0]); if(!w||!w.v) return ''; const nog=!i.w;
-  return `<div class="burger"><h4>${nog?'Wat verandert er als dit doorgaat?':'Wat verandert er?'}</h4><p>${esc(w.v)}</p><h4>${nog?'Wat zou jij ervan merken?':'Wat merk jij ervan?'}</h4><p>${esc(w.j)}</p>${i.w&&i.w.wijzigingen_aangenomen?`<small>De Tweede Kamer heeft dit voorstel nog aangepast. Deze uitleg gaat over de hoofdlijn.</small>`:''}<small class="ai-let">${AILET}</small></div>`; }
+  return `<div class="burger"><h4>${nog?'Wat verandert er als dit doorgaat?':'Wat verandert er?'}</h4><p>${esc(w.v)}</p><h4>${nog?'Wat zou jij ervan merken?':'Wat merk jij ervan?'}</h4><p>${esc(w.j)}</p>${i.w&&i.w.wijzigingen_aangenomen?`<small>De Tweede Kamer heeft dit voorstel nog aangepast. Deze uitleg gaat over de hoofdlijn.</small>`:''}${naTeLezen.includes(wetNr(i))?`<small><b>Let op:</b> dit voorstel is pas gewijzigd. Wij kijken nog na of deze uitleg klopt.</small>`:''}<small class="ai-let">${AILET}</small></div>`; }
 function waaromHtml(i){
   if(i.type==='motie') return ADVIES[i.advies]?`<h4>Wat vindt het kabinet?</h4><p>${ADVIES[i.advies]}</p>`:'';
   if(i.type!=='wet'||i.soort==='begroting') return ''; if(i.oud!==undefined) return `<p class="klein">${AILET} We schreven hem op basis van de officiële titel.</p>`; const w=uitlegVan((i.k||'').split('-')[0]);
@@ -2087,6 +2111,7 @@ document.addEventListener('click',e=>{
   const gg=e.target.closest('[data-ga]'); if(gg){ edGa(+gg.dataset.ga); return; }
   const es=e.target.closest('[data-edstap]'); if(es){ edGa((edNaar===null?edPag:edNaar)+ +es.dataset.edstap); return; }
   if(e.target.closest('[data-eddeel]')){ edDeel(); return; }
+  const qk=e.target.closest('[data-qz]'); if(qk){ quizTik(qk); return; } if(e.target.closest('[data-qzdeel]')){ quizDeel(); return; }
   const le=e.target.closest('[data-lees]'); if(le){ ga({tab:'onderwerpen',week:weekStart,edPag:+le.dataset.lees}); return; }
   if(e.target.closest('[data-klaar]')){ edKlaar(); return; }
   const tk=e.target.closest('[data-tekstknop]'); if(tk){ zetTekst(tk.dataset.tekstknop); return; }
@@ -2170,10 +2195,11 @@ document.getElementById('o-zoek').addEventListener('keydown',e=>{ if(e.key==='En
 const CONTACT='';
 document.getElementById('c-mail').innerHTML=CONTACT?`<a class="knop on groot" href="mailto:${CONTACT}">Mail ${CONTACT}</a>`:'<b>Ons e-mailadres volgt binnenkort.</b>';
 const TEST=location.pathname.includes('/test'), DATA=TEST?'../data/':'data/';
-if(TEST) document.querySelector('.logo span').insertAdjacentHTML('beforeend',' <small class="testlabel">test</small>');
+if(TEST) document.querySelector('.logo span').insertAdjacentHTML('beforeend',' <small class="testlabel">bèta</small>');
 // Altijd even vragen of er nieuwere gegevens zijn, anders mengt de browser oud en nieuw.
 // Lukt het niet meteen (een tunnel, een haperende server), dan nog twee keer proberen.
 const haalData=async(x,n=0)=>{ try{ const r=await fetch(DATA+x,{cache:'no-cache'}); if(r.ok) return r; throw new Error(x+' '+r.status); }catch(e){ if(n>1) throw e; await new Promise(k=>setTimeout(k,500*(n+1))); return haalData(x,n+1); } };
+let naTeLezen=[];
 const KAALTJES={brieven:{stukken:[]},waarom:{wetten:{}},argumenten:{wetten:{}}}; // zonder deze drie werkt de rest gewoon door
 Promise.all([
   haalData('kamer.json').then(r=>r.json()),
@@ -2183,7 +2209,7 @@ Promise.all([
   haalData('werk.json').then(r=>r.json()).catch(()=>null),
   haalData('eerstekamer.json').then(r=>r.json()).catch(()=>null),
   haalData('profielen.json').then(r=>r.json()).catch(()=>null),
-  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>haalData(n+'.json').then(r=>r.json()).catch(e=>{ if(KAALTJES[n]) return KAALTJES[n]; throw e; })), haalData('oudewetten.json').then(r=>r.json()).catch(()=>null), haalData('voortraject.json').then(r=>r.json()).then(d=>{ voortraject=d.wetten||{}; }).catch(()=>null), haalData('afkortingen.json').then(r=>r.json()).then(zetAfk).catch(()=>null), haalData('keuze.json').then(r=>r.json()).then(d=>{ keuze=d.weken||{}; }).catch(()=>null), haalData('debatten.json').then(r=>r.json()).then(d=>{ debatTekst=d.debatten||{}; }).catch(()=>null)
+  ...['archief','moties','brieven','waarom','stemmen','argumenten'].map(n=>haalData(n+'.json').then(r=>r.json()).catch(e=>{ if(KAALTJES[n]) return KAALTJES[n]; throw e; })), haalData('oudewetten.json').then(r=>r.json()).catch(()=>null), haalData('voortraject.json').then(r=>r.json()).then(d=>{ voortraject=d.wetten||{}; }).catch(()=>null), haalData('afkortingen.json').then(r=>r.json()).then(zetAfk).catch(()=>null), haalData('nagelezen.json').then(r=>r.json()).then(d=>{ naTeLezen=d.open||[]; }).catch(()=>null), haalData('keuze.json').then(r=>r.json()).then(d=>{ keuze=d.weken||{}; }).catch(()=>null), haalData('debatten.json').then(r=>r.json()).then(d=>{ debatTekst=d.debatten||{}; }).catch(()=>null)
 ]).then(([d,o,tk,zz,wk,ee,pr,ar,mo,br,wa,st,arg,ow])=>{
   oudBron=ow; if(ow) ow.wetten.forEach(w=>{ if(w.tt) oudTitel[w.k]=w; });
   archief=ar; moties=mo.stukken; brieven=br.stukken; waarom=wa.wetten; stemmen=st.wetten; argumenten=arg.wetten;

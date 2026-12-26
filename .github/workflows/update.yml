@@ -58,6 +58,10 @@ jobs:
           python scripts/voortraject.py || echo 'voortraject: volgende ronde opnieuw'
           python scripts/controle.py
         continue-on-error: true
+      - name: Is een wet na onze uitleg nog gewijzigd? Dan waarschuwt de app
+        if: steps.nodig.outputs.ja == 'true'
+        run: python scripts/toets_uitleg.py
+        continue-on-error: true
       - name: Eigen pagina en deelplaatje per wet
         if: steps.nodig.outputs.ja == 'true'
         run: |
